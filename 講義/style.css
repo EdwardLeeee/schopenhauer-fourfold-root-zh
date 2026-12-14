@@ -130,3 +130,40 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.9em; backgrou
   .whys td:last-child{white-space:normal}
 }
 @media (max-width:520px){ .branches{grid-template-columns:1fr} }
+
+/* ---- reader controls (reader.ts): folding, display toggles, end-of-lesson nav ---- */
+/* Until reader.js has wrapped a section, hide what will be folded, so the page does not flash open. */
+html.fold-pending section > h2:first-child ~ :not(.gist):not(.fold-body){display:none}
+.fold-btn{display:block; width:100%; font:inherit; color:inherit; text-align:left; background:none; border:0; padding:0; margin:0; cursor:pointer}
+.fold-btn::before{content:""; display:inline-block; width:.42em; height:.42em; border-right:2px solid var(--muted); border-bottom:2px solid var(--muted);
+  transform:rotate(-45deg); margin:0 .55em .14em .05em; transition:transform .15s}
+section.open > h2 > .fold-btn::before{transform:rotate(45deg); margin-bottom:.26em}
+.fold-btn:hover{color:var(--accent)}
+.fold-btn:focus-visible{outline:2px solid var(--accent); outline-offset:4px; border-radius:4px}
+section.fold > .gist{margin-bottom:0}
+section.fold.open > .gist{margin-bottom:20px}
+
+nav.toc .prefs{position:relative; margin-left:auto}
+.prefs-btn{font:inherit; color:var(--muted); background:none; border:1px solid var(--rule); border-radius:999px; padding:1px 10px; cursor:pointer}
+.prefs-btn:hover,.prefs-btn[aria-expanded="true"]{color:var(--ink); border-color:var(--accent)}
+.prefs-panel{position:absolute; right:0; top:calc(100% + 8px); z-index:10; min-width:250px; background:var(--paper);
+  border:1px solid var(--rule); border-radius:10px; padding:8px 14px; box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.prefs-panel label{display:flex; align-items:center; gap:8px; padding:4px 0; cursor:pointer; white-space:nowrap}
+.prefs-panel label:has(input:disabled){color:var(--muted); cursor:default}
+.prefs-all{display:flex; gap:8px; padding:4px 0 6px}
+.prefs-all button{font:inherit; font-size:14px; color:var(--ink); background:none; border:1px solid var(--rule); border-radius:6px; padding:1px 12px; cursor:pointer}
+.prefs-all button:hover{border-color:var(--accent)}
+.prefs-panel hr{border:0; border-top:1px solid var(--rule); margin:4px 0 6px}
+
+html.hide-notes .notes, html.hide-notes .cols{display:none}
+html.hide-notes .row{grid-template-columns:minmax(0,1fr)}
+html.hide-notes .src{max-width:40em}
+html.hide-notes a.n, html.hide-n a.n{display:none}
+html.hide-mark .src mark{background:none; padding:0}
+html.hide-bold .src b, html.hide-bold .notes b{font-weight:inherit}
+html.hide-bold .fn-orig > b{font-weight:600}
+html.hide-tags .gist::before, html.hide-tags .eg::before, html.hide-tags .tag-add{display:none}
+html.hide-eg .eg{display:none}
+html.hide-en details.en{display:none}
+
+.lessonnav.end{margin-top:48px; padding-top:16px; border-top:1px solid var(--rule); font-size:16px}
