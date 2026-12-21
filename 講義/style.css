@@ -12,6 +12,9 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+/* 跳到錨點時，先讓出黏在頂端的導覽列：--nav-h 由 reader.ts 依導覽列實際高度設定。
+   只加在跳轉目標上；不要改用 html 的 scroll-padding-top，否則點導覽列裡的按鈕時，瀏覽器會以為按鈕被擋住而捲動頁面。 */
+[id]{scroll-margin-top:calc(var(--nav-h, 50px) + 10px)}
 body{
   margin:0; background:var(--bg); color:var(--ink);
   font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
@@ -28,7 +31,7 @@ a, a:visited{color:var(--link); text-decoration:underline; text-underline-offset
 a:hover{text-decoration-thickness:2px}
 nav.toc a{padding:2px 8px; border-radius:999px}
 nav.toc a:hover{background:var(--accent-soft)}
-h2{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:26px; margin:56px 0 6px; scroll-margin-top:60px}
+h2{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:26px; margin:56px 0 6px}
 h2 .de{font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:16px; color:var(--muted); font-weight:400; margin-left:10px}
 h3{font-size:17px; margin:28px 0 8px}
 .box{background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:18px 22px; margin:22px 0}
@@ -62,7 +65,7 @@ a.n{font-family:"Noto Sans CJK TC",sans-serif; font-size:11px; line-height:1; ve
 @media (prefers-color-scheme: dark){ a.n{color:#1b1a1e} }
 .notes{font-size:15px; line-height:1.75}
 .nt{display:grid; grid-template-columns:26px 1fr; gap:0 8px; background:var(--note); border-radius:8px; padding:9px 12px; margin:0 0 8px;
-  scroll-margin-top:70px}
+  scroll-margin-top:calc(var(--nav-h, 50px) + 20px)}
 .nt:target{outline:2px solid var(--accent)}
 .nt .k{font-size:12px; color:#fff; background:var(--accent); border-radius:999px; width:22px; height:22px; display:grid; place-items:center; margin-top:3px}
 @media (prefers-color-scheme: dark){ .nt .k{color:#1b1a1e} }
@@ -167,3 +170,26 @@ html.hide-eg .eg{display:none}
 html.hide-en details.en{display:none}
 
 .lessonnav.end{margin-top:48px; padding-top:16px; border-top:1px solid var(--rule); font-size:16px}
+
+/* ---- 本課目錄（reader.ts buildToc）：導覽列的完整標題收進一顆按鈕，點開才列出。
+   窄螢幕一律收起；寬螢幕在頁首整排列出，導覽列黏到頂端（.stuck）才收起。界線 860px 和 reader.ts 的 NARROW 相同 ---- */
+.toc-btn, .toc-panel{display:none}
+.toc-btn{font:inherit; color:var(--ink); background:none; border:1px solid var(--rule); border-radius:999px; padding:1px 12px; cursor:pointer}
+.toc-btn::after{content:" ▾"}
+.toc-btn:hover, .toc-btn[aria-expanded="true"]{border-color:var(--accent)}
+.toc-panel{flex-direction:column; position:absolute; left:0; width:min(640px, 100%); top:calc(100% + 1px); z-index:9;
+  max-height:70vh; overflow:auto; background:var(--paper); border:1px solid var(--rule); border-radius:0 0 10px 10px;
+  box-shadow:0 8px 20px rgba(0,0,0,.15); padding:6px 0}
+nav.toc .toc-panel a{padding:6px 14px; border-radius:0; line-height:1.55}
+nav.toc .toc-panel a.cur{background:var(--accent-soft); font-weight:700}
+nav.toc.stuck{align-items:center}
+nav.toc.stuck > a{display:none}
+nav.toc.stuck .toc-btn{display:inline-block}
+nav.toc.stuck .toc-panel:not([hidden]){display:flex}
+@media (max-width:860px){
+  html.toc-js nav.toc > a{display:none}
+  nav.toc{align-items:center}
+  .toc-btn{display:inline-block}
+  .toc-panel{width:auto; right:0}
+  .toc-panel:not([hidden]){display:flex}
+}
