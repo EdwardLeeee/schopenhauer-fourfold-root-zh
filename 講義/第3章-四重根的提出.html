@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四重根導讀 · 第三章 四重根的提出</title>
+<meta name="description" content="叔本華《論充足理由律的四重根》逐節導讀，第 3 課：三角形、時間、左右手套：第三種「為什麼」；根：沒有孤立的對象；四個分支。中文全譯、白話註解、英譯對照。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="四重根導讀 · 第三章 四重根的提出">
+<meta property="og:description" content="叔本華《論充足理由律的四重根》逐節導讀，第 3 課：三角形、時間、左右手套：第三種「為什麼」；根：沒有孤立的對象；四個分支。中文全譯、白話註解、英譯對照。">
 <link rel="stylesheet" href="style.css">
 <script src="reader.js"></script>
+<script src="terms.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -14,7 +19,7 @@
   <div class="eyebrow">叔本華《論充足理由律的四重根》逐節導讀</div>
   <h1>第三章　以往說法的不足，以及新說法的綱要（§15–§16）</h1>
   <p class="sub">原文對照白話註解 · 第 3 課 · 正文全譯，無刪減</p>
-  <div class="lessonnav"><a href="第2章-前人的學說.html">← 第 2 課　第二章 前人的學說</a><a href="第4課-第四章之一-現實世界.html">第 4 課　第四章（一）現實世界 →</a><a href="第0課-書名頁與序言.html">第 0 課　書名頁與序言</a><a href="目錄.html">全書目錄</a></div>
+  <div class="lessonnav"><a class="prev" rel="prev" href="第2章-前人的學說.html"><small>← 第 2 課</small>第二章 前人的學說</a><a class="up" href="目錄.html">全書目錄</a><a class="next" rel="next" href="第4課-第四章之一-現實世界.html"><small>第 4 課 →</small>第四章（一）現實世界</a></div>
 </header>
 
 <nav class="toc">
@@ -36,32 +41,31 @@
     </ol>
     <p style="margin:8px 0 0">§16 是全書最重要、也最抽象的一段話。左欄每一句都拆開註解了，讀不懂的地方先看右欄同一列。</p>
   </div>
-  <div class="box">
-    <h3>關於這一課的翻譯</h3>
+  <details class="about"><summary>關於這一課的翻譯</summary>
     <ul>
       <li>正文每一句都有翻譯，沒有刪減。這一章沒有希臘文引文，只有一句拉丁文，放在註解裡。</li>
       <li>德文原文用加寬字距強調的詞，左欄用<b>粗體</b>表示。</li>
       <li>英譯在這一章有三處漏譯、兩處用詞和德文不一致，註解裡用<span class="diff">「英譯不同」</span>標出。</li>
     </ul>
-  </div>
+  </details>
 </section>
 
 <section id="cards">
   <h3>名詞小卡（本章新出現的詞）</h3>
   <div class="cards">
-    <div class="card"><b>主體與客體</b><span class="o">Subjekt · Objekt</span>
+    <div class="card" id="card1"><b>主體與客體</b><span class="o"><span lang="en">subject · object</span><span lang="de">Subjekt · Objekt</span></span>
       <p>主體是「認識的那一方」，客體是「被認識的東西」。注意：這裡的客體指的是「被我們認識到的樣子」，不是「外面的東西本身」。</p></div>
-    <div class="card"><b>表象</b><span class="o">Vorstellung</span>
+    <div class="card" id="card2"><b>表象</b><span class="o"><span lang="en">representation</span><span lang="de">Vorstellung</span></span>
       <p>出現在意識面前的一切：眼前的桌子、腦中的概念、想像中的三角形，以及自己的「想要」。叔本華說：當客體，就是當表象。</p></div>
-    <div class="card"><b>感性</b><span class="o">Sinnlichkeit</span>
+    <div class="card" id="card3"><b>感性</b><span class="o"><span lang="en">sensibility</span><span lang="de">Sinnlichkeit</span></span>
       <p>接收感覺的能力。外感官接收外面的東西，形式是空間；內感官接收自己內心的變化，形式是時間。</p></div>
-    <div class="card"><b>知性</b><span class="o">Verstand</span>
+    <div class="card" id="card4"><b>知性</b><span class="o"><span lang="en">understanding</span><span lang="de">Verstand</span></span>
       <p>從感覺推到「造成感覺的東西」，於是看到一個個有原因、會變化的物體。叔本華認為動物也有知性。</p></div>
-    <div class="card"><b>理性</b><span class="o">Vernunft</span>
+    <div class="card" id="card5"><b>理性</b><span class="o"><span lang="en">reason</span><span lang="de">Vernunft</span><small>英譯本裡，大寫的 Reason 是理性，小寫的 reason 是「根據」</small></span>
       <p>形成概念、說話、推理的能力。叔本華認為只有人有理性。</p></div>
-    <div class="card"><b>直觀地</b><span class="o">intuitiv</span>
-      <p>不經過概念，直接「看」出來。例如一眼就看出兩條線哪條比較長。和第一課小卡裡的「直觀」是同一件事。</p></div>
-    <div class="card"><b>根</b><span class="o">Wurzel</span>
+    <div class="card" id="card6"><b>直觀地</b><span class="o"><span lang="en">intuitively</span><span lang="de">intuitiv</span></span>
+      <p>不經過概念，直接「看」出來。例如一眼就看出兩條線哪條比較長。和第 1 課小卡裡的「直觀」是同一件事。</p></div>
+    <div class="card" id="card7"><b>根</b><span class="o"><span lang="en">root</span><span lang="de">Wurzel</span></span>
       <p>本章的答案：四種「為什麼」底下共同的那一層。見 §16。</p></div>
   </div>
 
@@ -80,16 +84,16 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>從上一章的概觀，可以得出一個總的結果：人們雖然是逐漸地、而且晚得驚人才做到，其間也不免一再重新陷入混淆和錯誤，但終究區分出了充足理由律的兩種應用<a class="n" href="#s15n1">1</a>：一種用在判斷上，判斷要為真，總是必須有一個<mark>根據</mark>；另一種用在真實客體的變化上，變化總是必須有一個<mark>原因</mark>。我們看到，在這兩種情況下，充足理由律都讓我們有權問「<b>為什麼</b>」；這是它本質上具有的特性<a class="n" href="#s15n2">2</a>。但是，我們有權問「為什麼」的所有情況，都包括在這兩種關係裡了嗎？<a class="n" href="#s15n3">3</a></p></div>
+    <div class="src"><p>從上一章的概觀，可以得出一個總的結果：人們雖然是逐漸地、而且晚得驚人才做到，其間也不免一再重新陷入混淆和錯誤，但終究區分出了<span class="term">充足理由律</span><span class="term-en" lang="en">（principle of sufficient reason）</span>的兩種應用<a class="n" href="#s15n1">1</a>：一種用在判斷上，判斷要為真，總是必須有一個<mark>根據</mark>；另一種用在真實<span class="term">客體</span><span class="term-en" lang="en">（object）</span>的變化上，變化總是必須有一個<mark>原因</mark>。我們看到，在這兩種情況下，充足理由律都讓我們有權問「<b>為什麼</b>」；這是它本質上具有的特性<a class="n" href="#s15n2">2</a>。但是，我們有權問「為什麼」的所有情況，都包括在這兩種關係裡了嗎？<a class="n" href="#s15n3">3</a></p></div>
     <div class="notes">
       <div class="nt" id="s15n1"><span class="k">1</span><p>這就是第二章的成績單：從亞里斯多德到康德，大家花了兩千年才慢慢把兩者分開，中間還一再搞混。</p></div>
-      <div class="nt" id="s15n2"><span class="k">2</span><p>第一課 §4 說過，「為什麼」是一切科學之母。不管是哪一種，充足理由律的共同點就是：它讓我們可以問「為什麼」，而且預期一定有答案。</p></div>
+      <div class="nt" id="s15n2"><span class="k">2</span><p>第 1 課 §4 說過，「為什麼」是一切科學之母。不管是哪一種，充足理由律的共同點就是：它讓我們可以問「為什麼」，而且預期一定有答案。</p></div>
       <div class="nt" id="s15n3"><span class="k">3</span><p>這是本章的問題。如果「為什麼」只有兩種，第二章的區分就夠了；叔本華接下來要舉例說明，還有別的。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>如果我問：為什麼這個三角形的三條邊相等？答案是：因為三個角相等<a class="n" href="#s15n4">4</a>。那麼，角相等是邊相等的<b>原因</b>嗎？不是，因為這裡談的不是任何變化，所以也不是什麼必須有原因的結果<a class="n" href="#s15n5">5</a>。——它只是認識根據嗎？也不是，因為角相等不只是邊相等的證明，不只是一個判斷的根據：單憑概念，是永遠看不出「因為角相等，所以邊也必定相等」的；因為在「角相等」這個概念裡，並不包含「邊相等」這個概念<a class="n" href="#s15n6">6</a>。</p></div>
+    <div class="src"><p>如果我問：為什麼這個三角形的三條邊相等？答案是：因為三個角相等<a class="n" href="#s15n4">4</a>。那麼，角相等是邊相等的<b>原因</b>嗎？不是，因為這裡談的不是任何變化，所以也不是什麼必須有原因的結果<a class="n" href="#s15n5">5</a>。——它只是<span class="term">認識根據</span>嗎？也不是，因為角相等不只是邊相等的證明，不只是一個判斷的根據：單憑<span class="term">概念</span><span class="term-en" lang="en">（concept）</span>，是永遠看不出「因為角相等，所以邊也必定相等」的；因為在「角相等」這個概念裡，並不包含「邊相等」這個概念<a class="n" href="#s15n6">6</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s15n4"><span class="k">4</span><p>國中幾何的「等角對等邊」：三角形如果三個角都相等（各 60 度），三條邊就一定相等，反過來也一樣。叔本華選這個大家都知道是對的例子，是為了讓讀者專心看「為什麼」屬於哪一種。</p></div>
       <div class="nt" id="s15n5"><span class="k">5</span><p>原因只管「變化」。第二章 §10 叔本華說過：原因是讓新狀態出現的前一個狀態。三角形的角不會先相等、然後讓邊變得相等；兩者同時成立，也永遠一起成立，中間沒有任何事情「發生」。</p></div>
@@ -107,7 +111,7 @@
           <li>這裡：連結同一個圖形裡的<b>邊和角</b>。</li>
         </ul></div></div>
       <div class="nt" id="s15n8"><span class="k">8</span><div><p>「是這樣」德文是 <span class="de">So-seyn</span>。這是全書第三種形式「存在的充足理由律」第一次登場，§36 會正式命名，並回頭引用這個三角形例子。</p>
-        <p>「間接」的意思：角相等首先是邊之所以相等的根據；我們看出這層關係以後，它才順帶成為我們判斷「邊相等」的認識根據。§36 叔本華會補充：同一個關係，換一種形式來看，身分就不同。他舉溫度計為例：水銀柱上升，依因果律是變熱的結果，依認識根據律卻是我們判斷變熱的根據。第一課練習第 1 題就是這個例子。</p></div></div>
+        <p>「間接」的意思：角相等首先是邊之所以相等的根據；我們看出這層關係以後，它才順帶成為我們判斷「邊相等」的認識根據。§36 叔本華會補充：同一個關係，換一種形式來看，身分就不同。他舉溫度計為例：水銀柱上升，依因果律是變熱的結果，依認識根據律卻是我們判斷變熱的根據。第 1 課練習第 1 題就是這個例子。</p></div></div>
     </div>
   </div>
 
@@ -122,7 +126,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>這一點單憑概念無法理解，也無法藉概念說得更清楚；我們是完全直接地、<mark>直觀地</mark><a class="n" href="#s15n12">12</a>認識到它的，就像我們認識右和左的差別，以及取決於這個差別的一切，例如<mark>左手手套戴不進右手</mark><a class="n" href="#s15n13">13</a>。</p></div>
+    <div class="src"><p>這一點單憑概念無法理解，也無法藉概念說得更清楚；我們是完全直接地、<mark><span class="term">直觀</span>地</mark><a class="n" href="#s15n12">12</a>認識到它的，就像我們認識右和左的差別，以及取決於這個差別的一切，例如<mark>左手手套戴不進右手</mark><a class="n" href="#s15n13">13</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s15n12"><span class="k">12</span><p><span class="diff">英譯不同：</span>英譯把 <span class="de">intuitiv</span> 譯成 instinctively（本能地），容易誤解。叔本華說的不是本能，而是直觀：不經過概念，直接看出來。這個區別到第六章很重要。</p></div>
       <div class="nt" id="s15n13"><span class="k">13</span><p>左右兩隻手套大小、形狀完全一樣，用文字描述沒有任何差別，可是左手套怎麼轉都戴不進右手。這個差別只能「看」出來，說不出來。§36 叔本華自己會提到這是康德的例子：康德拿它論證空間是直觀，不是概念。</p></div>
@@ -140,11 +144,12 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>既然充足理由律所適用的情況，並不能全部歸結為邏輯的根據與歸結，以及原因與結果；那麼在這種劃分裡，<mark>分殊律</mark>一定沒有得到滿足<a class="n" href="#s15n14">14</a>。然而<mark>同質律</mark>迫使我們預設：這些情況不會無窮無盡地各不相同，而一定能歸結為某幾個<mark>屬</mark><a class="n" href="#s15n15">15</a>。在我嘗試做這個劃分之前，必須先確定：在所有情況中，充足理由律所特有的、作為它獨特性格的東西是什麼；因為類概念必須在屬概念之前確立<a class="n" href="#s15n16">16</a>。</p></div>
+    <div class="src"><p>既然充足理由律所適用的情況，並不能全部歸結為邏輯的根據與歸結，以及原因與結果；那麼在這種劃分裡，<mark><span class="term">分殊律</span><span class="term-en" lang="en">（law of specification）</span></mark>一定沒有得到滿足<a class="n" href="#s15n14">14</a>。然而<mark><span class="term">同質律</span></mark>迫使我們預設：這些情況不會無窮無盡地各不相同，而一定能歸結為某幾個<mark>屬</mark><a class="n" href="#s15n15">15</a>。在我嘗試做這個劃分之前，必須先確定：在所有情況中，充足理由律所特有的、作為它獨特性格的東西是什麼；因為類概念必須在屬概念之前確立<a class="n" href="#s15n16">16</a>。</p></div>
     <div class="notes">
-      <div class="nt" id="s15n14"><span class="k">14</span><p>回到第一課 §1 的兩條規則。<b>分殊律</b>（辨異）：前人只分出兩種，分得不夠細，因為三角形和時間兩種都放不進去。</p></div>
+      <div class="nt" id="s15n14"><span class="k">14</span><p>回到第 1 課 §1 的兩條規則。<b>分殊律</b>（辨異）：前人只分出兩種，分得不夠細，因為三角形和時間兩種都放不進去。</p></div>
       <div class="nt" id="s15n15"><span class="k">15</span><p><b>同質律</b>（求同）：可是也不能一個例子就算一種，那等於沒有分類。所以應該是「有限的幾種」。</p></div>
-      <div class="nt" id="s15n16"><span class="k">16</span><p>第一課 §1 的分類層級是：種 → 屬 → 類，一層比一層大。這裡的「類」是充足理由律整體，「屬」是它底下的幾種形式。先說清楚「整體的共同點是什麼」，再來分成幾種，就像生物課先定義「什麼是哺乳類」，再分貓科、犬科。§16 就在做這一步。<span class="diff">英譯不同：</span>英譯寫成 genus／species，和德文的層級名稱對不上，這裡依德文。</p></div>
+      <div class="nt" id="s15n16"><span class="k">16</span><div><p>第 1 課 §1 的分類層級是：種 → 屬 → 類，一層比一層大。這裡的「類」是充足理由律整體，「屬」是它底下的幾種形式。先說清楚「整體的共同點是什麼」，再來分成幾種，就像生物課先定義「什麼是哺乳類」，再分貓科、犬科。§16 就在做這一步。</p>
+        <p><span class="diff">英譯不同：</span>英譯寫成 genus／species，和德文的層級名稱對不上，這裡依德文。</p></div></div>
     </div>
   </div>
 
@@ -159,7 +164,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>我們認識的意識，以外感性和內感性（接受性）、知性和理性的樣貌出現<a class="n" href="#s16n1">1</a>；它分成<mark>主體</mark>和<mark>客體</mark>，此外什麼也不包含<a class="n" href="#s16n2">2</a>。</p></div>
+    <div class="src"><p>我們認識的意識，以外感性和內感性（接受性）、<span class="term">知性</span><span class="term-en" lang="en">（understanding）</span>和<span class="term">理性</span><span class="term-en" lang="en">（reason）</span>的樣貌出現<a class="n" href="#s16n1">1</a>；它分成<mark><span class="term">主體</span><span class="term-en" lang="en">（subject）</span></mark>和<mark><span class="term">客體</span></mark>，此外什麼也不包含<a class="n" href="#s16n2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s16n1"><span class="k">1</span><p>這一句把人的認識能力列了一遍，見名詞小卡：外感性（空間中的東西）、內感性（內心的變化）、知性（因果）、理性（概念）。接下來四章，每一章都會對應一種認識能力（知性、理性、純粹感性、內感官），見下面的「四個分支」。</p></div>
       <div class="nt" id="s16n2"><span class="k">2</span><p>任何意識都有兩邊：一邊是「我」在認識，一邊是「被我認識的東西」。你意識到任何東西，一定是「我」意識到「某個東西」，沒有第三樣。第 0 課編者序裡，叔本華在回信中說「主體一設定，客體就同時被設定」，就是這個意思。</p></div>
@@ -167,7 +172,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>當主體的客體，和當我們的<mark>表象</mark>，是同一回事。我們所有的表象都是主體的客體，主體所有的客體都是我們的表象<a class="n" href="#s16n3">3</a>。</p></div>
+    <div class="src"><p>當主體的客體，和當我們的<mark><span class="term">表象</span><span class="term-en" lang="en">（representation）</span></mark>，是同一回事。我們所有的表象都是主體的客體，主體所有的客體都是我們的表象<a class="n" href="#s16n3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s16n3"><span class="k">3</span><div><p>白話：一個東西只要「被我認識」，它就是「出現在我意識裡的東西」。叔本華主要著作的第一句「世界是我的表象」，就是從這裡來的。</p>
         <p>這裡談的是「被認識的世界」，不談「東西本身」是什麼。第 0 課叔本華的回信說「這裡還談不上物自身」，指的就是這一點。</p>
@@ -176,7 +181,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>可是我們發現：我們所有的表象，彼此之間都處在一種<mark>合乎法則的、就形式而言可以先天確定的連結</mark>之中<a class="n" href="#s16n4">4</a>；由於這種連結，<mark>沒有任何獨立自存、不依賴其他的東西，也沒有任何單獨的、孤立的東西，能成為我們的客體</mark><a class="n" href="#s16n5">5</a>。</p></div>
+    <div class="src"><p>可是我們發現：我們所有的表象，彼此之間都處在一種<mark>合乎法則的、就形式而言可以<span class="term">先天</span>確定的連結</mark>之中<a class="n" href="#s16n4">4</a>；由於這種連結，<mark>沒有任何獨立自存、不依賴其他的東西，也沒有任何單獨的、孤立的東西，能成為我們的客體</mark><a class="n" href="#s16n5">5</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s16n4"><span class="k">4</span><div><p>拆成兩半：</p>
         <ul>
@@ -196,9 +201,9 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>充足理由律以它的一般性所表達的，正是這種連結<a class="n" href="#s16n6">6</a>。從前面的討論我們已經可以看出，這種連結隨著客體種類的不同，會呈現不同的形態；為了標示這些形態，充足理由律也跟著修改它的說法<a class="n" href="#s16n7">7</a>；儘管如此，這種連結始終保有這一切形態的共同之處，而我們這條原則，以一般、抽象的方式來理解，說的就是這個共同之處。</p></div>
+    <div class="src"><p><span class="term">充足理由律</span>以它的一般性所表達的，正是這種連結<a class="n" href="#s16n6">6</a>。從前面的討論我們已經可以看出，這種連結隨著客體種類的不同，會呈現不同的形態；為了標示這些形態，充足理由律也跟著修改它的說法<a class="n" href="#s16n7">7</a>；儘管如此，這種連結始終保有這一切形態的共同之處，而我們這條原則，以一般、抽象的方式來理解，說的就是這個共同之處。</p></div>
     <div class="notes">
-      <div class="nt" id="s16n6"><span class="k">6</span><div><p>對照第一課 §5 的暫時公式：</p>
+      <div class="nt" id="s16n6"><span class="k">6</span><div><p>對照第 1 課 §5 的暫時公式：</p>
         <div class="vs">
           <div><b>沃爾夫（§5）</b><br>沒有任何東西是沒有理由的。<br><span style="color:var(--muted)">講的是「東西」。</span></div>
           <div><b>叔本華（§16）</b><br>我們的一切表象都彼此連結，沒有孤立的對象。<br><span style="color:var(--muted)">講的是「我們能認識的東西」。</span></div>
@@ -218,7 +223,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>依照同質律和分殊律更仔細地考察，這些關係會分成幾個確定的、彼此差別很大的<mark>屬</mark>，它們的數目可以歸結為<b>四</b>個；因為這個數目取決於<b>四</b>類，我們能當作客體的一切，也就是我們所有的表象，都分屬這四類<a class="n" href="#s16n9">9</a>。這幾類會在接下來四章提出並討論。</p></div>
+    <div class="src"><p>依照<span class="term">同質律</span><span class="term-en" lang="en">（law of homogeneity）</span>和<span class="term">分殊律</span>更仔細地考察，這些關係會分成幾個確定的、彼此差別很大的<mark>屬</mark>，它們的數目可以歸結為<b>四</b>個；因為這個數目取決於<b>四</b>類，我們能當作客體的一切，也就是我們所有的表象，都分屬這四類<a class="n" href="#s16n9">9</a>。這幾類會在接下來四章提出並討論。</p></div>
     <div class="notes">
       <div class="nt" id="s16n9"><span class="k">9</span><div><p>「四」是怎麼來的？不是叔本華隨便湊的，而是因為我們能認識的對象剛好分成四類：一類對象，配一種形式。四類分別是什麼，看下面的「四個分支」。</p>
         <p>用語提醒：這裡的「類」（<span class="de">Klasse</span>）是一般說的「類別」，和 §15 分類層級裡的「類」（<span class="de">Geschlecht</span>）是不同的德文字；「屬」（<span class="de">Gattung</span>）則和 §15 的「屬」相同。英譯把「屬」寫成 species。</p></div></div>
@@ -228,7 +233,7 @@
   <div class="row">
     <div class="src"><p>在每一類裡，我們都會看到充足理由律以不同的形態出現；但它到處都能用上面給出的說法來表達，從而顯示出它是同一條原則，而且是從這裡指出的根長出來的<a class="n" href="#s16n10">10</a>。</p></div>
     <div class="notes">
-      <div class="nt" id="s16n10"><span class="k">10</span><div><p>「上面給出的說法」：我認為指的是本節那句一般說法，也就是「一切表象都彼此有合乎法則的連結，沒有孤立的對象」。四種形式都能套進這句話，所以四種其實是同一條原則。這就是第一課說的：同質律（同一個根）和分殊律（四個分支）兩條規則都要顧到。</p>
+      <div class="nt" id="s16n10"><span class="k">10</span><div><p>「上面給出的說法」：我認為指的是本節那句一般說法，也就是「一切表象都彼此有合乎法則的連結，沒有孤立的對象」。四種形式都能套進這句話，所以四種其實是同一條原則。這就是第 1 課說的：同質律（同一個根）和分殊律（四個分支）兩條規則都要顧到。</p>
         <p>第 0 課叔本華的回信說：「我在《四重根》裡把客體，也就是表象，分成四類；在每一類裡面，充足理由律都在支配……」講的就是這一節。</p></div></div>
     </div>
   </div>
@@ -303,7 +308,7 @@
       <div class="in"><p>因果律只管時間中的事件，也就是一個狀態接著一個狀態；它不管時間本身。前一刻變成過去，不是被什麼原因推走的，下一刻一到，它就過去了。</p></div></details>
     <details><summary>3. 叔本華說「沒有孤立的東西能成為我們的對象」。請自己舉一個例子。</summary>
       <div class="in"><p>參考答案：想到「月亮」，它就在天空的某個位置、在某個時刻，旁邊有星星，也屬於「天體」這個概念。只要能說明它必然連到別的東西，就是好例子。</p></div></details>
-    <details><summary>4. §15 最後一段怎麼用到第一課的兩條規則？</summary>
+    <details><summary>4. §15 最後一段怎麼用到第 1 課的兩條規則？</summary>
       <div class="in"><p>分殊律：只分兩種不夠，三角形和時間放不進去，要再分。同質律：也不能無限多種，要歸成有限的幾種。而且要先找出全部的共同點（§16 的根），再分成幾個屬。</p></div></details>
     <details><summary>5. 把沃爾夫的「沒有任何東西是沒有理由的」換成叔本華的「我們的一切表象都彼此連結」，差別在哪裡？</summary>
       <div class="in"><p>前者講的是一切東西，好像可以拿去用在整個宇宙上；後者只講「我們能認識的東西」。所以這條原則有邊界，不能拿去問整個世界存在的理由（§52）。</p></div></details>

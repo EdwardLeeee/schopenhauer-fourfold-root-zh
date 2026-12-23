@@ -1,9 +1,10 @@
 "use strict";
-// 講義的閱讀控制：各節收合、顯示設定（記在 localStorage，各課共用）、課末的上一課／下一課連結。
+// 講義的閱讀控制：各節收合、顯示設定、點術語或註解編號浮出的小視窗、課末的上一課／下一課連結。
+// 設定只記在這台裝置的瀏覽器裡（localStorage），各課共用。
 // 原始碼是這個檔；reader.js 由它編譯，不要直接改 reader.js：
 //   npx -p typescript tsc --strict --target es2020 --lib es2020,dom reader.ts
-// 每一課在 <head> 裡、style.css 之後載入 reader.js（不加 defer），
-// 讓顯示設定在畫面出現之前就生效。
+// 每一課和目錄都在 <head> 裡、style.css 之後載入 reader.js（不加 defer），
+// 讓顯示設定在畫面出現之前就生效。術語的解釋在 terms.js，由 build-terms.ts 從各課的名詞小卡產生。
 // 存的是「關掉的項目」：設定面板裡沒勾的那些。
 const PREFS_KEY = "fourfold-reader-hidden";
 // 關掉 = 開頁時各節展開。
@@ -17,24 +18,58 @@ const OPTIONS = [
     ["tags", "小標籤（一句話、生活例子、第三版新增）"],
     ["eg", "生活例子"],
     ["en", "英譯對照"],
+    ["diff", "英譯校對（英譯不同）"],
 ];
-function loadOff() {
+// ---- 字級、外觀、註解和術語的顯示方式：每一項選一個 ----
+const LOOK_KEY = "fourfold-reader-look";
+const SIZES = [["小", 0.9], ["標準", 1], ["大", 1.15], ["特大", 1.3]];
+const THEMES = [["跟系統", "auto"], ["淺色", "light"], ["深色", "dark"]];
+const NOTE_MODES = [["直接顯示", "show"], ["點編號才看", "tap"]];
+const TERM_MODES = [["點了看", "tap"], ["加寫英文", "write"], ["不標", "none"]];
+const DARK = window.matchMedia("(prefers-color-scheme: dark)");
+// 讀 localStorage 裡的一份 JSON；沒有、壞掉或瀏覽器不給讀，都當作沒有。
+function readStore(key) {
     try {
-        const raw = localStorage.getItem(PREFS_KEY);
-        const list = raw ? JSON.parse(raw) : [];
-        return new Set(Array.isArray(list) ? list.filter((x) => typeof x === "string") : []);
+        return JSON.parse(localStorage.getItem(key) ?? "null");
     }
     catch {
-        return new Set();
+        return null;
     }
 }
-function saveOff(off) {
+function writeStore(key, value) {
     try {
-        localStorage.setItem(PREFS_KEY, JSON.stringify([...off]));
+        localStorage.setItem(key, JSON.stringify(value));
     }
     catch {
         // 瀏覽器不讓存就算了，這一頁照樣生效。
     }
+}
+function loadLook() {
+    const raw = (readStore(LOOK_KEY) ?? {});
+    const known = (list, v, other) => list.find(([, x]) => x === v)?.[1] ?? other;
+    return {
+        size: known(SIZES, raw.size, 1),
+        theme: known(THEMES, raw.theme, "auto"),
+        notes: known(NOTE_MODES, raw.notes, "show"),
+        terms: known(TERM_MODES, raw.terms, "tap"),
+    };
+}
+function applyLook(look) {
+    const root = document.documentElement;
+    root.style.setProperty("--fs", String(look.size));
+    root.dataset.theme = look.theme !== "auto" ? look.theme : DARK.matches ? "dark" : "light";
+    root.classList.toggle("notes-tap", look.notes === "tap");
+    root.classList.toggle("terms-write", look.terms === "write");
+    root.classList.toggle("terms-none", look.terms === "none");
+    for (const mark of document.querySelectorAll(".term"))
+        mark.tabIndex = look.terms === "none" ? -1 : 0;
+}
+function loadOff() {
+    const list = readStore(PREFS_KEY);
+    return new Set(Array.isArray(list) ? list.filter((x) => typeof x === "string") : []);
+}
+function saveOff(off) {
+    writeStore(PREFS_KEY, [...off]);
 }
 function applyHidden(off) {
     const root = document.documentElement;
@@ -128,8 +163,46 @@ function wireAnchors() {
         reveal(idFromHash(location.hash), true);
 }
 // ---- 顯示設定 ----
-function buildPrefs(off) {
-    const toc = document.querySelector("nav.toc");
+// 打開的面板不超過 bar 下方剩下的畫面；在頁首時導覽列還沒黏到頂端，位置比較低。
+function fitPanel(panel, bar, most = 1) {
+    const fit = () => {
+        if (panel.hidden)
+            return;
+        const room = window.innerHeight - bar.getBoundingClientRect().bottom - 20;
+        panel.style.maxHeight = Math.max(240, Math.min(room, window.innerHeight * most)) + "px";
+    };
+    window.addEventListener("scroll", fit, { passive: true });
+    window.addEventListener("resize", fit);
+    return fit;
+}
+// 一排互斥的按鈕，選中的那顆 aria-pressed="true"。
+function segment(name, choices, current, pick) {
+    const row = document.createElement("div");
+    row.className = "seg";
+    const title = document.createElement("span");
+    title.textContent = name;
+    const group = document.createElement("div");
+    group.setAttribute("role", "group");
+    group.setAttribute("aria-label", name);
+    for (const [label, value] of choices) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.setAttribute("aria-pressed", String(value === current));
+        b.addEventListener("click", () => {
+            for (const x of group.children)
+                x.setAttribute("aria-pressed", String(x === b));
+            pick(value);
+        });
+        group.appendChild(b);
+    }
+    row.append(title, group);
+    return row;
+}
+// 放在課文的導覽列；名詞對照表沒有導覽列，放在頁首，只留字級和深淺色。
+function buildPrefs(off, look) {
+    const lesson = document.querySelector("nav.toc");
+    const toc = lesson ?? document.querySelector("header.top");
     if (!toc)
         return;
     const wrap = document.createElement("div");
@@ -144,6 +217,38 @@ function buildPrefs(off) {
     panel.className = "prefs-panel";
     panel.id = "prefs-panel";
     panel.hidden = true;
+    const change = (part) => {
+        Object.assign(look, part);
+        applyLook(look);
+        writeStore(LOOK_KEY, look);
+    };
+    panel.append(segment("字級", SIZES, look.size, (size) => change({ size })), segment("外觀", THEMES, look.theme, (theme) => change({ theme })));
+    if (lesson) {
+        panel.append(segment("註解", NOTE_MODES, look.notes, (notes) => change({ notes })), segment("術語", TERM_MODES, look.terms, (terms) => change({ terms })), document.createElement("hr"));
+        buildLessonPrefs(panel, off);
+    }
+    const fit = fitPanel(panel, wrap);
+    const show = (open) => {
+        panel.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
+        fit();
+    };
+    btn.addEventListener("click", () => show(panel.hidden !== false));
+    document.addEventListener("click", (e) => {
+        if (!panel.hidden && !wrap.contains(e.target))
+            show(false);
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !panel.hidden) {
+            show(false);
+            btn.focus();
+        }
+    });
+    wrap.append(btn, panel);
+    toc.appendChild(wrap);
+}
+// 只有課文才有的設定：收合，和每一項要不要顯示。
+function buildLessonPrefs(panel, off) {
     const foldRow = document.createElement("label");
     const foldBox = document.createElement("input");
     foldBox.type = "checkbox";
@@ -191,23 +296,6 @@ function buildPrefs(off) {
         panel.appendChild(row);
     }
     syncDisabled();
-    const show = (open) => {
-        panel.hidden = !open;
-        btn.setAttribute("aria-expanded", String(open));
-    };
-    btn.addEventListener("click", () => show(panel.hidden !== false));
-    document.addEventListener("click", (e) => {
-        if (!panel.hidden && !wrap.contains(e.target))
-            show(false);
-    });
-    document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && !panel.hidden) {
-            show(false);
-            btn.focus();
-        }
-    });
-    wrap.append(btn, panel);
-    toc.appendChild(wrap);
 }
 // ---- 本課目錄：導覽列的完整標題太長，收成一顆按鈕，點開才列出 ----
 // 窄螢幕一律收起。寬螢幕在頁首整排列出，往下讀、導覽列黏到頂端之後才收起（nav.toc 加上 stuck）。
@@ -255,15 +343,7 @@ function buildToc() {
     panel.hidden = true;
     for (const a of links)
         panel.appendChild(a.cloneNode(true));
-    // 清單高度不超過導覽列下方剩下的畫面；在頁首時導覽列還沒黏到頂端，位置比較低。
-    const fit = () => {
-        if (panel.hidden)
-            return;
-        const room = window.innerHeight - nav.getBoundingClientRect().bottom - 12;
-        panel.style.maxHeight = Math.max(240, Math.min(room, window.innerHeight * 0.7)) + "px";
-    };
-    window.addEventListener("scroll", fit, { passive: true });
-    window.addEventListener("resize", fit);
+    const fit = fitPanel(panel, nav, 0.7);
     const show = (open) => {
         if (open) {
             // 標出正在讀的那一節
@@ -337,6 +417,201 @@ function buildToc() {
             show(true);
     });
 }
+function el(tag, className = "", ...children) {
+    const node = document.createElement(tag);
+    if (className)
+        node.className = className;
+    node.append(...children);
+    return node;
+}
+function buildPeek() {
+    const title = el("div", "peek-title");
+    const shut = el("button", "peek-close", "×");
+    shut.type = "button";
+    shut.setAttribute("aria-label", "關閉");
+    const body = el("div", "peek-body");
+    const box = el("div", "peek", el("div", "peek-head", title, shut), body);
+    box.hidden = true;
+    box.tabIndex = -1;
+    box.setAttribute("role", "dialog");
+    document.body.appendChild(box);
+    let from;
+    const close = () => {
+        if (box.hidden)
+            return;
+        const inside = box.contains(document.activeElement);
+        box.hidden = true;
+        from?.classList.remove("on");
+        if (inside)
+            from?.focus({ preventScroll: true }); // 鍵盤使用者回到剛才點的地方
+        from = undefined;
+    };
+    const place = () => {
+        if (!from || box.hidden)
+            return;
+        const a = from.getBoundingClientRect();
+        const b = box.getBoundingClientRect();
+        if (NARROW.matches) {
+            // 視窗在底部：點的字若會被蓋住，就把頁面往上推到剛好露出來
+            const hidden = a.bottom + 16 - (window.innerHeight - b.height);
+            if (hidden > 0)
+                window.scrollBy({ top: hidden, behavior: "smooth" });
+            return;
+        }
+        const below = a.bottom + 8 + b.height <= window.innerHeight;
+        const top = below || a.top < b.height + 8 ? a.bottom + 8 : a.top - b.height - 8;
+        const left = Math.max(12, Math.min(a.left, document.documentElement.clientWidth - b.width - 12));
+        box.style.setProperty("--x", left + window.scrollX + "px");
+        box.style.setProperty("--y", top + window.scrollY + "px");
+    };
+    const open = (target, heading, content) => {
+        if (from === target)
+            return close(); // 再點一次就收起
+        from?.classList.remove("on");
+        from = target;
+        target.classList.add("on");
+        title.textContent = heading;
+        box.setAttribute("aria-label", heading);
+        body.replaceChildren(...content);
+        body.scrollTop = 0;
+        box.hidden = false;
+        place();
+        box.focus({ preventScroll: true });
+    };
+    shut.addEventListener("click", close);
+    document.addEventListener("click", (e) => {
+        const t = e.target;
+        if (box.hidden || !document.contains(t))
+            return;
+        if (box.contains(t) ? t.closest("a") : !from?.contains(t))
+            close(); // 點旁邊，或點了小視窗裡的連結
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape")
+            close();
+    });
+    // 手機：在標題列往下滑也能關
+    let startY = 0;
+    box.addEventListener("touchstart", (e) => { startY = e.touches[0].clientY; }, { passive: true });
+    box.addEventListener("touchend", (e) => {
+        if (NARROW.matches && body.scrollTop <= 0 && e.changedTouches[0].clientY - startY > 60)
+            close();
+    }, { passive: true });
+    NARROW.addEventListener("change", close);
+    return open;
+}
+function buildTerms(openPeek) {
+    const show = (mark) => {
+        const found = window.fourfoldTerms?.[mark.dataset.k ?? mark.textContent ?? ""];
+        if (!found || document.documentElement.classList.contains("terms-none"))
+            return;
+        // 有好幾張小卡時，用離這一課最近、已經讀過的那張；都在後面就用最早的。
+        const lesson = Number(/第(\d+)[課章]/.exec(decodeURI(location.pathname))?.[1]); // 檔名是「第4課-….html」
+        const term = found.filter((t) => t.lesson <= lesson).pop() ?? found[0];
+        const words = el("p", "peek-words");
+        for (const [lang, word] of [["en", term.en], ["de", term.de], ["la", term.la]]) {
+            if (!word)
+                continue;
+            const w = el("span", "", word);
+            w.lang = lang;
+            words.appendChild(w);
+        }
+        const text = el("p");
+        text.innerHTML = term.text; // 內容來自自己的名詞小卡
+        const more = el("p", "peek-more");
+        const card = el("a", "", `第 ${term.lesson} 課小卡`);
+        card.href = term.at;
+        const all = el("a", "", "名詞對照表");
+        all.href = "名詞對照表.html";
+        more.append(card, all);
+        const parts = [words, text];
+        if (term.note)
+            parts.splice(1, 0, el("p", "peek-note", term.note));
+        openPeek(mark, term.zh, [...parts, more]);
+    };
+    for (const mark of document.querySelectorAll(".term")) {
+        mark.setAttribute("role", "button");
+        mark.setAttribute("aria-haspopup", "dialog");
+    }
+    document.addEventListener("click", (e) => {
+        const mark = e.target.closest(".term");
+        if (mark)
+            show(mark);
+    });
+    document.addEventListener("keydown", (e) => {
+        const mark = e.target.closest?.(".term");
+        if (!mark || (e.key !== "Enter" && e.key !== " "))
+            return;
+        e.preventDefault();
+        show(mark);
+    });
+}
+// 註解編號：寬螢幕的註解就在右邊，標亮它、必要時才捲動；
+// 窄螢幕，或設定成「點編號才看」時，在小視窗裡看，正文不動。
+function buildNotes(openPeek) {
+    const copy = (note) => {
+        const inner = note.classList.contains("nt") ? note.lastElementChild ?? note : note;
+        const box = inner.cloneNode(true);
+        box.removeAttribute("id");
+        box.classList.add("peek-text");
+        for (const x of box.querySelectorAll("[id]"))
+            x.removeAttribute("id");
+        return [box];
+    };
+    const inPeek = () => NARROW.matches || document.documentElement.classList.contains("notes-tap");
+    document.addEventListener("click", (e) => {
+        const num = e.target.closest('a.n[href^="#"]');
+        const note = num && document.getElementById(idFromHash(num.hash));
+        if (!num || !note)
+            return;
+        if (inPeek()) {
+            e.preventDefault();
+            openPeek(num, /^\d+$/.test(num.textContent ?? "") ? `註解 ${num.textContent}` : num.textContent ?? "", copy(note));
+            return;
+        }
+        e.preventDefault();
+        note.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        note.classList.remove("hit");
+        requestAnimationFrame(() => note.classList.add("hit"));
+    });
+    document.addEventListener("animationend", (e) => e.target.classList.remove("hit"));
+    // 整條都在講英譯差異的註解：關掉「英譯校對」時，連同正文裡的編號一起收起
+    for (const note of document.querySelectorAll(".nt")) {
+        const parts = [...note.querySelectorAll("p")];
+        if (!parts.every((p) => p.querySelector(":scope > .diff")))
+            continue;
+        note.classList.add("diff-only");
+        if (note.id)
+            document.querySelector(`a.n[href="#${note.id}"]`)?.classList.add("diff-only");
+    }
+    // 沒有編號的補充註解：「點編號才看」時，在那一段的最後放一顆按鈕
+    for (const row of document.querySelectorAll(".row")) {
+        const extra = [...row.querySelectorAll(".nt")].filter((n) => n.querySelector(":scope > .k.t"));
+        const last = row.querySelector(".src > p:not(.fn-orig):last-of-type, .src > blockquote:last-child > p:last-child");
+        if (extra.length === 0 || !last)
+            continue;
+        const btn = el("button", "n-more", "＋補充");
+        btn.type = "button";
+        btn.addEventListener("click", () => openPeek(btn, "補充", extra.flatMap(copy)));
+        last.appendChild(btn);
+    }
+}
+// ---- 名詞對照表：輸入什麼，就只留下中、英、德文裡有那個字的列 ----
+function buildFind() {
+    const input = document.querySelector(".find");
+    const none = document.querySelector(".none");
+    if (!input || !none)
+        return;
+    const rows = [...document.querySelectorAll(".glossary tbody tr")];
+    const words = rows.map((r) => [...r.cells].slice(0, 3).map((c) => c.textContent).join(" ").toLowerCase());
+    const find = () => {
+        const want = input.value.trim().toLowerCase();
+        rows.forEach((r, i) => { r.hidden = !words[i].includes(want); });
+        none.hidden = rows.some((r) => !r.hidden);
+    };
+    input.addEventListener("input", find);
+    find(); // 按上一頁回來時，瀏覽器會留著剛才輸入的字
+}
 // ---- 課末導覽：複製頁首那一排，放在頁尾之前 ----
 function buildEndNav() {
     const nav = document.querySelector("header.top .lessonnav");
@@ -349,15 +624,33 @@ function buildEndNav() {
 }
 // ---- 啟動 ----
 const offPrefs = loadOff();
+const look = loadLook();
 applyHidden(offPrefs);
-if (!offPrefs.has(FOLD_KEY))
-    document.documentElement.classList.add("fold-pending");
-document.documentElement.classList.add("toc-js");
+applyLook(look);
+DARK.addEventListener("change", () => applyLook(look));
+// 目錄和名詞對照表在 <html> 上有 data-page；它們沒有要收合的節，也沒有導覽列。
+const isLesson = !document.documentElement.dataset.page;
+if (isLesson) {
+    if (!offPrefs.has(FOLD_KEY))
+        document.documentElement.classList.add("fold-pending");
+    document.documentElement.classList.add("toc-js");
+}
 document.addEventListener("DOMContentLoaded", () => {
+    if (!isLesson) {
+        if (document.documentElement.dataset.page === "terms") {
+            buildPrefs(offPrefs, look);
+            buildFind();
+        }
+        return; // 目錄只跟著字級和深淺色變，沒有別的功能
+    }
     buildFolds(!offPrefs.has(FOLD_KEY));
     buildToc();
-    buildPrefs(offPrefs);
+    buildPrefs(offPrefs, look);
     trackNavHeight();
     buildEndNav();
+    const openPeek = buildPeek();
+    buildTerms(openPeek);
+    buildNotes(openPeek);
+    applyLook(look); // 頁面內容出現之後再套一次，術語才能用鍵盤選到
     wireAnchors();
 });

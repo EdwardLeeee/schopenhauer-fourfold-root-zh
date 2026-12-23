@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四重根導讀 · 第五章（二）理性（上）</title>
+<meta name="description" content="叔本華《論充足理由律的四重根》逐節導讀，第 10 課：§34 上　理性是什麼。中文全譯、白話註解、英譯對照。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="四重根導讀 · 第五章（二）理性（上）">
+<meta property="og:description" content="叔本華《論充足理由律的四重根》逐節導讀，第 10 課：§34 上　理性是什麼。中文全譯、白話註解、英譯對照。">
 <link rel="stylesheet" href="style.css">
 <script src="reader.js"></script>
+<script src="terms.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -14,7 +19,7 @@
   <div class="eyebrow">叔本華《論充足理由律的四重根》逐節導讀</div>
   <h1>第五章（二）　理性（上）（§34）</h1>
   <p class="sub">原文對照白話註解 · 第 10 課 · 正文全譯，無刪減</p>
-  <div class="lessonnav"><a href="第9課-第五章之一-概念與真理.html">← 第 9 課　第五章（一）概念與真理</a><a href="第11課-第五章之三-理性下.html">第 11 課　第五章（三）理性（下） →</a><a href="目錄.html">全書目錄</a></div>
+  <div class="lessonnav"><a class="prev" rel="prev" href="第9課-第五章之一-概念與真理.html"><small>← 第 9 課</small>第五章（一）概念與真理</a><a class="up" href="目錄.html">全書目錄</a><a class="next" rel="next" href="第11課-第五章之三-理性下.html"><small>第 11 課 →</small>第五章（三）理性（下）</a></div>
 </header>
 
 <nav class="toc">
@@ -41,8 +46,7 @@
     </ol>
     <p style="margin:8px 0 0">這一課罵人的段落很多，對象是黑格爾和當時的大學哲學教授。第 0 課的<a href="第0課-書名頁與序言.html#author">作者序</a>已經讓你看過他的火氣；這裡照原文全譯，註解只說明他在批評什麼。</p>
   </div>
-  <div class="box">
-    <h3>關於這一課的翻譯</h3>
+  <details class="about"><summary>關於這一課的翻譯</summary>
     <ul>
       <li>正文每一句都有翻譯，沒有刪減。依德文 1864 年第三版，主要用備用掃描 B。</li>
       <li>各小段的標題（例如「改名與捏造」）是我加的，原書 §34 沒有小標。</li>
@@ -50,29 +54,29 @@
       <li>德文加寬字距強調的詞，左欄用<b>粗體</b>表示。</li>
       <li>第三版新增的一段用<span class="tag-add">第三版新增</span>標出。德文和英譯有出入的地方，註解裡用<span class="diff">「英譯不同」</span>標出。</li>
     </ul>
-  </div>
+  </details>
 </section>
 
 <section id="cards">
   <h3>名詞小卡（本課新出現或特別重要的詞）</h3>
   <div class="cards">
-    <div class="card"><b>理性</b><span class="o">Vernunft</span>
+    <div class="card" id="card1"><b>理性</b><span class="o"><span lang="en">reason</span><span lang="de">Vernunft</span><small>英譯本寫成大寫的 Reason</small></span>
       <p>叔本華的用法：形成概念、運用語言、推理的能力。只有人有。第二類客體（概念）就是它的產物。</p></div>
-    <div class="card"><b>知性</b><span class="o">Verstand</span>
+    <div class="card" id="card2"><b>知性</b><span class="o"><span lang="en">understanding</span><span lang="de">Verstand</span></span>
       <p>複習：看出因果、把感覺變成直觀世界的能力（第四章）。動物也有。</p></div>
-    <div class="card"><b>推論的</b><span class="o">diskursiv</span>
+    <div class="card" id="card3"><b>推論的</b><span class="o"><span lang="en">discursive</span><span lang="de">diskursiv</span></span>
       <p>一步一步、從一個概念走到另一個概念的認識方式；相對於「一眼看出」的直觀。</p></div>
-    <div class="card"><b>形式與質料</b><span class="o">Form · Stoff / Materie</span>
+    <div class="card" id="card4"><b>形式與質料</b><span class="o"><span lang="en">form · matter</span><span lang="de">Form · Stoff / Materie</span></span>
       <p>形式是認識的「模子」（空間、時間、因果、邏輯規則），質料是填進去的「內容」。叔本華：形式是天生的，內容全部來自外面。</p></div>
-    <div class="card"><b>理念</b><span class="o">Idee</span>
+    <div class="card" id="card5"><b>理念</b><span class="o"><span lang="en">Idea</span><span lang="de">Idee</span></span>
       <p>叔本華只承認柏拉圖的意思：永恆不變的原型。他批評當時的德國哲學把這個詞用得空洞又神秘。</p></div>
-    <div class="card"><b>超感官的東西</b><span class="o">das Uebersinnliche</span>
+    <div class="card" id="card6"><b>超感官的東西</b><span class="o"><span lang="en">the supersensible</span><span lang="de">das Uebersinnliche</span><small>英譯本用 the supersensuous</small></span>
       <p>超出一切可能經驗的東西，例如上帝、不朽的靈魂。</p></div>
-    <div class="card"><b>絕對者</b><span class="o">das Absolute</span>
+    <div class="card" id="card7"><b>絕對者</b><span class="o"><span lang="en">the Absolute</span><span lang="de">das Absolute</span></span>
       <p>不依賴任何別的東西的最終根據。叔本華在 §20 說它其實是喬裝過的宇宙論證明。</p></div>
-    <div class="card"><b>天生的觀念</b><span class="o">angeborne Ideen</span>
+    <div class="card" id="card8"><b>天生的觀念</b><span class="o"><span lang="en">innate ideas</span><span lang="de">angeborne Ideen</span></span>
       <p>不靠經驗、生下來就有的知識內容。洛克全面否認它；叔本華認為只有「形式」是天生的。</p></div>
-    <div class="card"><b>邏輯學、理性學說</b><span class="o">Logik · Vernunftlehre</span>
+    <div class="card" id="card9"><b>邏輯學、理性學說</b><span class="o"><span lang="en">logic · theory of reason</span><span lang="de">Logik · Vernunftlehre</span></span>
       <p>把理性自然的運作方式寫成規則的學問。以前的德國人把邏輯學叫做「理性學說」。</p></div>
   </div>
 
@@ -88,12 +92,12 @@
 
 <!-- ============================== §34 (一) ============================== -->
 <section>
-  <h2 id="s34a">§34（一）　理性是什麼<span class="de">Die Vernunft · S. 110–111</span></h2>
+  <h2 id="s34a">§34（一）　理性是什麼<span class="de">Die Vernunft</span><span class="pg">原書第 110–111 頁</span></h2>
   <div class="gist">形成概念、運用語言的能力，就是自古以來被當成人類特權的「理性」；從古希臘、西塞羅到康德，所有哲學家都這樣理解。</div>
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>由於本章所考察的這一類表象只屬於人<a class="n" href="#a1">1</a>，而且一切使人的生活和動物的生活如此強烈地不同、並使人遠勝於動物的東西，如前面已經證明的，都建立在人擁有這類表象的能力上；那麼，這種能力顯然而且無可爭議地，就構成了自古以來被譽為人類特權的那個<b>理性</b>。同樣，一切在任何時代、被任何民族明確看作理性——<span class="gr">λόγος, λόγιμον, λογιστικόν</span>, <span class="la">ratio, la ragione, la razon, la raison, reason</span>——的表現或成就的東西<a class="n" href="#a2">2</a>，顯然都可以歸結為：只有抽象的、推論的、反省的、受語詞制約的間接認識才可能做到的事，而不是單純直觀的、直接的、感性的、動物也有份的認識能做到的事。</p></div>
+    <div class="src"><p>由於本章所考察的這一類<span class="term">表象</span><span class="term-en" lang="en">（representation）</span>只屬於人<a class="n" href="#a1">1</a>，而且一切使人的生活和動物的生活如此強烈地不同、並使人遠勝於動物的東西，如前面已經證明的，都建立在人擁有這類表象的能力上；那麼，這種能力顯然而且無可爭議地，就構成了自古以來被譽為人類特權的那個<b><span class="term">理性</span><span class="term-en" lang="en">（reason）</span></b>。同樣，一切在任何時代、被任何民族明確看作理性——<span class="gr">λόγος, λόγιμον, λογιστικόν</span>, <span class="la">ratio, la ragione, la razon, la raison, reason</span>——的表現或成就的東西<a class="n" href="#a2">2</a>，顯然都可以歸結為：只有抽象的、<span class="term">推論的</span><span class="term-en" lang="en">（discursive）</span>、反省的、受語詞制約的間接認識才可能做到的事，而不是單純直觀的、直接的、<span class="term">感性</span>的、動物也有份的認識能做到的事。</p></div>
     <div class="notes">
       <div class="nt" id="a1"><span class="k">1</span><p>「這一類表象」就是第二類客體：<b>概念</b>。第五章開頭（§26，見<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>）說過，只有人有概念，所以只有人會說話、會笑。</p></div>
       <div class="nt" id="a2"><span class="k">2</span><p>這一串是「理性」在各種語言裡的說法：希臘文三個詞，再加上拉丁文、義大利文、西班牙文、法文、英文。叔本華的論證是：不管哪種語言，人們說「理性」時，指的都是會用概念和語言思考的那種能力。</p></div>
@@ -108,7 +112,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>一切哲學家，在任何地方、任何時代，都是在這個意義上談論理性的，一直到康德；康德自己也還把理性規定為原理的能力和推論的能力<a class="n" href="#a4">4</a>；雖然不可否認，是他為後來的種種曲解提供了起因。關於所有哲學家在這一點上的一致，以及關於理性的真正本性——相對於本世紀哲學教授們對理性概念的竄改——我已經詳細談過：在《作為意志和表象的世界》第一卷 §8，以及附錄（第二版第 577–585 頁，第三版第 610–620 頁），還有第二卷第 6 章；最後也在《倫理學的兩個基本問題》第 148–154 頁（第二版第 146–151 頁）。所以我不必把那裡說過的一切在這裡重複，而是接著它，做下面幾點考察。</p></div>
+    <div class="src"><p>一切哲學家，在任何地方、任何時代，都是在這個意義上談論理性的，一直到康德；康德自己也還把理性規定為原理的能力和推論的能力<a class="n" href="#a4">4</a>；雖然不可否認，是他為後來的種種曲解提供了起因。關於所有哲學家在這一點上的一致，以及關於理性的真正本性——相對於本世紀哲學教授們對理性<span class="term">概念</span><span class="term-en" lang="en">（concept）</span>的竄改——我已經詳細談過：在《作為意志和表象的世界》第一卷 §8，以及附錄（第二版第 577–585 頁，第三版第 610–620 頁），還有第二卷第 6 章；最後也在《倫理學的兩個基本問題》第 148–154 頁（第二版第 146–151 頁）。所以我不必把那裡說過的一切在這裡重複，而是接著它，做下面幾點考察。</p></div>
     <div class="notes">
       <div class="nt" id="a4"><span class="k">4</span><p>「原理的能力和推論的能力」：從一般的原理推出結論，例如「人都會死，蘇格拉底是人，所以蘇格拉底會死」。叔本華同意這個定義。他說康德「提供了起因」，指的是康德的「實踐理性」和「理性的理念」，後人從這裡把理性吹成一種神秘能力。這段來龍去脈在<a href="第11課-第五章之三-理性下.html">第 11 課</a>。</p></div>
     </div>
@@ -123,12 +127,12 @@
 
 <!-- ============================== §34 (二) ============================== -->
 <section>
-  <h2 id="s34b">§34（二）　教授們把理性改名，再捏造一個能力<span class="de">S. 111–113</span></h2>
+  <h2 id="s34b">§34（二）　教授們把理性改名，再捏造一個能力<span class="pg">原書第 111–113 頁</span></h2>
   <div class="gist">哲學教授們把形成概念的能力改叫「知性」，空出「理性」這個名字，給一個捏造的能力用：能直接認識上帝、超越一切經驗的能力。至於這個能力怎麼認識，他們說法不一：有人說「看」，有人說「聽」，有人說只是「預感」。</div>
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>哲學教授們認為應該這樣做：那個使人和動物區別開來、藉著反省和概念來思考和斟酌的能力——它需要語言，也使人能夠運用語言；人的審慎，以及隨之而來的人類一切成就，都繫於它；因此一切民族、也包括一切哲學家，向來都是這樣、在這個意義上理解它——要把它原來的名稱拿掉，不再叫它<b>理性</b>，而是違反一切語言習慣和健全的分寸感，叫它<b>知性</b>；並且把從它而來的一切，也都叫做「知性的」（<span class="de">verständig</span>），而不叫「理性的」（<span class="de">vernünftig</span>）<a class="n" href="#b1">1</a>：結果總是彆扭笨拙，甚至像一個走了調的音。</p></div>
+    <div class="src"><p>哲學教授們認為應該這樣做：那個使人和動物區別開來、藉著反省和<span class="term">概念</span>來思考和斟酌的能力——它需要語言，也使人能夠運用語言；人的審慎，以及隨之而來的人類一切成就，都繫於它；因此一切民族、也包括一切哲學家，向來都是這樣、在這個意義上理解它——要把它原來的名稱拿掉，不再叫它<b><span class="term">理性</span></b>，而是違反一切語言習慣和健全的分寸感，叫它<b><span class="term">知性</span><span class="term-en" lang="en">（understanding）</span></b>；並且把從它而來的一切，也都叫做「知性的」（<span class="de">verständig</span>），而不叫「理性的」（<span class="de">vernünftig</span>）<a class="n" href="#b1">1</a>：結果總是彆扭笨拙，甚至像一個走了調的音。</p></div>
     <div class="notes">
       <div class="nt" id="b1"><span class="k">1</span><p>這是一場「搶名字」的爭議。叔本華的用法是：知性＝直觀因果（動物也有），理性＝概念思考（只有人有）。當時流行的用法把概念思考改叫「知性」，把「理性」升格成更高的能力。（我的補充：黑格爾哲學正是這樣區分的：「知性」是僵硬分割的思考，「理性」才能把握真理整體。）</p></div>
     </div>
@@ -149,7 +153,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>原來他們需要理性的位置和名稱，給一個捏造出來、虛構出來——更正確、更老實地說，是完全謊稱出來——的能力用；這個能力要幫他們擺脫康德使他們陷入的困境<a class="n" href="#b4">4</a>：一個直接的、形上學的認識能力，也就是能超越一切可能經驗、把握物自身的世界及其關係的認識能力；因此它首先是一種「上帝意識」（<span class="de">Gottesbewußtseyn</span>），也就是說，它直接認識主上帝，還先天地構造出上帝是怎樣創造世界的；或者，如果這說法太平庸，就構造出上帝怎樣藉著某種多少是必然的生命過程，把世界從自身中趕出來、在某種程度上生出來；或者——這是最方便的辦法，雖然極其滑稽——依照大人物在接見結束時的習慣，只是把世界「打發走」，讓它自己站起來，愛往哪裡走就往哪裡走<a class="n" href="#b5">5</a>。</p></div>
+    <div class="src"><p>原來他們需要理性的位置和名稱，給一個捏造出來、虛構出來——更正確、更老實地說，是完全謊稱出來——的能力用；這個能力要幫他們擺脫康德使他們陷入的困境<a class="n" href="#b4">4</a>：一個直接的、形上學的認識能力，也就是能超越一切可能經驗、把握<span class="term">物自身</span><span class="term-en" lang="en">（thing in itself）</span>的世界及其關係的認識能力；因此它首先是一種「上帝意識」（<span class="de">Gottesbewußtseyn</span>），也就是說，它直接認識主上帝，還<span class="term">先天</span>地構造出上帝是怎樣創造世界的；或者，如果這說法太平庸，就構造出上帝怎樣藉著某種多少是必然的生命過程，把世界從自身中趕出來、在某種程度上生出來；或者——這是最方便的辦法，雖然極其滑稽——依照大人物在接見結束時的習慣，只是把世界「打發走」，讓它自己站起來，愛往哪裡走就往哪裡走<a class="n" href="#b5">5</a>。</p></div>
     <div class="notes">
       <div class="nt" id="b4"><span class="k">4</span><p><b>康德使他們陷入的困境</b>：康德的《純粹理性批判》證明，理論上的認識只到經驗為止，上帝、靈魂、世界整體都無法證明（參見<a href="第2章-前人的學說.html#s13">第 2 課 §13</a>、<a href="第4課-第四章之一-現實世界.html">第 4 課</a>）。這對靠神學吃飯的哲學很不利，所以叔本華說他們需要一個「能直接認識上帝的理性」來補救。</p></div>
       <div class="nt" id="b5"><span class="k">5</span><div><p>三種講法，對應三種「上帝和世界」的關係：</p>
@@ -169,7 +173,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>人們如此厚顏地把這一切智慧都推給理性，把理性解釋成一種「超感官事物的能力」，或者「理念的能力」，簡單說，一種在我們之內、直接為<b>形上學</b>而設、像神諭一樣的能力。不過，關於它用什麼方式知覺那一切榮耀和超感官的感知，五十年來這些門徒之間意見分歧很大。照最大膽的人說，它對絕對者有一種直接的理性直觀，或者隨你喜歡，也可以說是對無限者、以及無限者向有限者的演化的直觀<a class="n" href="#b7">7</a>。照另一些比較謙虛的人說，它與其說是在看，不如說是在聽：它並不真的直觀，而只是聽取（<span class="de">vernimmt</span>）在這樣一個雲中鵓鴣國（<span class="gr">νεφελοκοκκυγία</span>）裡發生的事，然後忠實地轉述給所謂的知性，知性再據此寫出哲學綱要<a class="n" href="#b8">8</a>。</p></div>
+    <div class="src"><p>人們如此厚顏地把這一切智慧都推給理性，把理性解釋成一種「超感官事物的能力」，或者「<span class="term">理念</span><span class="term-en" lang="en">（Idea）</span>的能力」，簡單說，一種在我們之內、直接為<b>形上學</b>而設、像神諭一樣的能力。不過，關於它用什麼方式知覺那一切榮耀和<span class="term" data-k="超感官的東西">超感官</span><span class="term-en" lang="en">（supersensible）</span>的感知，五十年來這些門徒之間意見分歧很大。照最大膽的人說，它對<span class="term">絕對者</span><span class="term-en" lang="en">（the Absolute）</span>有一種直接的理性<span class="term">直觀</span><span class="term-en" lang="en">（intuition）</span>，或者隨你喜歡，也可以說是對無限者、以及無限者向有限者的演化的直觀<a class="n" href="#b7">7</a>。照另一些比較謙虛的人說，它與其說是在看，不如說是在聽：它並不真的直觀，而只是聽取（<span class="de">vernimmt</span>）在這樣一個雲中鵓鴣國（<span class="gr">νεφελοκοκκυγία</span>）裡發生的事，然後忠實地轉述給所謂的知性，知性再據此寫出哲學綱要<a class="n" href="#b8">8</a>。</p></div>
     <div class="notes">
       <div class="nt" id="b7"><span class="k">7</span><p>「理性直觀」「絕對者」「無限向有限演化」，都是謝林、黑格爾一派的用語（我的補充）。照他們說，理性能像眼睛看東西一樣，直接「看見」宇宙的最終根據。</p></div>
       <div class="nt" id="b8"><span class="k">8</span><p><b>雲中鵓鴣國</b>：（我的補充）出自古希臘喜劇作家阿里斯托芬的《鳥》，鳥兒在雲端蓋的城，後來成了「空中樓閣、幻想國度」的代稱。</p></div>
@@ -195,12 +199,12 @@
 
 <!-- ============================== §34 (三) ============================== -->
 <section>
-  <h2 id="s34c">§34（三）　「理念」被弄得神秘兮兮<span class="de">S. 113–114</span></h2>
+  <h2 id="s34c">§34（三）　「理念」被弄得神秘兮兮<span class="pg">原書第 113–114 頁</span></h2>
   <div class="gist">叔本華只承認柏拉圖意義的「理念」。德國哲學一說「理念」就飄飄然；追問到底是什麼，得到的不是空話，就是上帝、靈魂、自由、「絕對者」、「真善美」這些貧乏的抽象概念。</div>
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>我的讀者知道，我只承認「理念」（<span class="de">Idee</span>）這個詞原本的意義，也就是柏拉圖的意義，而且我已經特別在主要著作的第三篇裡，詳細闡述過它<a class="n" href="#c1n">1</a>。另一方面，法國人和英國人把 <span class="la">idée</span> 或 <span class="la">idea</span> 這個詞理解成一種很日常、卻完全確定而清楚的意思。相反地，對德國人一說起理念（尤其是把它唸成「<span class="de">Uedähen</span>」的時候<a class="n" href="#c2n">2</a>），他就開始頭暈，一切清醒都離他而去，他覺得自己好像要坐熱氣球升空了。</p></div>
+    <div class="src"><p>我的讀者知道，我只承認「<span class="term">理念</span>」（<span class="de">Idee</span>）這個詞原本的意義，也就是柏拉圖的意義，而且我已經特別在主要著作的第三篇裡，詳細闡述過它<a class="n" href="#c1n">1</a>。另一方面，法國人和英國人把 <span class="la">idée</span> 或 <span class="la">idea</span> 這個詞理解成一種很日常、卻完全確定而清楚的意思。相反地，對德國人一說起理念（尤其是把它唸成「<span class="de">Uedähen</span>」的時候<a class="n" href="#c2n">2</a>），他就開始頭暈，一切清醒都離他而去，他覺得自己好像要坐熱氣球升空了。</p></div>
     <div class="notes">
       <div class="nt" id="c1n"><span class="k">1</span><div><p><b>三種「理念」</b>：</p>
         <ul>
@@ -208,7 +212,8 @@
           <li>法文、英文的 idea：任何一個想法、觀念，很普通，但很清楚。</li>
           <li>當時的德國哲學：某種高深莫測、只有「理性」才把握得到的東西。叔本華反對的是這一種。</li>
         </ul></div></div>
-      <div class="nt" id="c2n"><span class="k">2</span><p>「<span class="de">Uedähen</span>」是叔本華模仿有人把 <span class="de">Ideen</span>（理念，複數）拖長了、裝腔作勢地唸出來的樣子。<span class="diff">英譯不同（書上第 113 頁）：</span>德文這個括號在正文裡；英譯把它從正文拿掉，改放在譯者註裡（「Here Schopenhauer adds…」）。這是譯者的處理方式，不是漏譯。</p></div>
+      <div class="nt" id="c2n"><span class="k">2</span><div><p>「<span class="de">Uedähen</span>」是叔本華模仿有人把 <span class="de">Ideen</span>（理念，複數）拖長了、裝腔作勢地唸出來的樣子。</p>
+        <p><span class="diff">英譯不同（書上第 113 頁）：</span>德文這個括號在正文裡；英譯把它從正文拿掉，改放在譯者註裡。</p></div></div>
     </div>
   </div>
 
@@ -220,14 +225,14 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>可是，如果人們不被唬住，而是追問：被規定為理性所掌握的那些理念，究竟是什麼？那麼他得到的解釋，通常是一堆高調、空洞、混亂的辭藻，用一層套一層、長得要命的句子寫成；讀者要是沒有在讀到一半時就睡著，讀完時也多半處在昏沉狀態，而不是得到了教益；甚至可能起疑心，覺得說的大概是某種像幻想怪物（<span class="de">Chimären</span>）一樣的東西。</p></div>
+    <div class="src"><p>可是，如果人們不被唬住，而是追問：被規定為<span class="term">理性</span>所掌握的那些理念，究竟是什麼？那麼他得到的解釋，通常是一堆高調、空洞、混亂的辭藻，用一層套一層、長得要命的句子寫成；讀者要是沒有在讀到一半時就睡著，讀完時也多半處在昏沉狀態，而不是得到了教益；甚至可能起疑心，覺得說的大概是某種像幻想怪物（<span class="de">Chimären</span>）一樣的東西。</p></div>
     <div class="notes">
       <div class="nt"><span class="k t">＋</span><p>這和第 1 課 §3 的「瑞士湖」比喻是同一個立場：難懂不等於深刻，混濁的水只是看不到底。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>這期間，如果他要求具體認識一下這樣的理念，就會有各式各樣的東西端上來：有時是經院哲學的主要論題——可惜康德自己也毫無根據、錯誤地把它們叫做理性的理念，這我在對他哲學的批判裡已經證明過，不過他這樣做，只是為了證明它們是根本無法證明、在理論上沒有根據的東西——也就是上帝、一個不朽的靈魂、一個實在的、客觀存在的世界及其秩序這些表象<a class="n" href="#c4n">4</a>；也有作為變化版本、只舉出上帝、自由和不朽的；有時又說是絕對者，也就是我們在上面 §20 認識過的、不得不隱姓埋名旅行的宇宙論證明<a class="n" href="#c5n">5</a>；有時又是無限者，和有限者相對：因為德國讀者通常就滿足於這種空話，沒注意到他從中能想到的唯一清楚的東西，不過是「有盡頭的東西」和「沒有盡頭的東西」。</p></div>
+    <div class="src"><p>這期間，如果他要求具體認識一下這樣的理念，就會有各式各樣的東西端上來：有時是<span class="term">經院哲學</span><span class="term-en" lang="en">（scholasticism）</span>的主要論題——可惜康德自己也毫無根據、錯誤地把它們叫做理性的理念，這我在對他哲學的批判裡已經證明過，不過他這樣做，只是為了證明它們是根本無法證明、在理論上沒有根據的東西——也就是上帝、一個不朽的靈魂、一個實在的、客觀存在的世界及其秩序這些<span class="term">表象</span><a class="n" href="#c4n">4</a>；也有作為變化版本、只舉出上帝、自由和不朽的；有時又說是<span class="term">絕對者</span>，也就是我們在上面 §20 認識過的、不得不隱姓埋名旅行的<span class="term">宇宙論證明</span><span class="term-en" lang="en">（cosmological proof）</span><a class="n" href="#c5n">5</a>；有時又是無限者，和有限者相對：因為德國讀者通常就滿足於這種空話，沒注意到他從中能想到的唯一清楚的東西，不過是「有盡頭的東西」和「沒有盡頭的東西」。</p></div>
     <div class="notes">
       <div class="nt" id="c4n"><span class="k">4</span><p>康德說的三個「理性的理念」：上帝、靈魂、世界整體。康德的用意是證明它們<b>無法</b>被理論認識；叔本華說，後人卻拿這個名字來暗示理性能認識它們。</p></div>
       <div class="nt" id="c5n"><span class="k">5</span><p>見<a href="第5課-第四章之二-因果律.html#s20d">第 5 課 §20（四）</a>：叔本華說「絕對者」只是宇宙論證明換了個名字，「隱姓埋名」地出來旅行。</p></div>
@@ -235,7 +240,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>此外，特別受多愁善感、重情感的人歡迎的所謂理念，是「善、真、美」；雖然這些不過是三個非常廣泛、非常抽象的概念，因為它們是從一大堆事物和關係中抽出來的，所以內容也非常貧乏，就像成千上萬其他這類抽象概念一樣<a class="n" href="#c6n">6</a>。至於它們的內容，關於真理，我在上面 §29 已經證明過，它是只屬於判斷的性質，也就是邏輯的性質<a class="n" href="#c7n">7</a>；至於這裡談到的另外兩個抽象概念，請讀者一方面參看《作為意志和表象的世界》第一卷 §65，一方面參看同一部著作的整個第三篇。</p></div>
+    <div class="src"><p>此外，特別受多愁善感、重情感的人歡迎的所謂理念，是「善、真、美」；雖然這些不過是三個非常廣泛、非常抽象的<span class="term">概念</span>，因為它們是從一大堆事物和關係中抽出來的，所以內容也非常貧乏，就像成千上萬其他這類抽象概念一樣<a class="n" href="#c6n">6</a>。至於它們的內容，關於真理，我在上面 §29 已經證明過，它是只屬於判斷的性質，也就是邏輯的性質<a class="n" href="#c7n">7</a>；至於這裡談到的另外兩個抽象概念，請讀者一方面參看《作為意志和表象的世界》第一卷 §65，一方面參看同一部著作的整個第三篇。</p></div>
     <div class="notes">
       <div class="nt" id="c6n"><span class="k">6</span><p>第 9 課講過概念的特性：越抽象，涵蓋的東西越多，內容就越少。「狗」比「動物」具體，「東西」幾乎什麼內容都沒有。「善、真、美」就屬於非常抽象、因此非常空的那一層。</p></div>
       <div class="nt" id="c7n"><span class="k">7</span><p>§29 在<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>：真理是判斷和它的根據之間的關係。所以「真」不是一個神秘的實體，只是句子的一種性質。從這裡的對應看，§65 談「善」，第三篇談「美」。</p></div>
@@ -255,26 +260,26 @@
 
 <!-- ============================== §34 (四) ============================== -->
 <section>
-  <h2 id="s34d">§34（四）　理性只有形式，沒有自己的內容<span class="de">S. 114–117</span></h2>
+  <h2 id="s34d">§34（四）　理性只有形式，沒有自己的內容<span class="pg">原書第 114–117 頁</span></h2>
   <div class="gist">我們身上天生的只有認識的形式：空間、時間、因果律、邏輯規則；所有內容都來自外面。理性只能把直觀加工成概念、再用概念推理，自己生不出任何內容。「合理」就是「合邏輯」，和道德無關。</div>
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>所以，如果有人教導我們：我們擁有一種直接的、質料的（也就是不只提供形式、而是提供材料的）、超感官的（也就是超越一切可能經驗的）認識能力，一種明確為形上學洞見而設、為此而內在於我們的能力，而我們的理性就在於此——那麼我就不得不這樣無禮，把這叫做一個赤裸裸的謊言。因為最簡單、但誠實的自我檢查，就必定能讓每個人相信：我們之中絕對沒有這樣的能力。</p></div>
+    <div class="src"><p>所以，如果有人教導我們：我們擁有一種直接的、<span class="term">質料</span>的（也就是不只提供<span class="term">形式</span><span class="term-en" lang="en">（form）</span>、而是提供材料的）、<span class="term" data-k="超感官的東西">超感官</span>的（也就是超越一切可能經驗的）認識能力，一種明確為形上學洞見而設、為此而內在於我們的能力，而我們的<span class="term">理性</span>就在於此——那麼我就不得不這樣無禮，把這叫做一個赤裸裸的謊言。因為最簡單、但誠實的自我檢查，就必定能讓每個人相信：我們之中絕對沒有這樣的能力。</p></div>
     <div class="notes">
       <div class="nt"><span class="k t">＋</span><p>叔本華的第一個論證很樸素：你自己檢查看看，你身上有沒有一種「不靠任何經驗就直接知道上帝」的能力？他認為誠實的人都會承認沒有。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>和這一點相符的，正是那些夠格、有能力、誠實的思想家長期研究所得出的結果：也就是說，我們整個認識能力中天生的、因此先天的、不依賴經驗的東西，完全只限於認識的<b>形式</b>部分，也就是限於對智性自己特有的種種功能、以及這些功能唯一可能的活動方式的意識；然而這些功能，全都需要從外面來的材料，才能提供質料的認識<a class="n" href="#d1">1</a>。</p></div>
+    <div class="src"><p>和這一點相符的，正是那些夠格、有能力、誠實的思想家長期研究所得出的結果：也就是說，我們整個認識能力中天生的、因此<span class="term">先天</span><span class="term-en" lang="en">（a priori）</span>的、不依賴經驗的東西，完全只限於認識的<b>形式</b>部分，也就是限於對<span class="term">智性</span>自己特有的種種功能、以及這些功能唯一可能的活動方式的意識；然而這些功能，全都需要從外面來的材料，才能提供質料的認識<a class="n" href="#d1">1</a>。</p></div>
     <div class="notes">
       <div class="nt" id="d1"><span class="k">1</span><p><b>比喻</b>：形式像餅乾模子，質料像麵團。模子是我們天生就有的（空間、時間、因果、邏輯），可是沒有麵團，模子壓不出任何餅乾。<a href="第4課-第四章之一-現實世界.html#s17">第 4 課 §17</a> 講過形式和質料。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>所以，在我們之內的，是外在、客觀直觀的形式，也就是時間和空間；其次是因果律，作為知性的單純形式，知性藉它建立起客觀的物體世界；最後是抽象認識的形式部分：這一部分被記錄、陳述在<b>邏輯學</b>裡，所以我們的前人完全正確地把邏輯學叫做<b>理性學說</b><a class="n" href="#d2">2</a>。可是正是邏輯學也教導我們：構成判斷和推論的那些<b>概念</b>——一切邏輯法則都和判斷、推論有關——必須從<b>直觀的</b>認識取得它們的<b>材料</b>和<b>內容</b>；就像創造<b>直觀認識</b>的知性，從感官感覺取得材料，使它的先天形式有內容一樣。</p></div>
+    <div class="src"><p>所以，在我們之內的，是外在、客觀直觀的形式，也就是時間和空間；其次是<span class="term">因果律</span><span class="term-en" lang="en">（law of causality）</span>，作為<span class="term">知性</span>的單純形式，知性藉它建立起客觀的物體世界；最後是抽象認識的形式部分：這一部分被記錄、陳述在<b>邏輯學</b>裡，所以我們的前人完全正確地把邏輯學叫做<b><span class="term">理性學說</span><span class="term-en" lang="en">（theory of reason）</span></b><a class="n" href="#d2">2</a>。可是正是邏輯學也教導我們：構成判斷和推論的那些<b><span class="term">概念</span></b>——一切邏輯法則都和判斷、推論有關——必須從<b>直觀的</b>認識取得它們的<b>材料</b>和<b>內容</b>；就像創造<b>直觀認識</b>的知性，從感官感覺取得材料，使它的先天形式有內容一樣。</p></div>
     <div class="notes">
       <div class="nt" id="d2"><span class="k">2</span><div><p>天生的形式，正好對應<a href="第3章-四重根的提出.html#tree">第 3 課的四個分支</a>中的三個：</p>
         <ul>
@@ -286,14 +291,14 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>所以，我們認識中一切<b>質料的東西</b>，也就是一切不能歸結為主觀<b>形式</b>、智性自己的活動方式和功能的東西，也就是認識的全部<b>材料</b>，都來自外面，也就是歸根究柢，來自從感官感覺出發的、對物體世界的客觀直觀。正是這種直觀的、就材料而言是經驗的認識，<b>理性</b>——<b>真正的</b>理性——再把它加工成概念，用語詞把概念感性地固定下來，然後在這些概念上，取得它無窮組合的材料，藉著判斷和推論來組合，而判斷和推論就構成我們思想世界的織物。</p></div>
+    <div class="src"><p>所以，我們認識中一切<b>質料的東西</b>，也就是一切不能歸結為主觀<b>形式</b>、智性自己的活動方式和功能的東西，也就是認識的全部<b>材料</b>，都來自外面，也就是歸根究柢，來自從感官感覺出發的、對物體世界的客觀<span class="term">直觀</span>。正是這種直觀的、就材料而言是經驗的認識，<b>理性</b>——<b>真正的</b>理性——再把它加工成概念，用語詞把概念<span class="term">感性</span>地固定下來，然後在這些概念上，取得它無窮組合的材料，藉著判斷和推論來組合，而判斷和推論就構成我們思想世界的織物。</p></div>
     <div class="notes">
       <div class="nt"><span class="k t">＋</span><p>知識的生產線：感官感覺 →（知性）直觀的世界 →（理性）概念與語詞 →（理性）判斷與推論。理性在最後兩站工作，原料全來自前面。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>所以理性完全沒有<b>質料的</b>內容，只有<b>形式的</b>內容，而這就是邏輯學的材料；因此邏輯學只包含思考運作的形式和規則。理性在思考時，必須完全從外面取得它的質料內容，也就是從知性所創造的直觀表象中取得。它就在這些表象上施行它的功能：首先是形成<b>概念</b>，把事物的各種性質丟掉一些、保留一些，再把保留的連結成一個概念。這樣一來，表象失去了直觀性，卻換來了容易綜覽、容易處理的好處，這在前面已經說明過<a class="n" href="#d3">3</a>。——所以，理性的活動就是這個，而且只有這個；反之，要它<b>從自己的手段提供材料</b>，它是永遠辦不到的。</p></div>
+    <div class="src"><p>所以理性完全沒有<b>質料的</b>內容，只有<b>形式的</b>內容，而這就是邏輯學的材料；因此邏輯學只包含思考運作的形式和規則。理性在思考時，必須完全從外面取得它的質料內容，也就是從知性所創造的直觀<span class="term">表象</span>中取得。它就在這些表象上施行它的功能：首先是形成<b>概念</b>，把事物的各種性質丟掉一些、保留一些，再把保留的連結成一個概念。這樣一來，表象失去了直觀性，卻換來了容易綜覽、容易處理的好處，這在前面已經說明過<a class="n" href="#d3">3</a>。——所以，理性的活動就是這個，而且只有這個；反之，要它<b>從自己的手段提供材料</b>，它是永遠辦不到的。</p></div>
     <div class="notes">
       <div class="nt" id="d3"><span class="k">3</span><p>「前面已經說明過」：§26–§27 講概念怎麼形成、有什麼用，見<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>。例如「椅子」這個概念，丟掉了每把椅子的顏色、材質，只保留「讓人坐的家具」；你看不到「一般的椅子」，但很好用。</p></div>
     </div>
@@ -328,7 +333,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>最後，出自<b>純粹理性</b>的認識，是起源於我們認識能力的<b>形式</b>部分——不論是思考的部分還是直觀的部分——的認識，也就是我們能<b>先天地</b>、即不靠經驗的幫助就意識到的認識：它們總是建立在具有先驗真理或後設邏輯真理的命題之上<a class="n" href="#d8">8</a>。</p></div>
+    <div class="src"><p>最後，出自<b>純粹理性</b>的認識，是起源於我們認識能力的<b>形式</b>部分——不論是思考的部分還是直觀的部分——的認識，也就是我們能<b>先天地</b>、即不靠經驗的幫助就意識到的認識：它們總是建立在具有<span class="term">先驗</span>真理或後設邏輯真理的命題之上<a class="n" href="#d8">8</a>。</p></div>
     <div class="notes">
       <div class="nt" id="d8"><span class="k">8</span><p>先驗真理和後設邏輯真理是 §32、§33 的內容，見<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>。例子：「每個變化都有原因」（先驗真理）、「A 就是 A」（後設邏輯真理）。所以「純粹理性」在叔本華這裡沒有任何神秘之處，就是認識的形式。</p></div>
     </div>
@@ -343,12 +348,12 @@
 
 <!-- ============================== §34 (五) ============================== -->
 <section>
-  <h2 id="s34e">§34（五）　去讀洛克；人類的分歧就是反證<span class="de">S. 117–119</span></h2>
+  <h2 id="s34e">§34（五）　去讀洛克；人類的分歧就是反證<span class="pg">原書第 117–119 頁</span></h2>
   <div class="gist">那種「自己就能提供知識內容」的理性，是教授們被康德嚇出來的虛構；他們該去讀洛克反對天生觀念的書。再說，如果理性真能直接認識形上學真理，人類在宗教上就該像在數學上一樣一致，事實卻是吵得最兇的正是這些題目。</div>
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>相反地，一種原本就從自己的手段提供質料認識、因此能超越一切可能經驗而積極教導我們的理性——它為此必須包含<b>天生的觀念</b>——是哲學教授們的純粹虛構，是《純粹理性批判》在他們心中引起的恐懼的產物。</p></div>
+    <div class="src"><p>相反地，一種原本就從自己的手段提供質料認識、因此能超越一切可能經驗而積極教導我們的<span class="term">理性</span>——它為此必須包含<b><span class="term">天生的觀念</span><span class="term-en" lang="en">（innate ideas）</span></b>——是哲學教授們的純粹虛構，是《純粹理性批判》在他們心中引起的恐懼的產物。</p></div>
     <div class="notes">
       <div class="nt"><span class="k t">＋</span><p>「恐懼」：康德的批判讓上帝和靈魂在理論上無法證明，教授們怕失去這塊地盤，所以發明了一種能「直接認識」它們的理性。這是叔本華對他們動機的解讀。</p></div>
     </div>
@@ -362,7 +367,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>因為現在正值壯年的這一代，青年時期就必須花在「巨人般的心靈黑格爾」、「偉大的施萊爾馬赫」和「敏銳的赫爾巴特」的著作上<a class="n" href="#e2">2</a>。可悲，可悲，可悲<a class="n" href="#e3">3</a>！因為這種大學名人，以及從職位上可敬的同事、和渴望登上同樣講台英雄榮耀的有望後進口中說出的這類讚揚，害處正在於：向善良、輕信、還沒有判斷力的年輕人，把平庸的頭腦、大自然的工廠貨，吹捧成偉大的心靈、人類的例外和光彩；</p></div>
+    <div class="src"><p>因為現在正值壯年的這一代，青年時期就必須花在「巨人般的心靈黑格爾」、「偉大的施萊爾馬赫」和「敏銳的赫爾巴特」的著作上<a class="n" href="#e2">2</a>。可悲，可悲，可悲<a class="n" href="#e3">3</a>！因為這種大學名人，以及從職位上可敬的同事、和渴望登上同樣講台英雄榮耀的有望後進口中說出的這類讚揚，害處正在於：向善良、輕信、還沒有<span class="term">判斷力</span><span class="term-en" lang="en">（power of judgment）</span>的年輕人，把平庸的頭腦、大自然的工廠貨，吹捧成偉大的心靈、人類的例外和光彩；</p></div>
     <div class="notes">
       <div class="nt" id="e2"><span class="k">2</span><p>引號裡的稱號是當時對這三位的讚語，叔本華引來諷刺。（我的補充：施萊爾馬赫是神學家兼哲學家，赫爾巴特是哲學家、心理學和教育學家。）</p></div>
       <div class="nt" id="e3"><span class="k">3</span><p><span class="diff">英譯不同（書上第 117 頁）：</span>德文是三個 <span class="de">leider</span>（可悲），英譯只有兩個「Alas!」。</p></div>
@@ -372,7 +377,8 @@
   <div class="row">
     <div class="src"><p>於是年輕人用全部青春的力量，投入這種人沒完沒了、毫無精神的著作的貧瘠研究，浪費了他們得以接受高等教育的那一點寶貴時間；而沒有把這時間用來從那些極為罕見、真正的思想家的著作裡獲得真正的教益——這些人是人類中真正的例外，<span class="la">rari nantes in gurgite vasto</span>（在茫茫漩渦中稀稀落落地游著）<a class="n" href="#e4">4</a>，幾百年才偶爾浮出水面一次，因為大自然對每一個這樣的人都只造一次，然後就「把模子打破了」。</p></div>
     <div class="notes">
-      <div class="nt" id="e4"><span class="k">4</span><p>（我的補充）這句拉丁文出自維吉爾史詩《埃涅阿斯紀》第一卷，描寫船難後零星幾個人在大海裡游。<span class="diff">英譯不同（書上第 118 頁）：</span>英譯少了 <span class="de">rari</span>（稀少的），只剩「在茫茫漩渦中游著」，而「稀少」正是叔本華要強調的。</p></div>
+      <div class="nt" id="e4"><span class="k">4</span><div><p>（我的補充）這句拉丁文出自維吉爾史詩《埃涅阿斯紀》第一卷，描寫船難後零星幾個人在大海裡游。</p>
+        <p><span class="diff">英譯不同（書上第 118 頁）：</span>英譯少了 <span class="de">rari</span>（稀少的），只剩「在茫茫漩渦中游著」，而「稀少」正是叔本華要強調的。</p></div></div>
     </div>
   </div>
 
@@ -410,7 +416,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>所以在這裡，經驗也高聲而無可推卻地反駁那種謊稱：說理性是直接的、形上學的認識的能力，或者說得更明白一點，是來自上天的啟示的能力；現在真的是時候對這種理性進行一次嚴格的審判了。因為——說來可怕（<span class="la">horribile dictu</span>）——這樣跛腳、這樣明顯的謊言，半個世紀以來在德國到處兜售，年復一年從講台走到學生座位上，又從學生座位走回講台；甚至在法國人當中也找到了幾個笨蛋，讓自己相信了這個童話，現在拿著它在法國到處叫賣；不過在那裡，法國人的 <span class="la">bon sens</span>（常識）很快就會把 <span class="la">la raison transcendentale</span>（先驗的理性）請出門外<a class="n" href="#e8">8</a>。</p></div>
+    <div class="src"><p>所以在這裡，經驗也高聲而無可推卻地反駁那種謊稱：說理性是直接的、形上學的認識的能力，或者說得更明白一點，是來自上天的啟示的能力；現在真的是時候對這種理性進行一次嚴格的審判了。因為——說來可怕（<span class="la">horribile dictu</span>）——這樣跛腳、這樣明顯的謊言，半個世紀以來在德國到處兜售，年復一年從講台走到學生座位上，又從學生座位走回講台；甚至在法國人當中也找到了幾個笨蛋，讓自己相信了這個童話，現在拿著它在法國到處叫賣；不過在那裡，法國人的 <span class="la">bon sens</span>（常識）很快就會把 <span class="la">la raison transcendentale</span>（<span class="term">先驗</span><span class="term-en" lang="en">（transcendental）</span>的理性）請出門外<a class="n" href="#e8">8</a>。</p></div>
     <div class="notes">
       <div class="nt" id="e8"><span class="k">8</span><p>「從講台走到座位，又從座位走回講台」：學生聽了教授的說法，日後自己當上教授，再教給下一批學生。叔本華沒有點名在法國傳播這種說法的是誰。</p></div>
     </div>

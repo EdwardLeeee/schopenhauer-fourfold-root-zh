@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四重根導讀 · 第一章 導論</title>
+<meta name="description" content="叔本華《論充足理由律的四重根》逐節導讀，第 1 課：求同也要辨異；「必然」不只一種；暫時的公式：沒有任何東西是沒有理由的。中文全譯、白話註解、英譯對照。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="四重根導讀 · 第一章 導論">
+<meta property="og:description" content="叔本華《論充足理由律的四重根》逐節導讀，第 1 課：求同也要辨異；「必然」不只一種；暫時的公式：沒有任何東西是沒有理由的。中文全譯、白話註解、英譯對照。">
 <link rel="stylesheet" href="style.css">
 <script src="reader.js"></script>
+<script src="terms.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -14,7 +19,7 @@
   <div class="eyebrow">叔本華《論充足理由律的四重根》逐節導讀</div>
   <h1>第一章　導論（§1–§5）</h1>
   <p class="sub">原文對照白話註解 · 第 1 課 · 全書共 8 章 52 節</p>
-  <div class="lessonnav"><a href="第0課-書名頁與序言.html">← 第 0 課　書名頁與序言</a><a href="第2章-前人的學說.html">第 2 課　第二章 前人的學說 →</a><a href="目錄.html">全書目錄</a></div>
+  <div class="lessonnav"><a class="prev" rel="prev" href="第0課-書名頁與序言.html"><small>← 第 0 課</small>書名頁與序言</a><a class="up" href="目錄.html">全書目錄</a><a class="next" rel="next" href="第2章-前人的學說.html"><small>第 2 課 →</small>第二章 前人的學說</a></div>
 </header>
 
 <nav class="toc">
@@ -32,8 +37,8 @@
   <div class="box">
     <h3>先說明三件事</h3>
     <ol>
-      <li><b>這裡的中文是我（Claude）翻的，不是已出版的中譯本。</b>我查過維基文庫等公開來源，沒有可以合法下載的中文全文；現代人翻譯出版的中譯本通常仍受著作權保護，所以我沒有從電子書分享站下載。中譯依德文 1864 年第三版，並對照 Hillebrand 的英譯（1907 年修訂版，依德文第四版）。兩者有出入的地方，註解裡用<span class="diff">「英譯不同」</span>標出。想買紙本中譯本的話，搜尋結果顯示誠品線上有這本書的商品頁（連結在頁尾），但那個頁面擋自動讀取，我沒能確認譯者和出版社，請自己點開看。</li>
-      <li><b>版本。</b>你問的是 1813 年的博士論文。這份講義用的是叔本華 1847 年改寫的版本，分成 8 章 52 節，也是現在通行的版本。他在 1847 年的序裡自己交代了兩者的關係：這篇論文後來成了他整個哲學體系的地基；他在將近 60 歲時動手修改自己 25 歲寫的東西，能保留的儘量保留，寫錯、多餘或漏掉重點的地方就打斷補上，所以讀起來會像「一個老人朗讀年輕人的書，不時放下書插話」，前後語氣也不一樣。1864 年第三版是他過世後，編者 Frauenstädt 依他留下的手稿再補了一些段落。</li>
+      <li><b>這裡的中文是我（Claude）翻的，不是已出版的中譯本。</b>中譯依德文 1864 年第三版，並對照 Hillebrand 的英譯（1907 年修訂版，依德文第四版）。兩者有出入的地方，註解裡用<span class="diff">「英譯不同」</span>標出。想對照專業的中譯本，可以找五南圖書 2025 年出版的《充足理由律的四重根》（陳曉希譯、洪漢鼎校閱、彭文本導讀，連結在頁尾）。那本書受著作權保護，這份講義沒有引用它。</li>
+      <li><b>版本。</b>這本書原本是叔本華 1813 年的博士論文。這份講義用的是他 1847 年改寫的版本，分成 8 章 52 節，也是現在通行的版本。他在 1847 年的序裡自己交代了兩者的關係：這篇論文後來成了他整個哲學體系的地基；他在將近 60 歲時動手修改自己 25 歲寫的東西，能保留的儘量保留，寫錯、多餘或漏掉重點的地方就打斷補上，所以讀起來會像「一個老人朗讀年輕人的書，不時放下書插話」，前後語氣也不一樣。1864 年第三版是他過世後，編者弗勞恩施泰特（Julius Frauenstädt）依他留下的手稿再補了一些段落。</li>
       <li><b>書名頁和序言</b>另外做成<a href="第0課-書名頁與序言.html">第 0 課</a>，同樣全文翻譯。</li>
     </ol>
   </div>
@@ -42,7 +47,9 @@
     <h3>怎麼讀這份講義</h3>
     <ul>
       <li>每一節的順序都一樣：先看「一句話」，再讀左欄原文，卡住時看右欄同一列的註解，最後看生活例子。</li>
-      <li>原文裡的小圓圈數字，對應右欄同號的註；點一下會跳到那一條。</li>
+      <li>原文裡的小圓圈數字，對應右欄同號的註。手機上點一下，那一條註會從畫面底部浮出來。</li>
+      <li>原文裡有虛線的詞是術語，點一下會跳出英文、德文和白話解釋。全部名詞集中在<a href="名詞對照表.html">名詞對照表</a>。</li>
+      <li>字級、深淺色，以及要不要顯示註解、螢光標記這些東西，都在右上角的「顯示設定」裡改。</li>
       <li>原文每一節本來只有一兩個長段落。為了對照，我把它切成幾小段，文字順序沒有動，<b>沒有任何刪減</b>。</li>
       <li>左欄灰底的「原註」是叔本華自己的註腳，也全文翻出。他引用的希臘文、拉丁文、法文句子保留原文，後面附中譯。</li>
       <li>想對照英譯，展開每節最下面的「英譯對照」。</li>
@@ -51,17 +58,19 @@
 </section>
 
 <section id="cards">
-  <h3>名詞小卡（讀本章前先認識這五個）</h3>
+  <h3>名詞小卡（讀本章前先認識這六個）</h3>
   <div class="cards">
-    <div class="card"><b>充足理由律</b><span class="o">Satz vom zureichenden Grunde</span>
+    <div class="card" id="card1"><b>充足理由律</b><span class="o"><span lang="en">principle of sufficient reason</span><span lang="de">Satz vom zureichenden Grunde</span></span>
       <p>「任何事情都有個為什麼」這條原則。</p></div>
-    <div class="card"><b>理由、原因、根據</b><span class="o">Grund · Ursache · Erkenntnisgrund</span>
+    <div class="card" id="card6"><b>同質律、分殊律</b><span class="o"><span lang="en">law of homogeneity · law of specification</span><span lang="de">Gesetz der Homogeneität · Gesetz der Specifikation</span></span>
+      <p>柏拉圖和康德講的兩條做學問的規則。同質律：把同類的東西歸在一起，找出共同點。分殊律：別把不同的東西混成一種，該分的要分。</p></div>
+    <div class="card" id="card2"><b>理由、原因、根據</b><span class="o"><span lang="en">reason · cause · ground</span><span lang="de">Grund · Ursache · Erkenntnißgrund</span><small>英譯本把「根據」寫成 reason of knowing 或 reason of knowledge</small></span>
       <p>「理由」是總稱。「原因」是讓一件事<b style="display:inline">發生</b>的東西；「根據」是讓一句話<b style="display:inline">成立</b>的東西。整本書的主軸就是把它們分清楚。</p></div>
-    <div class="card"><b>先天</b><span class="o">a priori</span>
+    <div class="card" id="card3"><b>先天</b><span class="o"><span lang="en">a priori</span></span>
       <p>不必靠經驗就能知道，而且經驗一定會符合。例：不必量過每個三角形，就知道內角和是 180 度。</p></div>
-    <div class="card"><b>先驗</b><span class="o">transzendental</span>
+    <div class="card" id="card4"><b>先驗</b><span class="o"><span lang="en">transcendental</span><span lang="de">transscendental</span></span>
       <p>康德的用語。指「出自我們認識能力本身」的東西：不是從外界學來的，而是我們的頭腦本來就這樣運作。本章記得這個白話意思就夠了。</p></div>
-    <div class="card"><b>概念與直觀</b><span class="o">Begriff · Anschauung</span>
+    <div class="card" id="card5"><b>概念與直觀</b><span class="o"><span lang="en">concept · intuition</span><span lang="de">Begriff · Anschauung</span><small>英譯本用 conception · perception</small></span>
       <p>概念是「狗」「紅色」這種能套到很多東西上的一般想法；直觀是你眼前直接看到的這一隻狗。</p></div>
   </div>
 
@@ -82,7 +91,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>神聖的柏拉圖和令人驚嘆的康德，異口同聲、鄭重地推薦一條規則，作為一切哲學思考的方法，甚至是一切知識的方法。<a class="n" href="#s1n0">原註</a>他們說，人應當同等地滿足兩條法則——<mark>同質律</mark><a class="n" href="#s1n1">1</a>與<mark>分殊律</mark><a class="n" href="#s1n2">2</a>——不可為了其中一條而犧牲另一條。</p>
+    <div class="src"><p>神聖的柏拉圖和令人驚嘆的康德，異口同聲、鄭重地推薦一條規則，作為一切哲學思考的方法，甚至是一切知識的方法。<a class="n" href="#s1n0">原註</a>他們說，人應當同等地滿足兩條法則——<mark><span class="term">同質律</span><span class="term-en" lang="en">（law of homogeneity）</span></mark><a class="n" href="#s1n1">1</a>與<mark><span class="term">分殊律</span><span class="term-en" lang="en">（law of specification）</span></mark><a class="n" href="#s1n2">2</a>——不可為了其中一條而犧牲另一條。</p>
       <p class="fn-orig"><b>原註</b>柏拉圖《斐萊布篇》第 219–223 頁，《政治家篇》第 62、63 頁，《斐德羅篇》第 361–363 頁，雙橋版。康德《純粹理性批判》，〈先驗辯證論附錄〉。</p></div>
     <div class="notes">
       <div class="nt" id="s1n1"><span class="k">1</span><p><b>同質律</b> <span class="de">Gesetz der Homogeneität</span>：求同。看出不同東西的共同點，把它們歸成一類。</p></div>
@@ -93,16 +102,17 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>同質律要我們留意事物之間的相似與一致，藉此把握住「種」，再同樣地把種合併為「屬」，把屬合併為更大的「類」<a class="n" href="#s1n3">3</a>，直到最後抵達那個最高的、涵蓋一切的概念。由於這條法則是<mark>先驗的</mark><a class="n" href="#s1n4">4</a>，也就是我們的理性本質上就具有的，它預設了自然界會與它相符；這個預設表達在一條古老的規則裡：「如無必要，勿增實體。」<a class="n" href="#s1n5">5</a><span class="la">（entia praeter necessitatem non esse multiplicanda）</span></p></div>
+    <div class="src"><p>同質律要我們留意事物之間的相似與一致，藉此把握住「種」，再同樣地把種合併為「屬」，把屬合併為更大的「類」<a class="n" href="#s1n3">3</a>，直到最後抵達那個最高的、涵蓋一切的<span class="term">概念</span><span class="term-en" lang="en">（concept）</span>。由於這條法則是<mark><span class="term">先驗</span><span class="term-en" lang="en">（transcendental）</span>的</mark><a class="n" href="#s1n4">4</a>，也就是我們的<span class="term">理性</span><span class="term-en" lang="en">（reason）</span>本質上就具有的，它預設了自然界會與它相符；這個預設表達在一條古老的規則裡：「如無必要，勿增實體。」<a class="n" href="#s1n5">5</a><span class="la">（entia praeter necessitatem non esse multiplicanda）</span></p></div>
     <div class="notes">
-      <div class="nt" id="s1n3"><span class="k">3</span><p><b>種 → 屬 → 類</b>：一層比一層大的分類，德文是 <span class="de">Arten → Gattungen → Geschlechter</span>。<span class="diff">英譯不同：</span>英譯寫成 kinds → species → genera，層級名稱和德文對不上，這裡依德文。</p></div>
+      <div class="nt" id="s1n3"><span class="k">3</span><div><p><b>種 → 屬 → 類</b>：一層比一層大的分類，德文是 <span class="de">Arten → Gattungen → Geschlechter</span>。</p>
+        <p><span class="diff">英譯不同：</span>英譯寫成 kinds → species → genera，層級名稱和德文對不上，這裡依德文。</p></div></div>
       <div class="nt" id="s1n4"><span class="k">4</span><p><b>先驗的</b>：見名詞小卡。這句的重點是：我們不是先觀察自然、發現它剛好可以分類，才開始分類；而是我們的理性一開始就「預期」自然可以這樣整理。</p></div>
       <div class="nt" id="s1n5"><span class="k">5</span><p>這句拉丁文後來被稱為「奧坎剃刀」：能用少數幾種東西解釋，就不要多假設幾種。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>相對地，康德這樣表述分殊律：「存在物的種類不可輕率地減少。」<span class="la">（entium varietates non temere esse minuendas）</span>也就是說，它要求我們把歸在一個涵蓋很廣的類概念之下的各個屬，以及這些屬底下較高和較低的種，好好區分開來；要小心不可<mark>跳級</mark><a class="n" href="#s1n6">6</a>，更不可把較低的種、甚至個體，直接歸到類概念底下。因為每一個概念都還能再分成更低的概念，而且<mark>沒有一個概念會一路降到單純的直觀</mark><a class="n" href="#s1n7">7</a>。</p></div>
+    <div class="src"><p>相對地，康德這樣表述分殊律：「存在物的種類不可輕率地減少。」<span class="la">（entium varietates non temere esse minuendas）</span>也就是說，它要求我們把歸在一個涵蓋很廣的類概念之下的各個屬，以及這些屬底下較高和較低的種，好好區分開來；要小心不可<mark>跳級</mark><a class="n" href="#s1n6">6</a>，更不可把較低的種、甚至個體，直接歸到類概念底下。因為每一個概念都還能再分成更低的概念，而且<mark>沒有一個概念會一路降到單純的<span class="term">直觀</span><span class="term-en" lang="en">（intuition）</span></mark><a class="n" href="#s1n7">7</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s1n6"><span class="k">6</span><p><b>跳級</b>：例如把「我家的小黑」直接說成「一個生物」，中間的「柴犬 → 狗 → 哺乳類 → 動物」全部略過。這樣說沒有錯，但幾乎沒告訴你任何事。</p></div>
       <div class="nt" id="s1n7"><span class="k">7</span><p>這句比較難。意思是：概念再怎麼細分，還是「可以套到很多個東西上」的一般想法，不會細到變成「眼前這一個」本身。「三歲的黑色柴犬」仍然是概念，世界上可以有很多隻；你眼前看到的這一隻才是直觀。所以「再往下分」永遠有可能。</p></div>
@@ -110,7 +120,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>康德教導說，這兩條法則都是理性的先驗原則，它們<mark>先天地</mark><a class="n" href="#s1n8">8</a>要求事物與之相符；柏拉圖似乎用他自己的方式表達了同樣的意思，他說：這些規則——一切科學的產生都要歸功於它們<a class="n" href="#s1n9">9</a>——是和普羅米修斯的火一起，從諸神的居所拋下來給我們的<a class="n" href="#s1n10">10</a>。</p></div>
+    <div class="src"><p>康德教導說，這兩條法則都是理性的先驗原則，它們<mark><span class="term">先天</span>地</mark><a class="n" href="#s1n8">8</a>要求事物與之相符；柏拉圖似乎用他自己的方式表達了同樣的意思，他說：這些規則——一切科學的產生都要歸功於它們<a class="n" href="#s1n9">9</a>——是和普羅米修斯的火一起，從諸神的居所拋下來給我們的<a class="n" href="#s1n10">10</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s1n8"><span class="k">8</span><p><b>先天地</b>：在看到任何具體事物之前，就已經這樣要求。</p></div>
       <div class="nt" id="s1n9"><span class="k">9</span><p><span class="diff">英譯不同：</span>「一切科學的產生都要歸功於它們」這半句英譯漏掉了，德文原文有。</p></div>
@@ -131,7 +141,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>儘管有這麼有力的推薦，我卻發現：這兩條法則中的後一條<a class="n" href="#s2n1">1</a>，太少被用在一切認識的一條主要原則上，也就是<mark>充足理由律</mark>。人們雖然早就、而且經常籠統地提出它，卻忽略了把它那些極不相同的應用好好分開<a class="n" href="#s2n2">2</a>。在每一種應用裡，它都得到另一種意義；這些應用也因此透露出，它是出自不同的<mark>認識能力</mark><a class="n" href="#s2n3">3</a>。</p></div>
+    <div class="src"><p>儘管有這麼有力的推薦，我卻發現：這兩條法則中的後一條<a class="n" href="#s2n1">1</a>，太少被用在一切認識的一條主要原則上，也就是<mark><span class="term">充足理由律</span><span class="term-en" lang="en">（principle of sufficient reason）</span></mark>。人們雖然早就、而且經常籠統地提出它，卻忽略了把它那些極不相同的應用好好分開<a class="n" href="#s2n2">2</a>。在每一種應用裡，它都得到另一種意義；這些應用也因此透露出，它是出自不同的<mark>認識能力</mark><a class="n" href="#s2n3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s2n1"><span class="k">1</span><p>後一條，就是分殊律（辨異）。</p></div>
       <div class="nt" id="s2n2"><span class="k">2</span><p>這是全書要解決的問題。用你已經知道的話說：大家只說「凡事都有個為什麼」，卻沒注意「為什麼」有好幾種問法（造成它的原因？支持這句話的根據？空間時間的結構？行動的動機？）。</p></div>
@@ -140,14 +150,14 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>拿康德哲學和以前所有的哲學一比較就知道：恰恰是在考察我們的心靈能力時，只用同質原則而忽略與它相反的原則，造成了許多長期延續的錯誤；反過來，運用分殊律則帶來了最大、最重要的進步<a class="n" href="#s2n4">4</a>。因此請容我引一段話——康德在其中推薦把分殊律用到我們認識的來源上——因為這段話肯定了我眼前這番努力的價值：</p></div>
+    <div class="src"><p>拿康德哲學和以前所有的哲學一比較就知道：恰恰是在考察我們的心靈能力時，只用同質原則而忽略與它相反的原則，造成了許多長期延續的錯誤；反過來，運用<span class="term">分殊律</span>則帶來了最大、最重要的進步<a class="n" href="#s2n4">4</a>。因此請容我引一段話——康德在其中推薦把分殊律用到我們認識的來源上——因為這段話肯定了我眼前這番努力的價值：</p></div>
     <div class="notes">
       <div class="nt" id="s2n4"><span class="k">4</span><p>叔本華在這裡沒有舉例。最常用來說明的例子是：康德之前，有人把「感覺」看成只是模糊的「思考」，也有人把「思考」看成只是變淡的「感覺」，都是把兩種能力併成一種。康德堅持感性和知性是兩個不同的來源，許多老問題才理得清。叔本華要對充足理由律做同樣的事。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><blockquote><p>「把在種類和來源上與其他認識不同的認識孤立出來，並且小心防止它們和那些在使用中通常與之結合的其他認識混成一團，是極其重要的。化學家分離物質時所做的事<a class="n" href="#s2n5">5</a>、數學家在純粹的量的學說裡所做的事，哲學家更有責任去做：這樣他才能確切判定，某一種特殊的認識在四處遊走的知性運用中佔了多少份<a class="n" href="#s2n6">6</a>，以及它自身的價值和影響。」（《純粹理性批判》，〈方法論〉第三章）</p></blockquote></div>
+    <div class="src"><blockquote><p>「把在種類和來源上與其他認識不同的認識孤立出來，並且小心防止它們和那些在使用中通常與之結合的其他認識混成一團，是極其重要的。化學家分離<span class="term">物質</span><span class="term-en" lang="en">（matter）</span>時所做的事<a class="n" href="#s2n5">5</a>、數學家在純粹的量的學說裡所做的事，哲學家更有責任去做：這樣他才能確切判定，某一種特殊的認識在四處遊走的<span class="term">知性</span>運用中佔了多少份<a class="n" href="#s2n6">6</a>，以及它自身的價值和影響。」（《純粹理性批判》，〈方法論〉第三章）</p></blockquote></div>
     <div class="notes">
       <div class="nt" id="s2n5"><span class="k">5</span><p><b>化學家的比喻</b>：一杯混合物看起來是「一種液體」，化學家把它分離成幾種成分，才知道每種成分各自做了什麼。叔本華要對「理由」這個詞做的就是這種分離。</p></div>
       <div class="nt" id="s2n6"><span class="k">6</span><p>「純粹的量的學說」就是純數學。「四處遊走的知性運用」指我們平常想事情時，各種認識混在一起用、不分來源。</p></div>
@@ -168,7 +178,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>如果我能成功地指出：這項研究所探討的原則，並不是直接出自我們心靈的<b>一項</b>基本認識，而是首先出自<b>幾項不同的</b>基本認識<a class="n" href="#s3n1">1</a>；那麼由此可知，它作為一條先天確立的命題所帶有的<mark>必然性</mark><a class="n" href="#s3n2">2</a>，同樣不是<b>單一的</b>、處處<b>相同的</b>，而是和這條命題的來源一樣有好幾種。這樣一來，凡是拿這條命題當基礎來下結論的人，就有義務確切說明：他依靠的是這條命題底下幾種不同必然性中的哪一種，並且用一個專門的名稱來標示它（我會提出這樣的名稱<a class="n" href="#s3n3">3</a>）。</p></div>
+    <div class="src"><p>如果我能成功地指出：這項研究所探討的原則，並不是直接出自我們心靈的<b>一項</b>基本認識，而是首先出自<b>幾項不同的</b>基本認識<a class="n" href="#s3n1">1</a>；那麼由此可知，它作為一條<span class="term">先天</span>確立的命題所帶有的<mark>必然性</mark><a class="n" href="#s3n2">2</a>，同樣不是<b>單一的</b>、處處<b>相同的</b>，而是和這條命題的來源一樣有好幾種。這樣一來，凡是拿這條命題當基礎來下結論的人，就有義務確切說明：他依靠的是這條命題底下幾種不同必然性中的哪一種，並且用一個專門的名稱來標示它（我會提出這樣的名稱<a class="n" href="#s3n3">3</a>）。</p></div>
     <div class="notes">
       <div class="nt" id="s3n1"><span class="k">1</span><p><b>基本認識</b> <span class="de">Grunderkenntnisse</span>：我們心靈最底層的認識方式。這句等於預告全書結論：充足理由律不只一個來源（後面會說是四個）。</p></div>
       <div class="nt" id="s3n2"><span class="k">2</span><div><p><b>必然性</b>就是「一定會這樣、不可能不這樣」。重點是「一定」有不同的意思，比較這四句：</p>
@@ -179,7 +189,14 @@
           <li>他餓成那樣，看到食物<b>一定</b>會吃。（動機）</li>
         </ul>
         <p>四個「一定」來源不同，不能互相替代。叔本華到 §49 會正式把必然性分成這四種。</p></div></div>
-      <div class="nt" id="s3n3"><span class="k">3</span><p>他提出的名稱，就是你在總覽看過的四個：生成、認識、存在、行動的充足理由律。</p></div>
+      <div class="nt" id="s3n3"><span class="k">3</span><div><p>他後面會提出四個名稱，正好對應上一條的四種「一定」：</p>
+        <ul>
+          <li><b>生成</b>的充足理由律：事情怎麼發生。（石頭掉下去）</li>
+          <li><b>認識</b>的充足理由律：一句話憑什麼成立。（前提推出結論）</li>
+          <li><b>存在</b>的充足理由律：空間和時間本身的結構。（三角形的內角和）</li>
+          <li><b>行動</b>的充足理由律：人為什麼這樣做。（餓了就吃）</li>
+        </ul>
+        <p>四個放在一起的圖，見<a href="目錄.html#four">目錄的「一個根，四個分支」</a>。</p></div></div>
     </div>
   </div>
 
@@ -218,7 +235,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>它的重要性極大，因為我們可以把它稱為一切科學的基礎。所謂<mark>科學</mark><a class="n" href="#s4n1">1</a>，指的是認識的一個<b>系統</b>，也就是由彼此連結的認識所構成的整體，與只是把認識湊在一起的<mark>堆積</mark><a class="n" href="#s4n2">2</a>相對。而把一個系統的各個環節連結起來的，除了充足理由律，還會是什麼呢？每一門科學之所以不同於單純的堆積，正在於：它的各項認識是一項從另一項得出的，以另一項為理由。</p></div>
+    <div class="src"><p>它的重要性極大，因為我們可以把它稱為一切科學的基礎。所謂<mark>科學</mark><a class="n" href="#s4n1">1</a>，指的是認識的一個<b>系統</b>，也就是由彼此連結的認識所構成的整體，與只是把認識湊在一起的<mark>堆積</mark><a class="n" href="#s4n2">2</a>相對。而把一個系統的各個環節連結起來的，除了<span class="term">充足理由律</span>，還會是什麼呢？每一門科學之所以不同於單純的堆積，正在於：它的各項認識是一項從另一項得出的，以另一項為理由。</p></div>
     <div class="notes">
       <div class="nt" id="s4n1"><span class="k">1</span><p><b>科學</b> <span class="de">Wissenschaft</span>：德文這個詞比中文的「科學」寬，凡是有系統的學問都算，數學、歷史、哲學都包括在內。</p></div>
       <div class="nt" id="s4n2"><span class="k">2</span><p><b>堆積</b> <span class="de">Aggregat</span>：只是擺在一起，彼此沒有關係。例如電話簿：每一筆都是真的，但知道第一筆並不能幫你推出第二筆。物理課本就不同，從幾條定律可以推出一大串結果。</p></div>
@@ -226,27 +243,27 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>所以柏拉圖早就說過：<span class="gr">καὶ γὰρ αἱ δόξαι αἱ ἀληθεῖς οὐ πολλοῦ ἄξιαί εἰσιν, ἕως ἄν τις αὐτὰς δήσῃ αἰτίας λογισμῷ.</span> <span class="la">(etiam opiniones verae non multi pretii sunt, donec quis illas ratiocinatione a causis ducta liget.)</span>「即使是真的意見也沒有多大價值，除非有人用推究原因的方式把它們綁住。」<a class="n" href="#s4n3">3</a>（《美諾篇》，雙橋版第 385 頁）</p></div>
+    <div class="src"><p>所以柏拉圖早就說過：<span class="gr">καὶ γὰρ αἱ δόξαι αἱ ἀληθεῖς οὐ πολλοῦ ἄξιαί εἰσιν, ἕως ἄν τις αὐτὰς δήσῃ αἰτίας λογισμῷ.</span> <span class="la">(etiam opiniones verae non multi pretii sunt, donec quis illas ratiocinatione a causis ducta liget.)</span>「即使是真的意見也沒有多大價值，除非有人用推究<span class="term">原因</span><span class="term-en" lang="en">（cause）</span>的方式把它們綁住。」<a class="n" href="#s4n3">3</a>（《美諾篇》，雙橋版第 385 頁）</p></div>
     <div class="notes">
       <div class="nt" id="s4n3"><span class="k">3</span><p>叔本華先引希臘原文，括號裡是拉丁文翻譯，兩句意思相同；引號裡是中譯。柏拉圖的意思是：碰巧猜對一題，和知道「為什麼」是這個答案，兩者不一樣。前者下次可能就跑掉了；後者被理由「綁住」，才算知識。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>此外，幾乎所有科學都包含關於<mark>原因</mark>的知識，從這些原因可以確定<mark>結果</mark>；也同樣包含另一類認識，就是<mark>歸結</mark>如何必然地從<mark>根據</mark>得出<a class="n" href="#s4n4">4</a>——這些在我們後面的考察中都會出現。亞里斯多德早已用這句話表達了這一點：<span class="gr">πᾶσα ἐπιστήμη διανοητική, ἢ καὶ μετέχουσά τι διανοίας, περὶ αἰτίας καὶ ἀρχάς ἐστι.</span> <span class="la">(omnis intellectualis scientia, sive aliquo modo intellectu participans, circa causas et principia est.)</span>「一切理智的知識，或多少帶有理智成分的知識，都是關於原因和原理的。」（《形上學》第五卷第一章）</p></div>
+    <div class="src"><p>此外，幾乎所有科學都包含關於<mark>原因</mark>的知識，從這些原因可以確定<mark>結果</mark>；也同樣包含另一類認識，就是<mark>歸結</mark>如何必然地從<mark><span class="term">根據</span></mark>得出<a class="n" href="#s4n4">4</a>——這些在我們後面的考察中都會出現。亞里斯多德早已用這句話表達了這一點：<span class="gr">πᾶσα ἐπιστήμη διανοητική, ἢ καὶ μετέχουσά τι διανοίας, περὶ αἰτίας καὶ ἀρχάς ἐστι.</span> <span class="la">(omnis intellectualis scientia, sive aliquo modo intellectu participans, circa causas et principia est.)</span>「一切理智的知識，或多少帶有理智成分的知識，都是關於原因和原理的。」（《形上學》第五卷第一章）</p></div>
     <div class="notes">
       <div class="nt" id="s4n4"><span class="k">4</span><div><p><b>注意這一句。</b>這是書裡第一次把兩組詞並排：</p>
         <ul>
           <li>原因 → 結果 <span class="de">Ursache → Wirkung</span>：講事情怎麼發生。</li>
           <li>根據 → 歸結 <span class="de">Grund → Folge</span>：講一句話怎麼從另一句話得出。</li>
         </ul>
-        <p>這就是你在總覽學到的「原因和根據不一樣」。這裡他只是輕輕帶過，第二章才開始用這個區分去檢查前人。</p>
+        <p>這是整本書最重要的區分：<b>原因不等於根據</b>。例如昨晚下雨，是路濕的「原因」；路是濕的，是我們說「昨晚下過雨」的「根據」。這裡他只是輕輕帶過，第二章才開始用這個區分去檢查前人。</p>
         <p>翻譯上的提醒：德文 <span class="de">Grund</span> 既是總稱（理由），也用來專指與原因相對的「根據」。我會依上下文翻成「理由」或「根據」。</p></div></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>既然正是「一切都有理由」這個我們總是<mark>先天地</mark>做出的預設<a class="n" href="#s4n5">5</a>，讓我們有權處處問「為什麼」，那麼我們可以把「為什麼」稱為一切科學之母。</p></div>
+    <div class="src"><p>既然正是「一切都有理由」這個我們總是<mark><span class="term">先天</span>地</mark>做出的預設<a class="n" href="#s4n5">5</a>，讓我們有權處處問「為什麼」，那麼我們可以把「為什麼」稱為一切科學之母。</p></div>
     <div class="notes">
       <div class="nt" id="s4n5"><span class="k">5</span><p>「先天地做出的預設」：我們不是做了很多實驗，才歸納出「事情通常有理由」；而是還沒開始研究，就已經認定「一定有理由，只是我還沒找到」。醫生遇到查不出病因的病，不會說「這個病沒有原因」，只會說「原因不明」。</p></div>
     </div>
@@ -266,7 +283,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>後面將會指出，充足理由律是好幾項先天給定的認識的<mark>共同表達</mark><a class="n" href="#s5n1">1</a>。不過，眼下總得先用某個公式把它說出來。我選用<mark>沃爾夫</mark><a class="n" href="#s5n2">2</a>的公式，因為它最普遍：<span class="la">Nihil est sine ratione cur potius sit, quam non sit.</span> 沒有任何東西是沒有理由的，總有理由說明它為什麼存在<a class="n" href="#s5n3">3</a>。<a class="n" href="#s5n4">4</a></p></div>
+    <div class="src"><p>後面將會指出，<span class="term">充足理由律</span>是好幾項<span class="term">先天</span><span class="term-en" lang="en">（a priori）</span>給定的認識的<mark>共同表達</mark><a class="n" href="#s5n1">1</a>。不過，眼下總得先用某個公式把它說出來。我選用<mark>沃爾夫</mark><a class="n" href="#s5n2">2</a>的公式，因為它最普遍：<span class="la">Nihil est sine ratione cur potius sit, quam non sit.</span> 沒有任何東西是沒有理由的，總有理由說明它為什麼存在<a class="n" href="#s5n3">3</a>。<a class="n" href="#s5n4">4</a></p></div>
     <div class="notes">
       <div class="nt" id="s5n1"><span class="k">1</span><p><b>共同表達</b>：再次預告結論。「充足理由律」是一個共用的名字，底下其實是幾項不同的認識。</p></div>
       <div class="nt" id="s5n2"><span class="k">2</span><p>沃爾夫（Christian Wolff，1679–1754）：德國哲學家，把萊布尼茲的哲學整理成教科書式的體系。在康德之前，德國大學教哲學主要用他的書。</p></div>
@@ -315,7 +332,7 @@
     <li>德文掃描檔（1864 年第三版，花體字）：<a href="../原始檔/德文-archive.org-1864第三版/vierfache-wurzel-1864-scan.pdf">vierfache-wurzel-1864-scan.pdf</a>，本章在 PDF 第 24–28 頁。來源：archive.org。</li>
     <li>德文文字檔：同資料夾的 <code>vierfache-wurzel-1864-ocr.txt</code>。這是機器辨識花體字的結果，錯字很多，只適合用來搜尋位置。</li>
     <li>序言在 PDF 第 10–21 頁，見<a href="第0課-書名頁與序言.html">第 0 課</a>。</li>
-    <li>紙本中譯本的線索（我沒能打開確認內容）：<a href="https://www.eslite.com/product/10012011042682906639003">誠品線上商品頁</a>。</li>
+    <li>紙本中譯本：《充足理由律的四重根》，陳曉希譯，洪漢鼎校閱，彭文本導讀，五南圖書，2025 年（<a href="https://www.eslite.com/product/10012011042682906639003">誠品線上</a>）。</li>
   </ul>
   <p>中譯與註解：Claude。生活例子和「想一想」是為了講解另外加的，不是叔本華的原文。</p>
 </footer>

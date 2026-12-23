@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四重根導讀 · 第六章 空間、時間與數學</title>
+<meta name="description" content="叔本華《論充足理由律的四重根》逐節導讀，第 12 課：§35–§39　純粹直觀；空間與時間中的存在根據；算術與幾何。中文全譯、白話註解、英譯對照。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="四重根導讀 · 第六章 空間、時間與數學">
+<meta property="og:description" content="叔本華《論充足理由律的四重根》逐節導讀，第 12 課：§35–§39　純粹直觀；空間與時間中的存在根據；算術與幾何。中文全譯、白話註解、英譯對照。">
 <link rel="stylesheet" href="style.css">
 <script src="reader.js"></script>
+<script src="terms.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -14,7 +19,7 @@
   <div class="eyebrow">叔本華《論充足理由律的四重根》逐節導讀</div>
   <h1>第六章　第三類客體：空間、時間與數學（§35–§39）</h1>
   <p class="sub">原文對照白話註解 · 第 12 課 · 正文全譯，無刪減</p>
-  <div class="lessonnav"><a href="第11課-第五章之三-理性下.html">← 第 11 課　第五章（三）理性（下）</a><a href="第13課-第七章-意志與動機.html">第 13 課　第七章 意志與動機 →</a><a href="目錄.html">全書目錄</a></div>
+  <div class="lessonnav"><a class="prev" rel="prev" href="第11課-第五章之三-理性下.html"><small>← 第 11 課</small>第五章（三）理性（下）</a><a class="up" href="目錄.html">全書目錄</a><a class="next" rel="next" href="第13課-第七章-意志與動機.html"><small>第 13 課 →</small>第七章 意志與動機</a></div>
 </header>
 
 <nav class="toc">
@@ -43,35 +48,34 @@
     </ol>
     <p style="margin:8px 0 0">§39 比較長，我切成四小段。四個小標「標準直觀」「折服與洞見」「命題 16」「叔本華的證明」都是我加的，原文沒有。</p>
   </div>
-  <div class="box">
-    <h3>關於這一課的翻譯</h3>
+  <details class="about"><summary>關於這一課的翻譯</summary>
     <ul>
       <li>正文每一句都有翻譯，沒有刪減，包括 §39 的一條原註。中譯依德文 1864 年第三版（備用掃描 B，書上第 130–139 頁）。</li>
       <li>叔本華引的希臘文、拉丁文保留原文，後面附中譯。歐幾里得的兩個證明也逐句譯出。</li>
       <li>德文用加寬字距強調的詞，左欄用<b>粗體</b>表示。</li>
       <li><b>幾何字母</b>：德文原書用 a、b、g、d、e、z、h 標點，正好是希臘字母 α、β、γ、δ、ε、ζ、η 的順序（歐幾里得的希臘原文就是這樣標的；這是我的補充）。英譯把它們改成 a、b、c、d、e、f、g。講義一律依德文字母。</li>
-      <li><b>關於圖</b>：原書的圖 3–6 在書末一張摺頁圖版上，兩份掃描都只拍到右半。看得到的是圖 4 的右半，以及圖 6 的右半。講義裡的四張圖，每張都標明是怎麼重畫的。</li>
+      <li><b>關於圖</b>：原書的圖 3 到圖 6 印在書末一張摺頁上，兩份德文掃描檔都只拍到圖 4 和圖 6 的右半。講義的四張圖是重畫的，並和英譯本（<a href="https://www.gutenberg.org/files/50966/50966-h/50966-h.htm">Project Gutenberg 網頁版</a>）的插圖核對過。</li>
       <li>這一章沒有第三版新增的段落。德文和英譯有出入的地方，註解裡用<span class="diff">「英譯不同」</span>標出，並寫明書頁。</li>
     </ul>
-  </div>
+  </details>
 </section>
 
 <section id="cards">
   <h3>名詞小卡（本課新出現的詞）</h3>
   <div class="cards">
-    <div class="card"><b>純粹直觀</b><span class="o">reine Anschauung</span>
+    <div class="card" id="card1"><b>純粹直觀</b><span class="o"><span lang="en">pure intuition</span><span lang="de">reine Anschauung</span></span>
       <p>不經過感官、也不經過概念，直接「看到」空間和時間本身的形狀與關係。例如在心裡看到一條沒有寬度的線。</p></div>
-    <div class="card"><b>位置、相繼</b><span class="o">Lage · Folge</span>
+    <div class="card" id="card2"><b>位置、相繼</b><span class="o"><span lang="en">position · succession</span><span lang="de">Lage · Folge</span></span>
       <p>空間各部分彼此的關係叫位置（上下、左右、前後）；時間各部分彼此的關係叫相繼（先後）。</p></div>
-    <div class="card"><b>存在的根據</b><span class="o">Seynsgrund · ratio essendi</span>
+    <div class="card" id="card3"><b>存在的根據</b><span class="o"><span lang="en">ground of being</span><span lang="de">Seynsgrund</span><span lang="la">ratio essendi</span><small>英譯本用 reason of being</small></span>
       <p>空間或時間裡「為什麼一定是這樣」的根據。例：三個角相等，所以三邊相等。它不是原因，也不是邏輯推論。</p></div>
-    <div class="card"><b>標準直觀</b><span class="o">Normalanschauung</span>
+    <div class="card" id="card4"><b>標準直觀</b><span class="o"><span lang="en">normal intuition</span><span lang="de">Normalanschauung</span></span>
       <p>圖形和數字。它們是一個個完全確定的直觀，卻又像概念一樣，適用於所有同樣形狀、同樣數量的東西。</p></div>
-    <div class="card"><b>公理、定理</b><span class="o">Axiom · Lehrsatz</span>
+    <div class="card" id="card5"><b>公理、定理</b><span class="o"><span lang="en">axiom · theorem</span><span lang="de">Axiom · Lehrsatz</span></span>
       <p>公理：不證明、直接承認的起點。定理：要靠證明才承認的命題。</p></div>
-    <div class="card"><b>折服、洞見</b><span class="o">convictio · cognitio</span>
+    <div class="card" id="card6"><b>折服、洞見</b><span class="o"><span lang="en">conviction · insight</span><span lang="la">convictio · cognitio</span></span>
       <p>折服：被證明逼得不得不承認「它是如此」。洞見：看出「它為什麼如此」。§39 的核心區分。</p></div>
-    <div class="card"><b>先天綜合命題</b><span class="o">synthetischer Satz a priori</span>
+    <div class="card" id="card7"><b>先天綜合命題</b><span class="o"><span lang="en">synthetic a priori proposition</span><span lang="de">synthetischer Satz a priori</span><small>英譯本用 synthetical</small></span>
       <p>不必靠經驗就知道為真，但又不是光分析字義就能得出的命題。康德的例子：7＋5＝12。</p></div>
   </div>
 
@@ -95,14 +99,14 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>我們表象能力的第三類對象，由完整表象的形式部分構成，也就是先天給予的、外感官和內感官的形式的直觀：空間和時間的直觀<a class="n" href="#s35n1">1</a>。</p></div>
+    <div class="src"><p>我們表象能力的第三類對象，由完整<span class="term">表象</span><span class="term-en" lang="en">（representation）</span>的形式部分構成，也就是<span class="term">先天</span><span class="term-en" lang="en">（a priori）</span>給予的、<span class="term">外感官</span><span class="term-en" lang="en">（outer sense）</span>和<span class="term">內感官</span><span class="term-en" lang="en">（inner sense）</span>的形式的<span class="term">直觀</span><span class="term-en" lang="en">（intuition）</span>：空間和時間的直觀<a class="n" href="#s35n1">1</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s35n1"><span class="k">1</span><p>回到<a href="第4課-第四章之一-現實世界.html#s17">第 4 課 §17</a>：第一類客體是「完整的」表象，包含形式（空間和時間）和質料（顏色、硬度、溫度）。把質料拿掉、只留下形式，就是第三類。第 4 課舉過的例子：在腦中想像一個空的三角形，沒有顏色也沒有材質。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>作為純粹直觀，它們本身、脫離了完整表象，也脫離了要靠完整表象才加上去的「充滿」或「空」的規定，就是表象能力的對象<a class="n" href="#s35n2">2</a>；因為就連純粹的點和線，都根本無法呈現出來，只能先天地被直觀<a class="n" href="#s35n3">3</a>；同樣，空間和時間的無限延伸和無限可分，也只是純粹直觀的對象，和經驗的直觀無關<a class="n" href="#s35n4">4</a>。</p></div>
+    <div class="src"><p>作為<span class="term">純粹直觀</span><span class="term-en" lang="en">（pure intuition）</span>，它們本身、脫離了完整表象，也脫離了要靠完整表象才加上去的「充滿」或「空」的規定，就是表象能力的對象<a class="n" href="#s35n2">2</a>；因為就連純粹的點和線，都根本無法呈現出來，只能先天地被直觀<a class="n" href="#s35n3">3</a>；同樣，空間和時間的無限延伸和無限可分，也只是純粹直觀的對象，和經驗的直觀無關<a class="n" href="#s35n4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s35n2"><span class="k">2</span><p>「充滿或空」：某個空間裡是空的還是有東西，要靠經驗（完整表象）才知道。純粹直觀不管這些，只管空間本身的形狀和關係。</p></div>
       <div class="nt" id="s35n3"><span class="k">3</span><p>黑板上畫的線其實有寬度，粉筆點也有大小。真正「沒有寬度的線」「沒有大小的點」畫不出來，只能在心裡直觀。</p></div>
@@ -111,14 +115,14 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>這一類表象——空間和時間在其中被<b>純粹地直觀</b>——和第一類表象——空間和時間在其中（而且是結合在一起）被<b>知覺</b>——之間的區別，就在於物質；所以我一方面把物質解釋為時間和空間的可知覺性，另一方面解釋為變成客觀的因果性<a class="n" href="#s35n5">5</a>。</p></div>
+    <div class="src"><p>這一類表象——空間和時間在其中被<b>純粹地直觀</b>——和第一類表象——空間和時間在其中（而且是結合在一起）被<b>知覺</b>——之間的區別，就在於<span class="term">物質</span><span class="term-en" lang="en">（matter）</span>；所以我一方面把物質解釋為時間和空間的可知覺性，另一方面解釋為變成客觀的因果性<a class="n" href="#s35n5">5</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s35n5"><span class="k">5</span><p>兩個說法都在前面出現過：<a href="第4課-第四章之一-現實世界.html#s18">第 4 課 §18</a> 說物質是空間和時間的「可感知性」；第 7 課的 §21 說「物質徹頭徹尾就是因果性」。有物質、能被感官知覺的，是第一類；沒有物質、只能純粹直觀的，是第三類。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>反之，屬於知性的因果性形式，並不是獨立、分開地成為表象能力的對象；它要和認識中物質性的東西一起、附在它上面，才進入意識<a class="n" href="#s35n6">6</a>。</p></div>
+    <div class="src"><p>反之，屬於<span class="term">知性</span><span class="term-en" lang="en">（understanding）</span>的因果性形式，並不是獨立、分開地成為表象能力的對象；它要和認識中物質性的東西一起、附在它上面，才進入意識<a class="n" href="#s35n6">6</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s35n6"><span class="k">6</span><p>為什麼空間和時間可以單獨拿出來，因果性卻不行？你可以在心裡想像一個空的空間，卻沒辦法想像一個「沒有任何東西在作用的純粹因果」：因果總是在某個東西撞上另一個東西的時候才被看到。所以因果性沒有自己的一類客體，它只出現在第一類（現實世界）裡。（這是對原文的白話說明。）</p></div>
     </div>
@@ -136,7 +140,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>空間和時間有這樣的性質：它們所有的部分彼此都處在一種關係中，就這種關係而言，每一部分都由另一部分決定、受另一部分制約。在空間裡，這種關係叫<b>位置</b>；在時間裡叫<b>相繼</b><a class="n" href="#s36n1">1</a>。這些關係是獨特的，和我們表象之間其他一切可能的關係完全不同；所以無論知性還是理性，都不能藉單純的概念把握它們；只有憑藉先天的純粹直觀，我們才懂得它們：因為上和下、右和左、後和前、先和後是什麼，用單純的概念是說不清楚的<a class="n" href="#s36n2">2</a>。</p></div>
+    <div class="src"><p>空間和時間有這樣的性質：它們所有的部分彼此都處在一種關係中，就這種關係而言，每一部分都由另一部分決定、受另一部分制約。在空間裡，這種關係叫<b>位置</b>；在時間裡叫<b>相繼</b><a class="n" href="#s36n1">1</a>。這些關係是獨特的，和我們<span class="term">表象</span>之間其他一切可能的關係完全不同；所以無論<span class="term">知性</span>還是<span class="term">理性</span><span class="term-en" lang="en">（reason）</span>，都不能藉單純的<span class="term">概念</span><span class="term-en" lang="en">（concept）</span>把握它們；只有憑藉<span class="term">先天</span>的<span class="term">純粹直觀</span>，我們才懂得它們：因為上和下、右和左、後和前、先和後是什麼，用單純的概念是說不清楚的<a class="n" href="#s36n2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s36n1"><span class="k">1</span><p>例：桌子在椅子「左邊」，這個位置同時決定了椅子在桌子「右邊」。星期二在星期一「之後」，也就決定了星期一在星期二「之前」。每一部分在哪裡，都由其他部分決定。</p></div>
       <div class="nt" id="s36n2"><span class="k">2</span><p>試著不用手指、不說「這邊」，只用定義向人說明什麼是「左」。<a href="第3章-四重根的提出.html#s15">第 3 課 §15</a> 的生活例子就是這個練習。</p></div>
@@ -144,7 +148,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>康德很正確地用這一點來證明：右手套和左手套的差別，除了靠直觀，根本無法讓人理解<a class="n" href="#s36n3">3</a>。空間和時間的各部分，就這些關係（位置與相繼）而言彼此決定，它們所依循的法則，我稱為<b>存在的充足理由律</b>，<span class="la">principium rationis sufficientis essendi</span><a class="n" href="#s36n4">4</a>。</p></div>
+    <div class="src"><p>康德很正確地用這一點來證明：右手套和左手套的差別，除了靠<span class="term">直觀</span>，根本無法讓人理解<a class="n" href="#s36n3">3</a>。空間和時間的各部分，就這些關係（位置與相繼）而言彼此決定，它們所依循的法則，我稱為<b>存在的<span class="term">充足理由律</span><span class="term-en" lang="en">（principle of sufficient reason）</span></b>，<span class="la">principium rationis sufficientis essendi</span><a class="n" href="#s36n4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s36n3"><span class="k">3</span><p><a href="第3章-四重根的提出.html#s15n13">第 3 課 §15 註 13</a> 講過左右手套：兩隻大小形狀完全一樣，左手套卻怎麼轉都戴不進右手。這個差別說不出來，只能看出來。</p></div>
       <div class="nt" id="s36n4"><span class="k">4</span><p>四重根的第三根正式登場。對照<a href="第3章-四重根的提出.html#tree">第 3 課「一個根，四個分支」</a>的第三個分支。</p></div>
@@ -152,14 +156,14 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>這種關係的一個例子，已經在第 15 節給過了：在三角形的邊和角之間的連結上；並且在那裡已經指出，這種關係和原因與結果之間的關係，以及認識根據與歸結之間的關係，都完全不同；所以在這裡，條件可以叫做<b>存在的根據</b>，<span class="la">ratio essendi</span><a class="n" href="#s36n5">5</a>。</p></div>
+    <div class="src"><p>這種關係的一個例子，已經在第 15 節給過了：在三角形的邊和角之間的連結上；並且在那裡已經指出，這種關係和原因與結果之間的關係，以及<span class="term">認識根據</span><span class="term-en" lang="en">（ground of knowing）</span>與歸結之間的關係，都完全不同；所以在這裡，條件可以叫做<b><span class="term">存在的根據</span><span class="term-en" lang="en">（ground of being）</span></b>，<span class="la">ratio essendi</span><a class="n" href="#s36n5">5</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s36n5"><span class="k">5</span><p>就是<a href="第3章-四重根的提出.html#s15">第 3 課 §15</a>：「為什麼這個三角形三邊相等？因為三個角相等。」那時叔本華說這既不是原因（沒有任何變化發生），也不只是認識根據（「角相等」的概念裡沒有「邊相等」）。現在這第三種「為什麼」有了名字：存在的根據。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>不言而喻，對這樣一個存在根據的洞見，可以成為認識根據；就像對因果律的洞見、以及它在某個特定情況上的應用，是結果的認識根據一樣；但這絲毫不取消存在、生成和認識的根據之間的徹底差別<a class="n" href="#s36n6">6</a>。在許多情況下，按照我們這條原則的一種形態是<b>歸結</b>的東西，按照另一種形態卻是<b>根據</b>：所以結果常常是原因的認識根據<a class="n" href="#s36n7">7</a>。例如溫度計的上升，按照因果律，是熱增加的歸結；但按照認識的充足理由律，它卻是<b>根據</b>，是熱增加的認識根據，也是說出這件事的那個判斷的認識根據<a class="n" href="#s36n8">8</a>。</p></div>
+    <div class="src"><p>不言而喻，對這樣一個存在根據的<span class="term">洞見</span><span class="term-en" lang="en">（insight）</span>，可以成為認識根據；就像對<span class="term">因果律</span><span class="term-en" lang="en">（law of causality）</span>的洞見、以及它在某個特定情況上的應用，是結果的認識根據一樣；但這絲毫不取消存在、生成和認識的根據之間的徹底差別<a class="n" href="#s36n6">6</a>。在許多情況下，按照我們這條原則的一種形態是<b>歸結</b>的東西，按照另一種形態卻是<b>根據</b>：所以結果常常是原因的認識根據<a class="n" href="#s36n7">7</a>。例如溫度計的上升，按照因果律，是熱增加的歸結；但按照認識的充足理由律，它卻是<b>根據</b>，是熱增加的認識根據，也是說出這件事的那個判斷的認識根據<a class="n" href="#s36n8">8</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s36n6"><span class="k">6</span><p><a href="第3章-四重根的提出.html#s15n8">第 3 課 §15 註 8</a> 預告過這一句：角相等首先是邊相等的「存在根據」；我們看出這層關係以後，它才順帶成為我們判斷「邊相等」的「認識根據」。關係本身沒變，看它的角度變了。</p></div>
       <div class="nt" id="s36n7"><span class="k">7</span><p><span class="diff">英譯不同（書上第 132 頁）：</span>「所以結果常常是原因的認識根據」這半句，英譯漏掉了。</p></div>
@@ -189,7 +193,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>既然這條線對其他任何一條可能的線的位置，同樣決定了它對所有其他線的位置，因此也決定了先前被假定為已確定的、它對第一條線的位置；那麼，先把哪一個看成是被確定的、去決定其他的，也就是把哪一個看成 <span class="la">ratio</span>（根據）、把其他的看成 <span class="la">rationata</span>（歸結），是無所謂的<a class="n" href="#s37n2">2</a>。這是因為空間裡沒有相繼；正是藉著空間和時間結合成經驗複合體的總體表象，才產生同時存在的表象<a class="n" href="#s37n3">3</a>。所以在空間的存在根據這裡，到處都有一種類似所謂交互作用的東西；更詳細的討論，見 §48 考察根據的相互性時<a class="n" href="#s37n4">4</a>。</p></div>
+    <div class="src"><p>既然這條線對其他任何一條可能的線的位置，同樣決定了它對所有其他線的位置，因此也決定了先前被假定為已確定的、它對第一條線的位置；那麼，先把哪一個看成是被確定的、去決定其他的，也就是把哪一個看成 <span class="la">ratio</span>（根據）、把其他的看成 <span class="la">rationata</span>（歸結），是無所謂的<a class="n" href="#s37n2">2</a>。這是因為空間裡沒有相繼；正是藉著空間和時間結合成經驗複合體的總體<span class="term">表象</span>，才產生同時存在的表象<a class="n" href="#s37n3">3</a>。所以在空間的<span class="term" data-k="存在的根據">存在根據</span>這裡，到處都有一種類似所謂<span class="term">交互作用</span><span class="term-en" lang="en">（reciprocity）</span>的東西；更詳細的討論，見 §48 考察根據的相互性時<a class="n" href="#s37n4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s37n2"><span class="k">2</span><p>例：長方形的四條邊，從哪一條開始說都行：「這條和那條平行，所以那條也和這條平行」。沒有誰是「先」的。</p></div>
       <div class="nt" id="s37n3"><span class="k">3</span><p><a href="第4課-第四章之一-現實世界.html#s18">第 4 課 §18</a>：只有空間就沒有變化、沒有先後；「同時」要靠空間和時間結合才會出現。空間裡沒有先後，所以也沒有「誰先決定誰」。</p></div>
@@ -207,7 +211,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>這一切都不可能證明：因為這些命題的真理是先驗的，它們的根據直接就在先天給予的空間直觀中<a class="n" href="#s37n8">8</a>。</p></div>
+    <div class="src"><p>這一切都不可能證明：因為這些命題的真理是<span class="term">先驗</span><span class="term-en" lang="en">（transcendental）</span>的，它們的根據直接就在<span class="term">先天</span>給予的空間<span class="term">直觀</span>中<a class="n" href="#s37n8">8</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s37n8"><span class="k">8</span><p><a href="第2章-前人的學說.html#s14">第 2 課 §14</a> 說過，充足理由律本身不能證明，因為一切證明都已經在用它。這裡的空間命題也一樣：它們是「證明」的起點，不是證明的結果。第五章 §32（<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>）講「先驗的真理」。</p></div>
     </div>
@@ -224,7 +228,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>在時間裡，每一刻都受前一刻制約。存在的根據，作為相繼的法則，在這裡如此簡單，是因為時間只有一個維度，所以其中不可能有多種多樣的關係<a class="n" href="#s38n1">1</a>。每一刻都受前一刻制約；只有經過前一刻，才能到達這一刻；只有前一刻<b>存在過</b>、已經流逝了，這一刻才存在<a class="n" href="#s38n2">2</a>。</p></div>
+    <div class="src"><p>在時間裡，每一刻都受前一刻制約。<span class="term">存在的根據</span>，作為相繼的法則，在這裡如此簡單，是因為時間只有一個維度，所以其中不可能有多種多樣的關係<a class="n" href="#s38n1">1</a>。每一刻都受前一刻制約；只有經過前一刻，才能到達這一刻；只有前一刻<b>存在過</b>、已經流逝了，這一刻才存在<a class="n" href="#s38n2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s38n1"><span class="k">1</span><p>空間有三個維度，所以一條線可以和無數條線有各種角度的關係；時間只有一條線，只有「前」和「後」兩個方向。</p></div>
       <div class="nt" id="s38n2"><span class="k">2</span><p><a href="第3章-四重根的提出.html#s15">第 3 課 §15</a> 的第二個例子：「為什麼回不到昨天？」那時叔本華說，這既不是邏輯，也不是因果。這裡給出答案：時間的每一刻都以前一刻為存在的根據。</p></div>
@@ -234,7 +238,7 @@
   <div class="row">
     <div class="src"><p>一切數數都建立在時間各部分的這種連結上；數數的那些字，只是用來標記相繼的一步一步<a class="n" href="#s38n3">3</a>；因此整個算術也建立在這上面，算術教的完全不過是數數的有條理的簡寫<a class="n" href="#s38n4">4</a>。每一個數，都以它前面的數為它存在的根據：我只有經過前面所有的數，才能到達十；也只有憑著對這個存在根據的洞見，我才知道：凡是有十的地方，也就有八、六、四<a class="n" href="#s38n5">5</a>。</p></div>
     <div class="notes">
-      <div class="nt" id="s38n3"><span class="k">3</span><p>「一、二、三……」這些字，就像在時間的路上釘下的一根根樁子，標出走了幾步。<span class="diff">英譯不同（書上第 133 頁）：</span>德文是「數數的那些字」，英譯寫成「數字」（numbers），意思相近。</p></div>
+      <div class="nt" id="s38n3"><span class="k">3</span><p>「一、二、三……」這些字，就像在時間的路上釘下的一根根樁子，標出走了幾步。</p></div>
       <div class="nt" id="s38n4"><span class="k">4</span><p>例：3 × 4 ＝ 12，其實就是「數 4 下、再數 4 下、再數 4 下」的簡寫。加法、乘法，都是把一步一步數下去的過程縮短。（例子是我加的。）</p></div>
       <div class="nt" id="s38n5"><span class="k">5</span><p>要數到十，一定經過八、六、四。這裡的「所以」，不是原因，也不是邏輯推論，而是時間序列本身的結構。</p></div>
     </div>
@@ -250,7 +254,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>同樣，整個幾何學也建立在空間各部分位置的連結上。所以幾何學應該是對這種連結的洞見；但正如上面說過的，這種洞見不可能藉單純的概念得到，只能藉直觀得到；所以每一個幾何命題都必須回溯到直觀，而證明就只在於把關鍵所在的那個連結清楚地凸顯出來；除此之外，什麼也做不了<a class="n" href="#s39an1">1</a>。可是我們發現，幾何學的處理方式完全不同<a class="n" href="#s39an2">2</a>。</p></div>
+    <div class="src"><p>同樣，整個幾何學也建立在空間各部分位置的連結上。所以幾何學應該是對這種連結的洞見；但正如上面說過的，這種洞見不可能藉單純的概念得到，只能藉直觀得到；所以每一個幾何命題都必須回溯到<span class="term">直觀</span>，而證明就只在於把關鍵所在的那個連結清楚地凸顯出來；除此之外，什麼也做不了<a class="n" href="#s39an1">1</a>。可是我們發現，幾何學的處理方式完全不同<a class="n" href="#s39an2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39an1"><span class="k">1</span><p>叔本華理想中的幾何證明：畫一張圖，讓你「看出」為什麼一定如此，而不是一步一步推論到你無話可說。</p></div>
       <div class="nt" id="s39an2"><span class="k">2</span><p>預告本節的主題：歐幾里得式的證明讓你「不得不承認」，卻沒讓你「看出為什麼」。</p></div>
@@ -258,7 +262,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>人們只讓歐幾里得的十二條公理建立在單純的直觀上<a class="n" href="#s39an3">3</a>；而就連這十二條，真正建立在各自不同的直觀上的，也只有第九、第十一和第十二條；其他各條，則都建立在這樣一個洞見上：在科學裡，我們打交道的不像在經驗裡那樣，是各自並存、可以無窮地彼此不同的實在事物，而是概念；在數學裡則是<b>標準直觀</b>，也就是圖形和數字：它們為一切經驗立法，因此把概念的包羅廣泛，和單一表象的處處確定結合在一起<a class="n" href="#s39an4">4</a>。</p></div>
+    <div class="src"><p>人們只讓歐幾里得的十二條公理建立在單純的直觀上<a class="n" href="#s39an3">3</a>；而就連這十二條，真正建立在各自不同的直觀上的，也只有第九、第十一和第十二條；其他各條，則都建立在這樣一個洞見上：在科學裡，我們打交道的不像在經驗裡那樣，是各自並存、可以無窮地彼此不同的實在事物，而是<span class="term">概念</span>；在數學裡則是<b><span class="term">標準直觀</span><span class="term-en" lang="en">（normal intuition）</span></b>，也就是圖形和數字：它們為一切經驗立法，因此把概念的包羅廣泛，和單一<span class="term">表象</span>的處處確定結合在一起<a class="n" href="#s39an4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39an3"><span class="k">3</span><p>（我的補充）「十二條公理」是叔本華那個時代常用版本的編號方式；現代通行的版本把它們分成公設和公理兩類，數目也不同。所以「第九、第十一、第十二條」指的是他用的版本，和現代編號對不上。</p></div>
       <div class="nt" id="s39an4"><span class="k">4</span><p><b>標準直觀</b>：你在腦中畫的「一個三角形」，是一個具體、確定的圖，有確定的形狀；它卻又代表所有同樣形狀的三角形。所以它像概念一樣普遍，又像直觀一樣確定。「為一切經驗立法」：現實裡任何三角形的東西，都必須符合三角形的幾何性質。</p></div>
@@ -266,7 +270,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>因為，它們作為直觀的表象，雖然處處都被精確地規定，沒有因為留下什麼未定的東西而給普遍性留下空間；但它們仍然是普遍的：因為它們是一切現象的單純形式，因此適用於一切具有這種形式的實在客體<a class="n" href="#s39an5">5</a>。所以，柏拉圖對他的理念所說的話，也就是根本不可能有兩個相同的理念存在，因為那樣它們就只是一個——這句話即使在幾何學裡，也會像適用於概念一樣，適用於這些標準直觀<a class="n" href="#s39fn">原註</a>。</p>
+    <div class="src"><p>因為，它們作為直觀的表象，雖然處處都被精確地規定，沒有因為留下什麼未定的東西而給普遍性留下空間；但它們仍然是普遍的：因為它們是一切現象的單純形式，因此適用於一切具有這種形式的實在<span class="term">客體</span><span class="term-en" lang="en">（object）</span><a class="n" href="#s39an5">5</a>。所以，柏拉圖對他的<span class="term">理念</span><span class="term-en" lang="en">（Idea）</span>所說的話，也就是根本不可能有兩個相同的理念存在，因為那樣它們就只是一個——這句話即使在幾何學裡，也會像適用於概念一樣，適用於這些標準直觀<a class="n" href="#s39fn">原註</a>。</p>
       <p class="fn-orig" id="s39fn"><b>原註</b>柏拉圖的理念，或許可以描述為標準直觀：它不像數學的標準直觀那樣只對完整表象的形式部分有效，而是對質料部分也有效；也就是說，它是完整的表象，作為完整的表象而處處被確定，同時卻又像概念一樣，把許多東西包括在自身之下；換句話說，按照我在 §28 給的解釋，它是概念的代表，只不過是完全符合概念的代表。</p></div>
     <div class="notes">
       <div class="nt" id="s39an5"><span class="k">5</span><div><p>例：「直角」不是某一個直角，而是任何地方的任何直角都符合的那個形狀。它很確定（剛好 90 度），卻又普遍（每個直角都是）。</p>
@@ -289,7 +293,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>那麼，單是這樣一個洞見，就是位置的這種差別並不取消其餘的同一性，在我看來就可以取代那其餘九條公理；而且比起提出九條建立在同一個洞見上的不同公理，它更符合科學的本質，因為科學的目的是從普遍中認識個別<a class="n" href="#s39an8">8</a>。這樣一來，亞里斯多德在《形上學》第十卷第三章說的話，就適用於幾何圖形了：<span class="gr">ἐν τούτοις ἡ ἰσότης ἑνότης</span> <span class="la">(in illis aequalitas unitas est)</span>「在這些東西裡，相等就是同一。」<a class="n" href="#s39an9">9</a></p></div>
+    <div class="src"><p>那麼，單是這樣一個洞見，就是位置的這種差別並不取消其餘的同一性，在我看來就可以取代那其餘九條<span class="term">公理</span><span class="term-en" lang="en">（axiom）</span>；而且比起提出九條建立在同一個洞見上的不同公理，它更符合科學的本質，因為科學的目的是從普遍中認識個別<a class="n" href="#s39an8">8</a>。這樣一來，亞里斯多德在《形上學》第十卷第三章說的話，就適用於幾何圖形了：<span class="gr">ἐν τούτοις ἡ ἰσότης ἑνότης</span> <span class="la">(in illis aequalitas unitas est)</span>「在這些東西裡，相等就是同一。」<a class="n" href="#s39an9">9</a></p></div>
     <div class="notes">
       <div class="nt" id="s39an8"><span class="k">8</span><p>叔本華的想法：像「兩個能完全重合的圖形相等」這類公理，其實都只是在說同一件事：兩個形狀完全一樣的圖，只差在位置，所以其實是「同一個」圖。與其列九條，不如說清楚這一個洞見。</p></div>
       <div class="nt" id="s39an9"><span class="k">9</span><p><span class="diff">英譯不同（書上第 135 頁）：</span>出處「《形上學》第十卷第三章」，英譯漏掉了。</p></div>
@@ -297,7 +301,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>至於時間中的標準直觀，也就是數字，連這種並排存在的差別也沒有；在這裡，就像在概念那裡一樣，完全只剩下 <span class="la">identitas indiscernibilium</span>（不可分辨者的同一性）：只有一個五，只有一個七<a class="n" href="#s39an10">10</a>。在這裡，或許也可以找到一個理由，說明為什麼 7＋5＝12 不像赫爾德在《後設批判》裡認為的那樣，是一個同一命題，而是像康德深刻地發現的那樣，是一個建立在純粹直觀上的先天綜合命題。12＝12 才是一個同一命題<a class="n" href="#s39an11">11</a>。</p></div>
+    <div class="src"><p>至於時間中的標準直觀，也就是數字，連這種並排存在的差別也沒有；在這裡，就像在概念那裡一樣，完全只剩下 <span class="la">identitas indiscernibilium</span>（不可分辨者的同一性）：只有一個五，只有一個七<a class="n" href="#s39an10">10</a>。在這裡，或許也可以找到一個理由，說明為什麼 7＋5＝12 不像赫爾德在《後設批判》裡認為的那樣，是一個同一命題，而是像康德深刻地發現的那樣，是一個建立在<span class="term">純粹直觀</span>上的<span class="term">先天</span>綜合命題。12＝12 才是一個同一命題<a class="n" href="#s39an11">11</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39an10"><span class="k">10</span><p>黑板上可以有兩個一樣的三角形，但世界上只有「一個」5：你寫十次 5，寫的都是同一個數。（我的補充）「不可分辨者的同一性」是萊布尼茲的原則：兩個東西如果沒有任何可以區分的地方，就是同一個。</p></div>
       <div class="nt" id="s39an11"><span class="k">11</span><div><p><b>同一命題</b>：主詞和謂詞完全一樣，例如 12＝12。<b>先天綜合命題</b>：見名詞小卡。康德的意思是：「7＋5」這個概念裡並沒有直接包含「12」，要在直觀中把 7 再往上數 5 下，才會到 12。叔本華說，正因為數字只能在時間中一步步數出來（§38），所以 7＋5＝12 靠的是直觀。</p>
@@ -319,14 +323,14 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>所以，在幾何學裡，真正訴諸直觀的只有公理。其他所有定理都是被<b>證明</b>的，也就是：給出定理的一個認識根據，這個根據迫使每個人都承認它是真的；所以，證明所顯示的是定理的邏輯的真理，而不是它的先驗的真理（§§30 和 32）<a class="n" href="#s39bn1">1</a>。先驗的真理位於存在的根據之中，不在認識的根據之中，所以只有藉著直觀才會顯明。</p></div>
+    <div class="src"><p>所以，在幾何學裡，真正訴諸直觀的只有公理。其他所有<span class="term">定理</span><span class="term-en" lang="en">（theorem）</span>都是被<b>證明</b>的，也就是：給出定理的一個<span class="term">認識根據</span>，這個根據迫使每個人都承認它是真的；所以，證明所顯示的是定理的邏輯的真理，而不是它的<span class="term">先驗</span>的真理（§§30 和 32）<a class="n" href="#s39bn1">1</a>。先驗的真理位於<span class="term">存在的根據</span>之中，不在認識的根據之中，所以只有藉著<span class="term">直觀</span>才會顯明。</p></div>
     <div class="notes">
       <div class="nt" id="s39bn1"><span class="k">1</span><p>第五章（<a href="第9課-第五章之一-概念與真理.html">第 9 課</a>）分出四種真理：邏輯的、經驗的、先驗的、後設邏輯的（§30–§33）。這裡用到其中兩種：邏輯的真理是「從前提推得出來」；先驗的真理是「根據在空間、時間這些認識的形式裡」。證明只給了前者。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>所以，經過這樣一個幾何證明之後，我們雖然確信被證明的命題是真的，卻絲毫沒有看出它所主張的東西<b>為什麼</b>是這個樣子：也就是說，我們並沒有得到存在的根據；反而通常到這時候，才剛剛生出對它的渴望<a class="n" href="#s39bn2">2</a>。因為，指出認識根據的證明，只造成<b>折服</b>（<span class="la">convictio</span>），不造成<b>洞見</b>（<span class="la">cognitio</span>）：所以它也許叫做 <span class="la">elenchus</span>（駁斥）比叫做 <span class="la">demonstratio</span>（證明）更正確<a class="n" href="#s39bn3">3</a>。</p></div>
+    <div class="src"><p>所以，經過這樣一個幾何證明之後，我們雖然確信被證明的命題是真的，卻絲毫沒有看出它所主張的東西<b>為什麼</b>是這個樣子：也就是說，我們並沒有得到存在的根據；反而通常到這時候，才剛剛生出對它的渴望<a class="n" href="#s39bn2">2</a>。因為，指出認識根據的證明，只造成<b><span class="term">折服</span></b>（<span class="la">convictio</span>），不造成<b>洞見</b>（<span class="la">cognitio</span>）：所以它也許叫做 <span class="la">elenchus</span>（駁斥）比叫做 <span class="la">demonstratio</span>（證明）更正確<a class="n" href="#s39bn3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39bn2"><span class="k">2</span><p>例：考試前背下一個公式，會用、也知道它是對的，心裡卻總覺得「為什麼會這樣？」叔本華說的就是這種感覺。</p></div>
       <div class="nt" id="s39bn3"><span class="k">3</span><p>（我的補充）<span class="de">elenchus</span> 來自希臘文，指蘇格拉底那種把對方駁倒、讓對方無話可說的辯論方式。叔本華的意思是：歐幾里得的證明比較像「把你駁倒」，而不是「讓你明白」。</p></div>
@@ -358,26 +362,43 @@
           <li>在 ab 上截出 db，和 ag 一樣長，連起 dg。</li>
           <li>三角形 dbg 和 abg 有兩邊一夾角相等，所以全等。</li>
           <li>可是 dbg 只是 abg 的一部分，部分不可能等於全體。矛盾，所以假設錯了。</li>
-        </ol>
-        <p><span class="diff">英譯不同（書上第 136 頁）：</span>英譯把字母 g 改成 c（三角形寫成 a b c）。這是譯者為英文讀者改的，不是誤譯；講義依德文。</p></div></div>
+        </ol></div></div>
     </div>
   </div>
 
-  <div class="box" style="overflow-x:auto">
-    <p style="margin:0 0 6px"><b>圖 3　歐幾里得命題 6 的作圖</b>（依原文說明重畫的示意圖，不是原書圖版：原書圖版的這一部分沒有拍到）</p>
-    <svg viewBox="0 0 480 250" role="img" aria-label="三角形 abg，頂點 a 在上，b 在左下，g 在右下；ab 上有一點 d，虛線連接 d 和 g" style="width:100%; min-width:420px; max-width:480px; height:auto; display:block; margin:4px auto 0; font-family:'Noto Sans CJK TC',sans-serif">
-      <polygon points="240,30 90,215 390,215" fill="none" stroke="currentColor" stroke-width="2"/>
-      <line x1="195" y1="85.5" x2="390" y2="215" style="stroke:var(--accent)" stroke-width="2" stroke-dasharray="7 5"/>
-      <path d="M 120 215 A 30 30 0 0 0 108.9 191.7" fill="none" style="stroke:var(--accent)" stroke-width="2"/>
-      <path d="M 360 215 A 30 30 0 0 1 371.1 191.7" fill="none" style="stroke:var(--accent)" stroke-width="2"/>
-      <circle cx="195" cy="85.5" r="3.5" style="fill:var(--accent)"/>
-      <text x="234" y="22" font-size="17" fill="currentColor">a</text>
-      <text x="72" y="232" font-size="17" fill="currentColor">b</text>
-      <text x="398" y="232" font-size="17" fill="currentColor">g</text>
-      <text x="176" y="82" font-size="17" style="fill:var(--accent)">d</text>
-      <text x="96" y="160" font-size="13" fill="currentColor">∠abg ＝ ∠agb</text>
-      <text x="262" y="132" font-size="13" style="fill:var(--accent)">反證法假設的 dg</text>
+  <div class="box fig">
+    <p class="cap"><b>圖 3　歐幾里得命題 6 的作圖</b><small>依英譯本的圖 3 重畫，字母依德文；等長記號和中文是我加的。</small></p>
+    <svg viewBox="0 0 360 172" role="img" aria-label="左：三角形 abg，ab 上有一點 d，連接 d 和 g。中：拆出來的三角形 dbg。右：拆出來的三角形 abg">
+      <polygon points="57,30 14,124 100,124"/>
+      <line x1="46.2" y1="53.5" x2="100" y2="124" class="ac"/>
+      <circle cx="46.2" cy="53.5" r="3.2" class="dot acf"/>
+      <path d="M 31 124 A 17 17 0 0 0 21.1 108.5" class="ac"/>
+      <path d="M 83 124 A 17 17 0 0 1 92.9 108.5" class="ac"/>
+      <line x1="26" y1="86.9" x2="34.2" y2="90.6" class="ac"/>
+      <line x1="74.4" y1="78.9" x2="82.6" y2="75.1" class="ac"/>
+      <text x="57" y="22" class="pt">a</text>
+      <text x="9" y="141" class="pt">b</text>
+      <text x="105" y="141" class="pt">g</text>
+      <text x="34.2" y="55.5" class="pt acf">d</text>
+      <polygon points="180,46 136,124 226,124"/>
+      <path d="M 188.6 60.6 A 17 17 0 0 1 171.6 60.8" class="ac"/>
+      <line x1="199.1" y1="87.3" x2="206.9" y2="82.7" class="ac"/>
+      <line x1="155.1" y1="81" x2="162.9" y2="85.5" class="ac"/><line x1="153.1" y1="84.5" x2="160.9" y2="89" class="ac"/>
+      <text x="180" y="38" class="pt">b</text>
+      <text x="132" y="141" class="pt">g</text>
+      <text x="230" y="141" class="pt acf">d</text>
+      <polygon points="300,46 254,124 344,124"/>
+      <path d="M 308.4 60.8 A 17 17 0 0 1 291.4 60.6" class="ac"/>
+      <line x1="273.1" y1="82.7" x2="280.9" y2="87.3" class="ac"/>
+      <line x1="317.1" y1="85.5" x2="324.9" y2="81" class="ac"/><line x1="319.1" y1="89" x2="326.9" y2="84.5" class="ac"/>
+      <text x="300" y="38" class="pt">g</text>
+      <text x="250" y="141" class="pt">a</text>
+      <text x="348" y="141" class="pt">b</text>
+      <text x="57" y="165" class="zh">整個圖</text>
+      <text x="180" y="165" class="zh">拆出 dbg</text>
+      <text x="300" y="165" class="zh">拆出 abg</text>
     </svg>
+    <div class="leg"><p style="margin:0">左邊是整個圖。中間和右邊是從裡面拆出來的兩個三角形：短橫線數目相同的邊一樣長，弧線標的角一樣大。照這樣兩個三角形應該一樣大；可是 <i>dbg</i> 明明只是 <i>abg</i> 的一部分，所以矛盾。</p></div>
   </div>
 
   <div class="row">
@@ -404,7 +425,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>藉著認識存在根據，我們看出被條件者從它的條件而來的必然歸結，在這裡就是邊的相等從角的相等而來，也就是看出它們的連結；藉著認識根據，卻只看出兩者同時存在<a class="n" href="#s39cn1">1</a>。甚至可以主張：通常的證明方法，其實只讓我們確信，兩者在眼前這個舉出來當例子的圖形裡同時存在，卻絕不能讓我們確信它們永遠同時存在；對這個真理，既然必然的連結並沒有被指出來，我們在這裡得到的，只是一種建立在歸納上的確信：它的依據是，我們每畫一個圖，都發現是這樣<a class="n" href="#s39cn2">2</a>。</p></div>
+    <div class="src"><p>藉著認識<span class="term" data-k="存在的根據">存在根據</span>，我們看出被條件者從它的條件而來的必然歸結，在這裡就是邊的相等從角的相等而來，也就是看出它們的連結；藉著<span class="term">認識根據</span>，卻只看出兩者同時存在<a class="n" href="#s39cn1">1</a>。甚至可以主張：通常的證明方法，其實只讓我們確信，兩者在眼前這個舉出來當例子的圖形裡同時存在，卻絕不能讓我們確信它們永遠同時存在；對這個真理，既然必然的連結並沒有被指出來，我們在這裡得到的，只是一種建立在歸納上的確信：它的依據是，我們每畫一個圖，都發現是這樣<a class="n" href="#s39cn2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39cn1"><span class="k">1</span><p>「同時存在」和「連結」的差別：證明告訴你「角相等的時候，邊也相等」；存在根據告訴你「因為角相等，邊<b>才</b>相等」。</p></div>
       <div class="nt" id="s39cn2"><span class="k">2</span><p><b>歸納</b>：看過一百隻白天鵝，就說「天鵝都是白的」。叔本華的挑釁是：如果只有證明、沒有看出連結，那你對定理的信心，嚴格說只是「每次畫都對」的經驗累積。</p></div>
@@ -412,7 +433,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>當然，只有在像歐幾里得第六命題這麼簡單的定理裡，存在根據才這麼一眼就看得出來；不過我確信，在每一個定理，即使是最複雜的定理裡，都必定能把它指出來，把命題的確定性回溯到這樣一個簡單的直觀<a class="n" href="#s39cn3">3</a>。而且，每個人都先天地意識到：每一種空間關係都必然有這樣一個存在根據，就像每一個變化都必然有一個原因一樣。當然，在複雜的定理裡，要指出它一定非常困難，而這裡也不是做困難的幾何研究的地方。所以，只是為了把我的意思說得更清楚，我要試著把一個只是稍微複雜、但存在根據至少不是一眼就看得出來的命題，回溯到它的存在根據。我往後跳過十個定理，到第十六個：「在每一個三角形中，如果延長一邊，外角大於兩個內對角中的任何一個。」<a class="n" href="#s39cn4">4</a></p></div>
+    <div class="src"><p>當然，只有在像歐幾里得第六命題這麼簡單的定理裡，存在根據才這麼一眼就看得出來；不過我確信，在每一個定理，即使是最複雜的定理裡，都必定能把它指出來，把命題的確定性回溯到這樣一個簡單的<span class="term">直觀</span><a class="n" href="#s39cn3">3</a>。而且，每個人都<span class="term">先天</span>地意識到：每一種空間關係都必然有這樣一個存在根據，就像每一個變化都必然有一個原因一樣。當然，在複雜的定理裡，要指出它一定非常困難，而這裡也不是做困難的幾何研究的地方。所以，只是為了把我的意思說得更清楚，我要試著把一個只是稍微複雜、但存在根據至少不是一眼就看得出來的命題，回溯到它的存在根據。我往後跳過十個定理，到第十六個：「在每一個三角形中，如果延長一邊，外角大於兩個內對角中的任何一個。」<a class="n" href="#s39cn4">4</a></p></div>
     <div class="notes">
       <div class="nt" id="s39cn3"><span class="k">3</span><p>這是叔本華的信念，不是證明出來的結論。他自己也承認，複雜的定理很難做到。</p></div>
       <div class="nt" id="s39cn4"><span class="k">4</span><div><p><b>外角、內對角</b>：三角形 abg，把底邊 bg 往右延長到 d，在 g 點外面形成的角 agd 叫外角；三角形裡不挨著 g 的兩個角（頂點 a 的角、頂點 b 的角）叫內對角。</p>
@@ -435,28 +456,30 @@
     </div>
   </div>
 
-  <div class="box" style="overflow-x:auto">
-    <p style="margin:0 0 6px"><b>圖 4　歐幾里得命題 16 的作圖</b>（依原文的作圖步驟重畫的示意圖。原書圖版只拍到圖 4 的右半，看得到的字母 a、e、z、g、d、h 和原文一致；左邊的 b 被摺頁遮住。）</p>
-    <svg viewBox="0 0 480 300" role="img" aria-label="三角形 abg，底邊 bg 延長到 d；e 是 ag 的中點；be 延長到 z；zg 連接；ag 延長到 h" style="width:100%; min-width:420px; max-width:480px; height:auto; display:block; margin:4px auto 0; font-family:'Noto Sans CJK TC',sans-serif">
-      <polygon points="140,60 40,200 230,200" fill="none" stroke="currentColor" stroke-width="2"/>
-      <line x1="230" y1="200" x2="420" y2="200" stroke="currentColor" stroke-width="2"/>
-      <line x1="230" y1="200" x2="280" y2="272" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
-      <line x1="40" y1="200" x2="330" y2="60" style="stroke:var(--accent)" stroke-width="2"/>
-      <line x1="330" y1="60" x2="230" y2="200" style="stroke:var(--accent)" stroke-width="2"/>
-      <path d="M 154 80 A 25 25 0 0 1 124 79" fill="none" style="stroke:var(--accent)" stroke-width="2"/>
-      <path d="M 216 180 A 25 25 0 0 1 245 180" fill="none" style="stroke:var(--accent)" stroke-width="2"/>
-      <path d="M 262 200 A 32 32 0 0 0 212.7 173.1" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="185" cy="130" r="3.5" style="fill:var(--accent)"/>
-      <text x="134" y="50" font-size="17" fill="currentColor">a</text>
-      <text x="22" y="218" font-size="17" fill="currentColor">b</text>
-      <text x="222" y="222" font-size="17" fill="currentColor">g</text>
-      <text x="426" y="206" font-size="17" fill="currentColor">d</text>
-      <text x="166" y="128" font-size="17" style="fill:var(--accent)">e</text>
-      <text x="336" y="56" font-size="17" style="fill:var(--accent)">z</text>
-      <text x="286" y="288" font-size="17" fill="currentColor">h</text>
-      <text x="300" y="192" font-size="12" fill="currentColor">外角 agd</text>
-      <text x="300" y="150" font-size="12" style="fill:var(--accent)">∠bae ＝ ∠egz</text>
+  <div class="box fig">
+    <p class="cap"><b>圖 4　歐幾里得命題 16 的作圖</b><small>依德文圖版（只拍到右半）和英譯本的圖 4 重畫，字母依德文；顏色和中文是我加的。</small></p>
+    <svg viewBox="0 0 360 244" role="img" aria-label="三角形 abg，底邊延長到 d；e 是 ag 的中點，be 延長一倍到 z，連接 zg；ag 延長到 h；下方的虛線是換平分 bg 再做一次">
+      <line x1="128" y1="30" x2="90" y2="230" class="mu ds"/>
+      <line x1="90" y1="230" x2="200" y2="130" class="mu ds"/>
+      <polygon points="128,30 18,130 200,130"/>
+      <line x1="200" y1="130" x2="338" y2="130"/>
+      <line x1="200" y1="130" x2="257.6" y2="210"/>
+      <line x1="18" y1="130" x2="310" y2="30" class="ac"/>
+      <line x1="310" y1="30" x2="200" y2="130" class="ac"/>
+      <circle cx="164" cy="80" r="3.2" class="dot acf"/>
+      <path d="M 113.2 43.5 A 20 20 0 0 0 139.7 46.2" class="ac th"/>
+      <path d="M 188.3 113.8 A 20 20 0 0 1 214.8 116.5" class="ac th"/>
+      <path d="M 180.1 102.4 A 34 34 0 0 1 234 130"/>
+      <text x="124" y="22" class="pt">a</text>
+      <text x="9" y="146" class="pt">b</text>
+      <text x="197" y="151" class="pt">g</text>
+      <text x="345" y="146" class="pt">d</text>
+      <text x="177" y="74" class="pt acf">e</text>
+      <text x="320" y="27" class="pt acf">z</text>
+      <text x="268.6" y="216" class="pt">h</text>
+      <text x="236" y="119" class="zh" text-anchor="start">外角 agd</text>
     </svg>
+    <div class="leg"><p style="margin:0">彩色的線是第一次作圖：粗弧線標的角 <i>bae</i> 和角 <i>egz</i> 一樣大，而 <i>egz</i> 只是外角 <i>agd</i> 的一部分。虛線是第二次：換成平分 <i>bg</i>，用同樣的辦法處理頂點 <i>b</i> 的角。</p></div>
   </div>
 
   <details class="en"><summary>英譯對照（Hillebrand 譯）§39（三）</summary><div class="in"><p>It is the knowledge of the reason of being which shows us the necessary consequence of the conditioned from its condition--in this instance, the lateral equality from the angular equality--that is, it shows their connection; whereas the reason of knowing only shows their coexistence. Nay, we might even maintain that the usual method of proving merely convinces us of their coexistence in the actual figure given us as an example, but by no means that they are always coexistent; for, as the necessary connection is not shown, the conviction we acquire of this truth rests simply upon induction, and is based upon the fact, that we find it is so in every figure we make. The reason of being is certainly not as evident in all cases as it is in simple theorems like this 6th one of Euclid; still I am persuaded that it might be brought to evidence in every theorem, however complicated, and that the proposition can always be reduced to some such simple intuition. Besides, we are all just as conscious <em>à priori</em> of the necessity of such a reason of being for each relation of Space, as we are of the necessity of a cause for each change. In complicated theorems it will, of course, be very difficult to show that reason of being; and this is not the place for difficult geometrical researches. Therefore, to make my meaning somewhat clearer, I will now try to bring back to its reason of being a moderately complicated proposition, in which nevertheless that reason is not immediately evident. Passing over the intermediate theorems, I take the 16th:</p>
@@ -487,27 +510,27 @@
     </div>
   </div>
 
-  <div class="box" style="overflow-x:auto">
-    <p style="margin:0 0 6px"><b>圖 5　叔本華的證明</b>（依原文說明重畫的示意圖，不是原書圖版：原書圖版的這一部分沒有拍到）</p>
-    <svg viewBox="0 0 480 270" role="img" aria-label="三角形 abg，底邊延長到 d；過 a 的虛線與 bd 平行，過 b 的虛線與 ag 平行" style="width:100%; min-width:420px; max-width:480px; height:auto; display:block; margin:4px auto 0; font-family:'Noto Sans CJK TC',sans-serif">
-      <line x1="40" y1="80" x2="470" y2="80" style="stroke:var(--accent)" stroke-width="1.5" stroke-dasharray="7 5"/>
-      <line x1="47" y1="119" x2="137" y2="249" style="stroke:var(--accent)" stroke-width="1.5" stroke-dasharray="7 5"/>
-      <polygon points="200,80 110,210 290,210" fill="none" stroke="currentColor" stroke-width="2"/>
-      <line x1="290" y1="210" x2="450" y2="210" stroke="currentColor" stroke-width="2"/>
-      <path d="M 322 210 A 32 32 0 0 0 271.8 183.7" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <text x="194" y="70" font-size="17" fill="currentColor">a</text>
-      <text x="94" y="228" font-size="17" fill="currentColor">b</text>
-      <text x="284" y="232" font-size="17" fill="currentColor">g</text>
-      <text x="454" y="216" font-size="17" fill="currentColor">d</text>
-      <text x="330" y="196" font-size="12" fill="currentColor">外角 agd</text>
-      <text x="360" y="72" font-size="13" style="fill:var(--accent)">① 與 bd 平行</text>
-      <text x="20" y="108" font-size="13" style="fill:var(--accent)">② 與 ag 平行</text>
+  <div class="box fig">
+    <p class="cap"><b>圖 5　叔本華的證明</b><small>依英譯本的圖 5 重畫，字母依德文。原圖只有三角形和延長線；兩條虛線是我加的。</small></p>
+    <svg viewBox="0 0 360 206" role="img" aria-label="三角形 abg，底邊延長到 d；過 a 的虛線與 bd 平行，過 b 的虛線與 ag 平行">
+      <line x1="14" y1="62" x2="346" y2="62" class="ac ds"/>
+      <line x1="38.4" y1="84.5" x2="106.3" y2="190.6" class="ac ds"/>
+      <polygon points="152,62 88,162 216,162"/>
+      <line x1="216" y1="162" x2="340" y2="162"/>
+      <path d="M 202 140.1 A 26 26 0 0 1 242 162"/>
+      <text x="152" y="52" class="pt">a</text>
+      <text x="76" y="180" class="pt">b</text>
+      <text x="214" y="180" class="pt">g</text>
+      <text x="346" y="178" class="pt">d</text>
+      <text x="244" y="150" class="zh" text-anchor="start">外角 agd</text>
+      <text x="236" y="52" class="zh acf" text-anchor="start">① 與 bd 平行</text>
+      <text x="110" y="200" class="zh acf" text-anchor="start">② 與 ag 平行</text>
     </svg>
-    <p style="margin:6px 0 0; font-size:14px; color:var(--muted)">虛線①：ba 要讓 ∠bag 等於外角，就得朝這個方向（和 bd 平行）。虛線②：ba 要讓 ∠abg 等於外角，就得朝這個方向（和 ag 平行）。兩條虛線都和三角形的邊永遠不會相交，所以三角形圍不起來。</p>
+    <div class="leg"><p style="margin:0">虛線①：<i>ba</i> 要讓角 <i>bag</i> 等於外角，就得朝這個方向（和 <i>bd</i> 平行）。虛線②：<i>ba</i> 要讓角 <i>abg</i> 等於外角，就得朝這個方向（和 <i>ag</i> 平行）。平行線永遠不相交，所以三角形圍不起來。</p></div>
   </div>
 
   <div class="row">
-    <div class="src"><p>我說這些，絕不是要提出一種新的數學證明方法，也同樣不是要用我的證明取代歐幾里得的證明：就它的整個性質來說，它不適合放在那裡，而且光是因為它預設了平行線的概念，而這個概念在歐幾里得那裡要到後面才出現，它就不適合<a class="n" href="#s39dn2">2</a>；我只是想指出，存在根據是什麼，以及它和認識根據有什麼不同：認識根據只造成折服，而折服和對存在根據的洞見，是完全不同的東西。然而，幾何學只追求造成折服——如前所述，折服會留下不愉快的印象——而不追求對存在根據的洞見——這種洞見像一切洞見一樣，令人滿足、令人愉快；這或許是許多在其他方面很出色的頭腦厭惡數學的原因之一<a class="n" href="#s39dn3">3</a>。</p></div>
+    <div class="src"><p>我說這些，絕不是要提出一種新的數學證明方法，也同樣不是要用我的證明取代歐幾里得的證明：就它的整個性質來說，它不適合放在那裡，而且光是因為它預設了平行線的<span class="term">概念</span>，而這個概念在歐幾里得那裡要到後面才出現，它就不適合<a class="n" href="#s39dn2">2</a>；我只是想指出，<span class="term" data-k="存在的根據">存在根據</span>是什麼，以及它和<span class="term">認識根據</span>有什麼不同：認識根據只造成折服，而折服和對存在根據的洞見，是完全不同的東西。然而，幾何學只追求造成折服——如前所述，折服會留下不愉快的印象——而不追求對存在根據的洞見——這種洞見像一切洞見一樣，令人滿足、令人愉快；這或許是許多在其他方面很出色的頭腦厭惡數學的原因之一<a class="n" href="#s39dn3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s39dn2"><span class="k">2</span><p>（我的補充）《幾何原本》第一卷要到命題 27 以後才談平行線，命題 16 用不到它。叔本華承認自己的證明放不進歐幾里得的順序裡。</p></div>
       <div class="nt" id="s39dn3"><span class="k">3</span><p>如果你也有過「數學題會算、卻不知道在幹嘛」的經驗，叔本華會說：問題不在你，而在只給你「折服」、不給你「洞見」的教法。</p></div>
@@ -524,20 +547,18 @@
     </div>
   </div>
 
-  <div class="box" style="overflow-x:auto">
-    <p style="margin:0 0 6px"><b>圖 6　一看就懂的畢氏定理</b>（依原書圖版重畫。圖版只拍到右半：斜線三角形、它下方的大正方形和右邊的菱形；左邊的菱形被摺頁遮住，依左右對稱補齊。）</p>
-    <svg viewBox="0 0 480 240" role="img" aria-label="斜線的等腰直角三角形；斜邊上的大正方形被兩條對角線分成四個小三角形；兩股上各有一個斜放的正方形，各由兩個小三角形組成" style="width:100%; min-width:420px; max-width:480px; height:auto; display:block; margin:4px auto 0; font-family:'Noto Sans CJK TC',sans-serif">
-      <defs><pattern id="l12hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/></pattern></defs>
-      <polygon points="160,30 320,30 240,110" fill="url(#l12hatch)" stroke="currentColor" stroke-width="2"/>
-      <rect x="160" y="30" width="160" height="160" fill="none" stroke="currentColor" stroke-width="2"/>
-      <line x1="160" y1="30" x2="320" y2="190" stroke="currentColor" stroke-width="1.5"/>
-      <line x1="320" y1="30" x2="160" y2="190" stroke="currentColor" stroke-width="1.5"/>
-      <polygon points="320,30 400,110 320,190 240,110" fill="none" style="stroke:var(--accent)" stroke-width="2"/>
-      <polygon points="160,30 240,110 160,190 80,110" fill="none" style="stroke:var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
-      <text x="172" y="222" font-size="13" fill="currentColor">斜邊上的正方形：4 個</text>
-      <text x="408" y="114" font-size="13" style="fill:var(--accent)">股上：2 個</text>
-      <text x="6" y="114" font-size="13" style="fill:var(--accent)">股上：2 個</text>
+  <div class="box fig">
+    <p class="cap"><b>圖 6　一看就懂的畢氏定理</b><small>依德文圖版（只拍到右半）和英譯本的圖 6 重畫；顏色是我加的。</small></p>
+    <svg viewBox="0 0 360 168" role="img" aria-label="斜線的等腰直角三角形；斜邊上的大正方形被兩條對角線分成四個小三角形；兩股上各有一個斜放的正方形，各由兩個小三角形組成">
+      <defs><pattern id="l12hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
+      <polygon points="110,14 250,14 180,84" style="fill:url(#l12hatch)"/>
+      <polygon points="110,14 250,14 250,154 110,154"/>
+      <line x1="110" y1="14" x2="250" y2="154"/>
+      <line x1="250" y1="14" x2="110" y2="154"/>
+      <polygon points="250,14 320,84 250,154 180,84" class="ac"/>
+      <polygon points="110,14 180,84 110,154 40,84" class="ac"/>
     </svg>
+    <div class="leg"><p style="margin:0">數一數：斜邊上的正方形（中間那個大的）有 <b>4</b> 個小三角形；兩股上的正方形（左右兩個斜放的）各有 <b>2</b> 個。2＋2＝4。</p></div>
   </div>
 
   <details class="en"><summary>英譯對照（Hillebrand 譯）§39（四）</summary><div class="in"><p>My demonstration of the same proposition would be as follows (see fig. 5):--</p>

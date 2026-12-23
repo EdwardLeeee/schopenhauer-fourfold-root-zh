@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四重根導讀 · 第七章 意志與動機</title>
+<meta name="description" content="叔本華《論充足理由律的四重根》逐節導讀，第 13 課：§40–§45　認識的主體與意欲的主體；動機律；意志對智性的影響；記憶。中文全譯、白話註解、英譯對照。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="四重根導讀 · 第七章 意志與動機">
+<meta property="og:description" content="叔本華《論充足理由律的四重根》逐節導讀，第 13 課：§40–§45　認識的主體與意欲的主體；動機律；意志對智性的影響；記憶。中文全譯、白話註解、英譯對照。">
 <link rel="stylesheet" href="style.css">
 <script src="reader.js"></script>
+<script src="terms.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -14,7 +19,7 @@
   <div class="eyebrow">叔本華《論充足理由律的四重根》逐節導讀</div>
   <h1>第七章　第四類客體：意志的主體與動機律（§40–§45）</h1>
   <p class="sub">原文對照白話註解 · 第 13 課 · 正文全譯，無刪減</p>
-  <div class="lessonnav"><a href="第12課-第六章-空間時間與數學.html">← 第 12 課　第六章 空間、時間與數學</a><a href="第14課-第八章-總結.html">第 14 課　第八章 總結 →</a><a href="目錄.html">全書目錄</a></div>
+  <div class="lessonnav"><a class="prev" rel="prev" href="第12課-第六章-空間時間與數學.html"><small>← 第 12 課</small>第六章 空間、時間與數學</a><a class="up" href="目錄.html">全書目錄</a><a class="next" rel="next" href="第14課-第八章-總結.html"><small>第 14 課 →</small>第八章 總結</a></div>
 </header>
 
 <nav class="toc">
@@ -43,8 +48,7 @@
     </ol>
     <p style="margin:8px 0 0"><b>關於「意志」：</b>這個詞就是叔本華主要著作《作為意志和表象的世界》書名裡的那個「意志」。第 0 課叔本華的回信提過「意志現象」，到這一章它才正面登場。本書只談到這裡：我們從內部認識到的自己，是一個意欲者；叔本華在 §43 說，這個見解是他整個形上學的基石。（我的補充：他在主要著作裡把這個想法推廣到整個世界，本書沒有走到那一步。）</p>
   </div>
-  <div class="box">
-    <h3>關於這一課的翻譯</h3>
+  <details class="about"><summary>關於這一課的翻譯</summary>
     <ul>
       <li>正文每一句都有翻譯，沒有刪減。叔本華引的拉丁文、希臘文都保留原文，後面附中譯。</li>
       <li>德文用加寬字距強調的詞，左欄用<b>粗體</b>表示。</li>
@@ -52,29 +56,29 @@
       <li>§45 有兩段是 1864 年第三版才加進來的，用<span class="tag-add">第三版新增</span>標出。</li>
       <li>德文和英譯有出入的地方，註解裡用<span class="diff">「英譯不同」</span>標出，並寫明書頁。</li>
     </ul>
-  </div>
+  </details>
 </section>
 
 <section id="cards">
   <h3>名詞小卡（本課新出現的詞）</h3>
   <div class="cards">
-    <div class="card"><b>認識的主體</b><span class="o">Subjekt des Erkennens</span>
+    <div class="card" id="card1"><b>認識的主體</b><span class="o"><span lang="en">subject of knowing</span><span lang="de">Subjekt des Erkennens</span><small>英譯本用 Subject of Knowledge</small></span>
       <p>在看、在聽、在想的那個「我」。它是一切表象的條件，所以自己永遠不會變成被看到的東西。</p></div>
-    <div class="card"><b>意欲的主體、意志</b><span class="o">Subjekt des Wollens · Wille</span>
+    <div class="card" id="card2"><b>意欲的主體、意志</b><span class="o"><span lang="en">subject of willing · will</span><span lang="de">Subjekt des Wollens · Wille</span><small>英譯本用 Subject of Volition</small></span>
       <p>在想要、在害怕、在喜歡的那個「我」。第 3 課的分支圖寫成「意志的主體」，是同一個東西。</p></div>
-    <div class="card"><b>意欲</b><span class="o">Wollen</span>
+    <div class="card" id="card3"><b>意欲</b><span class="o"><span lang="en">willing</span><span lang="de">Wollen</span><small>英譯本用 volition</small></span>
       <p>「想要」的一切程度，從最輕微的願望到激情；叔本華說，連各種感受、情緒都算在內。</p></div>
-    <div class="card"><b>自我意識</b><span class="o">Selbstbewußtseyn</span>
+    <div class="card" id="card4"><b>自我意識</b><span class="o"><span lang="en">self-consciousness</span><span lang="de">Selbstbewußtseyn</span></span>
       <p>對自己內心的意識。它的形式只有時間，也就是內感官。</p></div>
-    <div class="card"><b>世界之結</b><span class="o">Weltknoten</span>
+    <div class="card" id="card5"><b>世界之結</b><span class="o"><span lang="en">world-knot</span><span lang="de">Weltknoten</span><small>英譯本用 nodus of the Universe</small></span>
       <p>認識的我和意欲的我是同一個「我」：這件事解不開，所以叫「結」。見 §42。</p></div>
-    <div class="card"><b>動機律</b><span class="o">Gesetz der Motivation</span>
+    <div class="card" id="card6"><b>動機律</b><span class="o"><span lang="en">law of motivation</span><span lang="de">Gesetz der Motivation</span></span>
       <p>也叫行動的充足理由律：每一個行動都有一個動機，就像每一個變化都有一個原因。</p></div>
-    <div class="card"><b>隱祕的性質</b><span class="o">qualitates occultae</span>
+    <div class="card" id="card7"><b>隱祕的性質</b><span class="o"><span lang="en">occult qualities</span><span lang="la">qualitates occultae</span></span>
       <p>中世紀的說法：用「它有一種會這樣做的性質」來解釋某件事，其實什麼也沒解釋。</p></div>
-    <div class="card"><b>觀念聯想</b><span class="o">Ideenassociation</span>
+    <div class="card" id="card8"><b>觀念聯想</b><span class="o"><span lang="en">association of ideas</span><span lang="de">Ideenassociation</span></span>
       <p>一個念頭帶出另一個念頭，例如聞到某種味道想起外婆家。</p></div>
-    <div class="card"><b>分析的、綜合的、後天的</b><span class="o">analytisch · synthetisch · a posteriori</span>
+    <div class="card" id="card9"><b>分析的、綜合的、後天的</b><span class="o"><span lang="en">analytic · synthetic · a posteriori</span><span lang="de">analytisch · synthetisch · a posteriori</span><small>英譯本用 analytical · synthetical · a posteriori</small></span>
       <p>分析命題：光從概念就推得出來。綜合命題：要加上概念以外的東西。後天：要靠經驗才知道。</p></div>
   </div>
 
@@ -98,7 +102,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>我們的考察還剩下最後一類表象能力的對象，這一類非常特別，卻非常重要：它對每個人來說只包含<b>一個</b>客體<a class="n" href="#s40n1">1</a>，也就是<b>內感官的直接客體，意欲的主體</b><a class="n" href="#s40n2">2</a>；它對認識的主體來說是客體，而且只給予內感官，因此只在時間中、不在空間中出現<a class="n" href="#s40n3">3</a>；而且，我們會看到，即使在時間中，也還有一個重大的限制<a class="n" href="#s40n4">4</a>。</p></div>
+    <div class="src"><p>我們的考察還剩下最後一類<span class="term">表象</span>能力的對象，這一類非常特別，卻非常重要：它對每個人來說只包含<b>一個</b><span class="term">客體</span><span class="term-en" lang="en">（object）</span><a class="n" href="#s40n1">1</a>，也就是<b><span class="term">內感官</span><span class="term-en" lang="en">（inner sense）</span>的<span class="term">直接客體</span><span class="term-en" lang="en">（immediate object）</span>，<span class="term">意欲的主體</span><span class="term-en" lang="en">（subject of willing）</span></b><a class="n" href="#s40n2">2</a>；它對<span class="term">認識的主體</span>來說是客體，而且只給予內感官，因此只在時間中、不在空間中出現<a class="n" href="#s40n3">3</a>；而且，我們會看到，即使在時間中，也還有一個重大的限制<a class="n" href="#s40n4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s40n1"><span class="k">1</span><p>前三類客體都有無數個：無數的東西、無數的概念、無數的形狀和數。第四類每個人只有一個，就是他自己的意志；你沒辦法從內部認識別人的意志。</p></div>
       <div class="nt" id="s40n2"><span class="k">2</span><p>「對象」和「客體」在這裡指同一件事（第 4 課說過）。注意「主體」竟然成了「客體」：在想要的那個我，被在認識的那個我認識到。§41–§42 會說明這怎麼可能。</p></div>
@@ -117,14 +121,14 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>一切認識都必然預設主體和客體。所以，連自我意識也不是絕對單純的，而是和我們對其他事物的意識（也就是直觀能力）一樣，分成一個被認識者和一個認識者<a class="n" href="#s41n1">1</a>。在這裡，被認識者完全、而且只以<b>意志</b>的身分出現。</p></div>
+    <div class="src"><p>一切認識都必然預設<span class="term">主體</span><span class="term-en" lang="en">（subject）</span>和<span class="term">客體</span>。所以，連<span class="term">自我意識</span><span class="term-en" lang="en">（self-consciousness）</span>也不是絕對單純的，而是和我們對其他事物的意識（也就是<span class="term">直觀</span>能力）一樣，分成一個被認識者和一個認識者<a class="n" href="#s41n1">1</a>。在這裡，被認識者完全、而且只以<b><span class="term">意志</span><span class="term-en" lang="en">（will）</span></b>的身分出現。</p></div>
     <div class="notes">
       <div class="nt" id="s41n1"><span class="k">1</span><p>這是第 3 課 §16 的原則：一切意識都分成主體和客體。即使你「意識到自己」，也還是有一邊在意識、一邊被意識到。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>因此，主體認識自己，只是作為一個<b>意欲者</b>，而不是作為一個<b>認識者</b>。因為那個表象著的我，也就是認識的主體，既然是一切表象的必然相關項，是一切表象的條件，就永遠不能自己成為表象或客體<a class="n" href="#s41n2">2</a>；反而，《奧義書》裡那句美妙的話正適用於它：<span class="la">Id videndum non est: omnia videt; et id audiendum non est: omnia audit; sciendum non est: omnia scit; et intelligendum non est: omnia intelligit. Praeter id, videns, et sciens, et audiens, et intelligens ens aliud non est.</span>「它不能被看見：它看見一切；它不能被聽見：它聽見一切；它不能被知道：它知道一切；它不能被理解：它理解一切。除了它之外，沒有別的看者、知者、聽者、理解者。」——《鄔布涅卡》第一卷第 202 頁<a class="n" href="#s41n3">3</a>。</p></div>
+    <div class="src"><p>因此，主體認識自己，只是作為一個<b>意欲者</b>，而不是作為一個<b>認識者</b>。因為那個表象著的我，也就是<span class="term">認識的主體</span><span class="term-en" lang="en">（subject of knowing）</span>，既然是一切<span class="term">表象</span><span class="term-en" lang="en">（representation）</span>的必然<span class="term">相關項</span><span class="term-en" lang="en">（correlate）</span>，是一切表象的條件，就永遠不能自己成為表象或客體<a class="n" href="#s41n2">2</a>；反而，《奧義書》裡那句美妙的話正適用於它：<span class="la">Id videndum non est: omnia videt; et id audiendum non est: omnia audit; sciendum non est: omnia scit; et intelligendum non est: omnia intelligit. Praeter id, videns, et sciens, et audiens, et intelligens ens aliud non est.</span>「它不能被看見：它看見一切；它不能被聽見：它聽見一切；它不能被知道：它知道一切；它不能被理解：它理解一切。除了它之外，沒有別的看者、知者、聽者、理解者。」——《鄔布涅卡》第一卷第 202 頁<a class="n" href="#s41n3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s41n2"><span class="k">2</span><div><p><b>比喻</b>：眼睛看得到一切，就是看不到自己（照鏡子看到的是鏡中的影像，不是正在看的那個「看」）。手電筒照得到一切，照不到它自己發出的光。</p>
         <p>「必然相關項」在第 0 課出現過：像老師和學生，一定成對出現。認識者是一切被認識者的另一半，所以它永遠站在「認識」這一邊。</p></div></div>
@@ -161,7 +165,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>但人們還可以問：如果主體不被認識，那麼它的各種認識能力，感性、知性、理性，我們是怎麼知道的？——我們知道它們，並不是因為認識成了我們的客體，否則關於它們就不會有這麼多互相矛盾的判斷了；它們其實是推論出來的，或者更正確地說：它們是對已確立的各類表象的一般稱呼，而這些類別，人們在任何時代都多少明確地在那些認識能力中區分過<a class="n" href="#s41n7">7</a>。不過，這些能力是從表象之中、著眼於表象那必然的相關項，也就是作為條件的主體，抽象出來的；因此它們對各類表象的關係，正和主體一般對客體一般的關係一樣。</p></div>
+    <div class="src"><p>但人們還可以問：如果<span class="term">主體</span>不被認識，那麼它的各種認識能力，<span class="term">感性</span><span class="term-en" lang="en">（sensibility）</span>、<span class="term">知性</span><span class="term-en" lang="en">（understanding）</span>、<span class="term">理性</span><span class="term-en" lang="en">（reason）</span>，我們是怎麼知道的？——我們知道它們，並不是因為認識成了我們的<span class="term">客體</span>，否則關於它們就不會有這麼多互相矛盾的判斷了；它們其實是推論出來的，或者更正確地說：它們是對已確立的各類<span class="term">表象</span>的一般稱呼，而這些類別，人們在任何時代都多少明確地在那些認識能力中區分過<a class="n" href="#s41n7">7</a>。不過，這些能力是從表象之中、著眼於表象那必然的<span class="term">相關項</span>，也就是作為條件的主體，抽象出來的；因此它們對各類表象的關係，正和主體一般對客體一般的關係一樣。</p></div>
     <div class="notes">
       <div class="nt" id="s41n7"><span class="k">7</span><p>我們從來沒有「看到」過知性這個東西。我們只是發現自己的表象分成幾種（看到的東西、概念、空間時間的形狀……），然後說「負責第一種的能力叫知性」「負責第二種的叫理性」。能力的名字，是從表象的種類反推回去的。</p></div>
     </div>
@@ -175,7 +179,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>在亞里斯多德這個深刻與膚淺的奇妙混合體身上，也可以找到這個見解的痕跡，就像在他身上本來就已經有批判哲學的萌芽<a class="n" href="#s41n9">9</a>。他在《論靈魂》第三卷第八章說：<span class="gr">ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα</span> <span class="la">(anima quodammodo est universa, quae sunt)</span>「靈魂在某種意義上就是一切存在的東西」；接著又說：<span class="gr">ὁ νοῦς ἐστι εἶδος εἰδῶν</span>，也就是說，知性是形式的形式，<span class="gr">καὶ ἡ αἴσθησις εἶδος αἰσθητῶν</span>，而感性是感官對象的形式。所以，說「感性和知性不再存在了」，或者說「世界終結了」，是同一回事。說「沒有概念了」，或者說「理性消失了，只剩下動物」，也是同一回事<a class="n" href="#s41n10">10</a>。</p></div>
+    <div class="src"><p>在亞里斯多德這個深刻與膚淺的奇妙混合體身上，也可以找到這個見解的痕跡，就像在他身上本來就已經有批判哲學的萌芽<a class="n" href="#s41n9">9</a>。他在《論靈魂》第三卷第八章說：<span class="gr">ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα</span> <span class="la">(anima quodammodo est universa, quae sunt)</span>「靈魂在某種意義上就是一切存在的東西」；接著又說：<span class="gr">ὁ νοῦς ἐστι εἶδος εἰδῶν</span>，也就是說，知性是形式的形式，<span class="gr">καὶ ἡ αἴσθησις εἶδος αἰσθητῶν</span>，而感性是感官對象的形式。所以，說「感性和知性不再存在了」，或者說「世界終結了」，是同一回事。說「沒有<span class="term">概念</span>了」，或者說「理性消失了，只剩下動物」，也是同一回事<a class="n" href="#s41n10">10</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s41n9"><span class="k">9</span><p>「批判哲學」指康德的哲學。叔本華說亞里斯多德已經隱約看到：世界的樣子和我們認識世界的方式是分不開的。</p></div>
       <div class="nt" id="s41n10"><span class="k">10</span><p>因為客體和主體的能力是同一件事的兩面：拿掉看的能力，被看到的世界也一起沒了；拿掉形成概念的能力（理性），概念也就沒了，剩下的只有像動物那樣的直觀世界。第 7 課講過，動物有知性、沒有理性。</p></div>
@@ -183,7 +187,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>誤解這種關係，是實在論與觀念論之爭的起因。這場爭論最後一次出現，是舊獨斷論和康德派之間的爭論，或者說本體論和形上學，與先驗感性論和先驗邏輯之間的爭論；它是由於在考察我所確立的第一類和第三類表象時，誤解了這種關係<a class="n" href="#s41n11">11</a>；正如中世紀實在論者和唯名論者之爭，是由於在我們第二類表象上誤解了這種關係<a class="n" href="#s41n12">12</a>。</p></div>
+    <div class="src"><p>誤解這種關係，是<span class="term">實在論</span><span class="term-en" lang="en">（realism）</span>與<span class="term">觀念論</span><span class="term-en" lang="en">（idealism）</span>之爭的起因。這場爭論最後一次出現，是舊獨斷論和康德派之間的爭論，或者說本體論和形上學，與<span class="term">先驗</span>感性論和先驗邏輯之間的爭論；它是由於在考察我所確立的第一類和第三類表象時，誤解了這種關係<a class="n" href="#s41n11">11</a>；正如中世紀<span class="term">實在論者</span><span class="term-en" lang="en">（realist）</span>和<span class="term">唯名論者</span><span class="term-en" lang="en">（nominalist）</span>之爭，是由於在我們第二類表象上誤解了這種關係<a class="n" href="#s41n12">12</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s41n11"><span class="k">11</span><p>第一類（現實世界）和第三類（空間、時間）：實在論者以為它們離開主體也照樣存在，第 4 課 §19 講過這個爭論。叔本華的意思是，只要看清「客體和主體的能力是一體兩面」，這個爭論就不會發生。</p></div>
       <div class="nt" id="s41n12"><span class="k">12</span><p>第二類是概念。中世紀爭論的是：「狗」這種共同的東西（共相）是本身就存在（實在論者），還是只是一個名稱（唯名論者）。全書最後一句話也會回到這場爭論，見第 14 課。（「共相」的說明是我的補充。）</p></div>
@@ -202,7 +206,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>依照上面所說，認識的主體永遠不能被認識，永遠不能成為客體、表象。然而，我們不只有一種外在的自我認識（在感官直觀中）<a class="n" href="#s42n1">1</a>，也有一種內在的；而一切認識，依其本質，又都預設一個被認識者和一個認識者；所以，我們之內那個被認識的東西，作為被認識者，就不是認識者，而是<b>意欲者</b>，是<b>意欲的主體</b>，也就是<b>意志</b>。從認識出發，可以說「我在認識」是一個分析命題，「我在意欲」卻是一個綜合命題，而且是後天的，也就是由經驗給予的，在這裡是由內在經驗（也就是只在時間中）給予的<a class="n" href="#s42n2">2</a>。就這一點而言，意欲的主體對我們來說就會是一個客體。</p></div>
+    <div class="src"><p>依照上面所說，認識的主體永遠不能被認識，永遠不能成為<span class="term">客體</span>、<span class="term">表象</span>。然而，我們不只有一種外在的自我認識（在感官<span class="term">直觀</span><span class="term-en" lang="en">（intuition）</span>中）<a class="n" href="#s42n1">1</a>，也有一種內在的；而一切認識，依其本質，又都預設一個被認識者和一個認識者；所以，我們之內那個被認識的東西，作為被認識者，就不是認識者，而是<b>意欲者</b>，是<b><span class="term">意欲的主體</span></b>，也就是<b>意志</b>。從認識出發，可以說「我在認識」是一個分析命題，「我在<span class="term">意欲</span><span class="term-en" lang="en">（willing）</span>」卻是一個綜合命題，而且是<span class="term" data-k="後天的">後天</span><span class="term-en" lang="en">（a posteriori）</span>的，也就是由經驗給予的，在這裡是由內在經驗（也就是只在時間中）給予的<a class="n" href="#s42n2">2</a>。就這一點而言，意欲的主體對我們來說就會是一個客體。</p></div>
     <div class="notes">
       <div class="nt" id="s42n1"><span class="k">1</span><p>外在的自我認識：看到自己的手、照鏡子看到自己的臉，身體就像別的東西一樣被看見。第 8 課 §22 講過身體怎樣被認識。</p></div>
       <div class="nt" id="s42n2"><span class="k">2</span><div><ul>
@@ -213,23 +217,23 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>當我們往自己內心看，我們總是發現自己在意欲。不過意欲有許多程度，從最輕微的願望到激情；而不只是一切情緒，連那些被歸在「感受」這個廣泛概念底下的一切內心活動，都是意志的狀態<a class="n" href="#s42n3">3</a>，這一點我已經多次闡述過，例如在《倫理學的兩個基本問題》第 11 頁，以及別的地方。</p></div>
+    <div class="src"><p>當我們往自己內心看，我們總是發現自己在意欲。不過意欲有許多程度，從最輕微的願望到激情；而不只是一切情緒，連那些被歸在「感受」這個廣泛<span class="term">概念</span>底下的一切內心活動，都是意志的狀態<a class="n" href="#s42n3">3</a>，這一點我已經多次闡述過，例如在《倫理學的兩個基本問題》第 11 頁，以及別的地方。</p></div>
     <div class="notes">
       <div class="nt" id="s42n3"><span class="k">3</span><p>試著觀察自己此刻的內心：有點想喝水、有點累不想動、希望趕快讀完這段、對某件事有點擔心……全都是「想要」或「不想要」，只是強弱不同。叔本華說，喜怒哀樂這些感受，也都是意志的狀態。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>然而，意欲的主體和認識的主體的同一性，也就是使「我」這個字（而且是必然地）同時包含並指稱兩者的那種同一性，就是<mark>世界之結</mark>，因此是無法解釋的<a class="n" href="#s42n4">4</a>。因為我們能理解的只有客體之間的關係：而在客體之間，兩個東西只有在作為一個整體的部分時，才能是一個。這裡則不同，談的是主體，認識客體的規則在這裡不再適用；認識者和被認識為意欲者的東西之間真實的同一，也就是主體和客體的同一，是直接給予的。誰真正想清楚這種同一有多麼無法解釋，就會和我一樣，把它叫做 <span class="gr">κατ᾽ ἐξοχήν</span>（最真正意義上的）奇蹟<a class="n" href="#s42n5">5</a>。</p></div>
+    <div class="src"><p>然而，意欲的主體和<span class="term">認識的主體</span>的同一性，也就是使「我」這個字（而且是必然地）同時包含並指稱兩者的那種同一性，就是<mark><span class="term">世界之結</span><span class="term-en" lang="en">（world-knot）</span></mark>，因此是無法解釋的<a class="n" href="#s42n4">4</a>。因為我們能理解的只有客體之間的關係：而在客體之間，兩個東西只有在作為一個整體的部分時，才能是一個。這裡則不同，談的是<span class="term">主體</span>，認識客體的規則在這裡不再適用；認識者和被認識為意欲者的東西之間真實的同一，也就是主體和客體的同一，是直接給予的。誰真正想清楚這種同一有多麼無法解釋，就會和我一樣，把它叫做 <span class="gr">κατ᾽ ἐξοχήν</span>（最真正意義上的）奇蹟<a class="n" href="#s42n5">5</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s42n4"><span class="k">4</span><div><p>看杯子的「我」，和想喝咖啡的「我」，是同一個我。我們每天都這樣說，從不覺得奇怪；可是一追問就解不開：要解釋兩樣東西怎麼是一個，得先把它們都當成客體來比較，可是其中一個（認識者）永遠不能成為客體。所以叫「結」。</p>
-        <p><span class="diff">英譯不同（書上第 143 頁）：</span>德文括號裡有「而且是必然地」，英譯漏掉了。另外，德文正文直接寫 <span class="de">Weltknoten</span>（世界之結）；英譯正文寫拉丁文 nodus，再加一條譯者註寫出德文原字，這是譯者的處理，不是誤譯。</p></div></div>
+        <p><span class="diff">英譯不同（書上第 143 頁）：</span>德文括號裡有「而且是必然地」，英譯漏掉了。</p></div></div>
       <div class="nt" id="s42n5"><span class="k">5</span><p><span class="gr">κατ᾽ ἐξοχήν</span> 在第 4 課出現過，意思是「真正意義上的」「最典型的」。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>正如知性是我們第一類表象的主觀相關項，理性是第二類的，純粹感性是第三類的；我們發現，這第四類的相關項是內感官，或者一般地說，是自我意識<a class="n" href="#s42n6">6</a>。</p></div>
+    <div class="src"><p>正如<span class="term">知性</span>是我們第一類表象的主觀<span class="term">相關項</span>，<span class="term">理性</span>是第二類的，純粹<span class="term">感性</span>是第三類的；我們發現，這第四類的相關項是<span class="term">內感官</span>，或者一般地說，是<span class="term">自我意識</span><a class="n" href="#s42n6">6</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s42n6"><span class="k">6</span><p>這句話把四類客體和四種能力一次對齊，見下面的對照表；也可以對照<a href="第3章-四重根的提出.html#tree">第 3 課的分支圖</a>。</p></div>
     </div>
@@ -259,7 +263,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>正因為意欲的主體是直接給予自我意識的，所以無法再進一步定義或描述什麼是意欲：它其實是我們一切認識中最直接的一種，甚至，它的直接性最後必定要照亮其他一切認識，因為其他認識都是非常間接的<a class="n" href="#s43n1">1</a>。</p></div>
+    <div class="src"><p>正因為<span class="term">意欲的主體</span>是直接給予<span class="term">自我意識</span>的，所以無法再進一步定義或描述什麼是<span class="term">意欲</span>：它其實是我們一切認識中最直接的一種，甚至，它的直接性最後必定要照亮其他一切認識，因為其他認識都是非常間接的<a class="n" href="#s43n1">1</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s43n1"><span class="k">1</span><p>試著向別人定義「想要」是什麼，你會發現只能說「就是那種感覺」。最直接的東西沒辦法用更直接的東西解釋。「照亮其他一切認識」是一個預告，見本節後面的「基石」那句話。</p></div>
     </div>
@@ -273,7 +277,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>然而，整個因果性只是充足理由律在第一類客體中，也就是在外在直觀所給予的物體世界中的形態。在那裡，它是各種變化之間的紐帶，因為原因是每一個過程從外部加進來的條件。這種過程的內部，對我們來說卻始終是個祕密：因為我們在那裡總是站在外面。我們固然看到這個原因必然地產生那個結果，但它究竟是怎麼做到的，也就是在內部發生了什麼，我們卻不知道<a class="n" href="#s43n3">3</a>。所以我們看到機械的、物理的、化學的結果，還有刺激引起的結果，每一次都跟著各自的原因出現，卻從來沒有因此徹底理解過這個過程；其中的主要部分對我們始終是一個奧祕：於是我們把它歸給物體的屬性、自然力，乃至生命力，而這些全都是 <span class="la">qualitates occultae</span>（隱祕的性質）<a class="n" href="#s43n4">4</a>。</p></div>
+    <div class="src"><p>然而，整個因果性只是<span class="term">充足理由律</span><span class="term-en" lang="en">（principle of sufficient reason）</span>在第一類<span class="term">客體</span>中，也就是在外在<span class="term">直觀</span>所給予的物體世界中的形態。在那裡，它是各種變化之間的紐帶，因為原因是每一個過程從外部加進來的條件。這種過程的內部，對我們來說卻始終是個祕密：因為我們在那裡總是站在外面。我們固然看到這個原因必然地產生那個結果，但它究竟是怎麼做到的，也就是在內部發生了什麼，我們卻不知道<a class="n" href="#s43n3">3</a>。所以我們看到機械的、物理的、化學的結果，還有刺激引起的結果，每一次都跟著各自的原因出現，卻從來沒有因此徹底理解過這個過程；其中的主要部分對我們始終是一個奧祕：於是我們把它歸給物體的屬性、<span class="term">自然力</span><span class="term-en" lang="en">（force of nature）</span>，乃至生命力，而這些全都是 <span class="la">qualitates occultae</span>（<span class="term">隱祕的性質</span>）<a class="n" href="#s43n4">4</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s43n3"><span class="k">3</span><p>磁鐵吸鐵釘：我們看得到「靠近」之後「吸住」，每次都一樣；但磁鐵「從裡面」是怎麼做到的，我們只能說「它有磁力」。這等於給它取了個名字，並沒有看到裡面。第 2 課 §12 休謨也說過：我們只看到先後，看不到「造成」本身。</p></div>
       <div class="nt" id="s43n4"><span class="k">4</span><p>「隱祕的性質」見名詞小卡。叔本華的意思是：說「因為有重力」「因為有生命力」，其實只是把不懂的地方貼上標籤。<a href="第5課-第四章之二-因果律.html#s20g">第 5 課 §20</a> 講過，自然力本身不在因果鏈上。</p></div>
@@ -281,23 +285,23 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>如果不是在這裡讓我們看見了過程的內部，我們對動物和人的動作與行為的理解也不會好到哪裡去：我們也會看到它們以無法解釋的方式被它們的原因（動機）引起。我們其實是從自己身上的內在經驗知道：那是一個意志行為，由動機引起，而動機不過是一個表象<a class="n" href="#s43n5">5</a>。所以，動機的作用不像其他一切原因的作用那樣，只從外部、因此只是間接地被我們認識，而是同時也從內部，完全直接地，因此按照它整個的作用方式被我們認識。在這裡，我們彷彿站在舞台布景的後面，得知原因按其最內在的本質如何帶出結果的祕密：因為在這裡，我們是經由一條完全不同的途徑，因此也是以完全不同的方式認識的。</p></div>
+    <div class="src"><p>如果不是在這裡讓我們看見了過程的內部，我們對動物和人的動作與行為的理解也不會好到哪裡去：我們也會看到它們以無法解釋的方式被它們的原因（動機）引起。我們其實是從自己身上的內在經驗知道：那是一個意志行為，由動機引起，而動機不過是一個<span class="term">表象</span><a class="n" href="#s43n5">5</a>。所以，動機的作用不像其他一切原因的作用那樣，只從外部、因此只是間接地被我們認識，而是同時也從內部，完全直接地，因此按照它整個的作用方式被我們認識。在這裡，我們彷彿站在舞台布景的後面，得知原因按其最內在的本質如何帶出結果的祕密：因為在這裡，我們是經由一條完全不同的途徑，因此也是以完全不同的方式認識的。</p></div>
     <div class="notes">
       <div class="nt" id="s43n5"><span class="k">5</span><p>「動機不過是一個表象」：讓你起身倒水的，不是水本身推了你一把，而是你「看到」或「想到」水，也就是一個表象。從外面看，別人站起來走向飲水機，跟磁鐵吸鐵釘一樣神祕；從裡面，你直接知道：口渴，想到水，於是想要，於是起身。</p></div>
     </div>
   </div>
 
   <div class="row">
-    <div class="src"><p>由此得出這個重要的命題：<b>動機作用就是從內部看到的因果性</b>。因此，因果性在這裡以完全不同的方式、在完全不同的媒介中、對一種完全不同的認識方式呈現出來；所以它必須被列為我們這條原則的一種特殊而獨特的形態，這條原則在這裡就以<b>行動的充足理由律</b>，<span class="la">principium rationis sufficientis agendi</span>，簡稱<b>動機律</b>的身分出現<a class="n" href="#s43n6">6</a>。</p></div>
+    <div class="src"><p>由此得出這個重要的命題：<b>動機作用就是從內部看到的因果性</b>。因此，因果性在這裡以完全不同的方式、在完全不同的媒介中、對一種完全不同的認識方式呈現出來；所以它必須被列為我們這條原則的一種特殊而獨特的形態，這條原則在這裡就以<b>行動的充足理由律</b>，<span class="la">principium rationis sufficientis agendi</span>，簡稱<b><span class="term">動機律</span><span class="term-en" lang="en">（law of motivation）</span></b>的身分出現<a class="n" href="#s43n6">6</a>。</p></div>
     <div class="notes">
-      <div class="nt" id="s43n6"><span class="k">6</span><p>這就是四種形式的最後一種，第一課就預告過的「行動的充足理由律」。它和因果律其實是同一件事，只是一個從外面看、一個從裡面看；因為「看的方式」完全不同，所以算成另一種形式。</p></div>
+      <div class="nt" id="s43n6"><span class="k">6</span><p>這就是四種形式的最後一種，第 1 課就預告過的「行動的充足理由律」。它和因果律其實是同一件事，只是一個從外面看、一個從裡面看；因為「看的方式」完全不同，所以算成另一種形式。</p></div>
     </div>
   </div>
 
   <div class="eg">你此刻起身去倒水。旁人看到的是：一個身體離開椅子、走到飲水機前，就像撞球被撞了一下滾動起來，原因從外面看不出來。你自己知道的是：喉嚨乾，想到桌上沒水了，「想喝」，所以起身。同一件事，旁人看到的是因果，你從裡面看到的是動機和意欲。</div>
 
   <div class="row">
-    <div class="src"><p>為了讓讀者對我的整個哲學另有一個方向感，我在這裡補充一點：動機律和上面 §20 確立的因果律之間是什麼關係，這第四類主體的客體，也就是我們在自己之中知覺到的意志，和第一類客體之間就是什麼關係。這個見解是我整個形上學的<mark>基石</mark><a class="n" href="#s43n7">7</a>。</p></div>
+    <div class="src"><p>為了讓讀者對我的整個哲學另有一個方向感，我在這裡補充一點：動機律和上面 §20 確立的<span class="term">因果律</span><span class="term-en" lang="en">（law of causality）</span>之間是什麼關係，這第四類<span class="term">主體</span>的客體，也就是我們在自己之中知覺到的意志，和第一類客體之間就是什麼關係。這個見解是我整個形上學的<mark>基石</mark><a class="n" href="#s43n7">7</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s43n7"><span class="k">7</span><div><p>一句話：外面的世界之於我們，就像別人的行動之於旁觀者，只看得到外面；我們自己的意志，則是唯一從裡面看到的東西。</p>
         <p>（我的補充：在主要著作裡，叔本華由此推論，整個世界從裡面看也是意志。本書只說到這是「基石」，沒有展開。）</p></div></div>
@@ -324,7 +328,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>意志對認識施加的影響，並不是建立在真正的因果性上，而是建立在 §42 討論過的、認識主體和意欲主體的同一性上<a class="n" href="#s44n1">1</a>：意志強迫認識把曾經出現過的表象重複出來，一般地說，把注意力轉向這個或那個，並喚起任意一串思緒。在這方面，意志也是受動機律決定的；依照動機律，它也是所謂觀念聯想的祕密操控者。我在《作為意志和表象的世界》第二卷專門為觀念聯想寫了一章（第 14 章）；觀念聯想本身不是別的，正是充足理由律以它的四種形態，應用在主觀的思路上，也就是應用在表象於意識中的呈現上<a class="n" href="#s44n2">2</a>。</p></div>
+    <div class="src"><p>意志對認識施加的影響，並不是建立在真正的因果性上，而是建立在 §42 討論過的、認識<span class="term">主體</span>和<span class="term">意欲</span>主體的同一性上<a class="n" href="#s44n1">1</a>：意志強迫認識把曾經出現過的表象重複出來，一般地說，把注意力轉向這個或那個，並喚起任意一串思緒。在這方面，意志也是受動機律決定的；依照<span class="term">動機律</span>，它也是所謂<span class="term">觀念聯想</span><span class="term-en" lang="en">（association of ideas）</span>的祕密操控者。我在《作為意志和表象的世界》第二卷專門為觀念聯想寫了一章（第 14 章）；觀念聯想本身不是別的，正是<span class="term">充足理由律</span>以它的四種形態，應用在主觀的思路上，也就是應用在表象於意識中的呈現上<a class="n" href="#s44n2">2</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s44n1"><span class="k">1</span><p>你決定「來想想昨天吃了什麼」，就想起來了。這不是一個東西推動另一個東西，而是想要的我和在想的我本來就是同一個我。</p></div>
       <div class="nt" id="s44n2"><span class="k">2</span><p>一個念頭怎麼帶出下一個？依照四種「為什麼」：因果（想到下雨，想到要帶傘）、根據（想到前提，想到結論）、空間時間上相鄰（想到學校，想到旁邊的早餐店）、動機（想到要考試，想到該念書）。</p></div>
@@ -332,10 +336,10 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>然而，讓整套機制運轉起來的，是個體的意志：它依照個人的興趣，也就是個人的目的，催促智性去替眼前的表象找來那些與它們有親緣關係的表象，不管是邏輯上的、類比上的，還是空間或時間上相鄰的。不過意志在這裡的活動是如此直接，以致大多數時候沒有落入清楚的意識；又是如此迅速，以致我們有時甚至沒有意識到喚起某個表象的起因；這時就好像有個東西和其他任何東西都沒有關聯，就進入了我們的意識：而這種事不可能發生，這一點，正如上面說過的，就是充足理由律的根，並且在上面提到的那一章裡得到了更詳細的討論<a class="n" href="#s44n3">3</a>。</p></div>
+    <div class="src"><p>然而，讓整套機制運轉起來的，是個體的意志：它依照個人的興趣，也就是個人的目的，催促<span class="term">智性</span>去替眼前的表象找來那些與它們有親緣關係的<span class="term">表象</span>，不管是邏輯上的、類比上的，還是空間或時間上相鄰的。不過意志在這裡的活動是如此直接，以致大多數時候沒有落入清楚的意識；又是如此迅速，以致我們有時甚至沒有意識到喚起某個表象的起因；這時就好像有個東西和其他任何東西都沒有關聯，就進入了我們的意識：而這種事不可能發生，這一點，正如上面說過的，就是充足理由律的根，並且在上面提到的那一章裡得到了更詳細的討論<a class="n" href="#s44n3">3</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s44n3"><span class="k">3</span><div><p>「正如上面說過的」指<a href="第3章-四重根的提出.html#s16">第 3 課 §16</a>：沒有任何孤立、獨立的東西能成為我們的對象。念頭也一樣，不可能憑空冒出來。</p>
-        <p><span class="diff">英譯不同（書上第 146 頁）：</span>英譯漏了「正如上面說過的」，讀起來好像「充足理由律的根」是在主要著作那一章才說明的。另外英譯在這裡加了一條註，指向主要著作第二卷第 14 章，那是譯者為讀者加的，德文原書這裡沒有註。</p></div></div>
+        <p><span class="diff">英譯不同（書上第 146 頁）：</span>英譯漏了「正如上面說過的」，讀起來好像「充足理由律的根」是在主要著作那一章才說明的。</p></div></div>
     </div>
   </div>
 
@@ -359,7 +363,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>認識主體有一種特性：表象過去越常在它面前出現，它在重新喚起這些表象時就越容易服從意志，也就是它的<b>可練習性</b>；這就是<b>記憶</b>。通常把記憶描述成一個容器，我們在裡面保存著一批現成的表象，因此我們總是擁有它們，只是並不總是意識到它們；這種說法我無法贊同<a class="n" href="#s45n1">1</a>。</p></div>
+    <div class="src"><p>認識<span class="term">主體</span>有一種特性：表象過去越常在它面前出現，它在重新喚起這些<span class="term">表象</span>時就越容易服從意志，也就是它的<b>可練習性</b>；這就是<b>記憶</b>。通常把記憶描述成一個容器，我們在裡面保存著一批現成的表象，因此我們總是擁有它們，只是並不總是意識到它們；這種說法我無法贊同<a class="n" href="#s45n1">1</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s45n1"><span class="k">1</span><div><p>記憶的定義放在「意志」這一章，因為回憶是意志叫智性去做的事（§44）。</p>
         <p><b>原書印錯了一個字</b>：掃描第 147 頁第 3 行印的是 <span class="de">bestimmen</span>（規定），意思不通；書前的勘誤表（掃描 A 的 PDF 第 23 頁）說應該讀作 <span class="de">beistimmen</span>（贊同）。這裡依勘誤表翻成「無法贊同」，英譯也是這樣理解的。</p></div></div>
@@ -367,7 +371,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>隨意地重複曾經出現的表象，經過練習會變得非常容易，一連串表象中只要有一個環節出現在我們面前，我們馬上就會把其餘的也叫出來，甚至常常好像違反我們的意志。如果想為我們表象能力的這個特性找一個比喻（像柏拉圖那樣，他把記憶比作一塊柔軟的物質，能接受並保存印記），我覺得最恰當的是一塊布：它常常被摺成某些摺痕，之後彷彿就會自己摺回那些摺痕<a class="n" href="#s45n2">2</a>。就像身體經由練習學會服從意志，表象能力也一樣。</p></div>
+    <div class="src"><p>隨意地重複曾經出現的表象，經過練習會變得非常容易，一連串表象中只要有一個環節出現在我們面前，我們馬上就會把其餘的也叫出來，甚至常常好像違反我們的意志。如果想為我們表象能力的這個特性找一個比喻（像柏拉圖那樣，他把記憶比作一塊柔軟的<span class="term">物質</span><span class="term-en" lang="en">（matter）</span>，能接受並保存印記），我覺得最恰當的是一塊布：它常常被摺成某些摺痕，之後彷彿就會自己摺回那些摺痕<a class="n" href="#s45n2">2</a>。就像身體經由練習學會服從意志，表象能力也一樣。</p></div>
     <div class="notes">
       <div class="nt" id="s45n2"><span class="k">2</span><p>柏拉圖的比喻是蠟板：記憶像在蠟上蓋印，印子留在那裡。叔本華換成摺布：布裡並沒有「存著」摺痕的圖案，只是摺多了，就容易照原樣摺回去。背熟一首詩，說出第一句，後面幾句就自己跑出來，正是這樣。</p></div>
     </div>
@@ -399,7 +403,7 @@
   <div class="cols"><span>原文（中譯）</span><span>白話註解</span></div>
 
   <div class="row">
-    <div class="src"><p>由此也可以解釋，為什麼童年的環境和事件會那麼深地印在記憶裡：因為我們小時候只有少量、而且主要是直觀的表象，為了讓自己有事可做，就不停地重複它們<a class="n" href="#s45n5">5</a>。那些自己思考能力很弱的人，一輩子都是這樣（而且不只是對直觀表象，也對概念和語詞），所以這種人有時候，只要遲鈍和精神上的懶惰沒有妨礙，記憶會非常好。反過來，天才有時記憶並不出色，就像盧梭說他自己那樣：這可以這樣解釋：天才有大量新的思想和組合，沒有時間做很多重複；不過天才大概也不容易有很壞的記憶，因為他整個思考能力較大的能量和靈活度，彌補了持續的練習。我們也不要忘了，記憶女神謨涅摩緒涅是繆斯們的母親<a class="n" href="#s45n6">6</a>。</p></div>
+    <div class="src"><p>由此也可以解釋，為什麼童年的環境和事件會那麼深地印在記憶裡：因為我們小時候只有少量、而且主要是直觀的<span class="term">表象</span>，為了讓自己有事可做，就不停地重複它們<a class="n" href="#s45n5">5</a>。那些自己思考能力很弱的人，一輩子都是這樣（而且不只是對<span class="term">直觀</span>表象，也對<span class="term">概念</span><span class="term-en" lang="en">（concept）</span>和語詞），所以這種人有時候，只要遲鈍和精神上的懶惰沒有妨礙，記憶會非常好。反過來，天才有時記憶並不出色，就像盧梭說他自己那樣：這可以這樣解釋：天才有大量新的思想和組合，沒有時間做很多重複；不過天才大概也不容易有很壞的記憶，因為他整個思考能力較大的能量和靈活度，彌補了持續的練習。我們也不要忘了，記憶女神謨涅摩緒涅是繆斯們的母親<a class="n" href="#s45n6">6</a>。</p></div>
     <div class="notes">
       <div class="nt" id="s45n5"><span class="k">5</span><p>小孩反覆看同一本繪本、問同一個問題、玩同一個遊戲，對大人來說很無聊，卻正是讓這些東西深深「摺進去」的練習。</p></div>
       <div class="nt" id="s45n6"><span class="k">6</span><p>希臘神話裡，記憶女神是九位繆斯（掌管詩、音樂等藝術的女神）的母親。叔本華的意思是：創造力本來就和記憶分不開。</p></div>
@@ -421,7 +425,7 @@
   </div>
 
   <div class="row">
-    <div class="src"><p>但一般說來不難看出：我們記得最牢的，是那些彼此之間由上述一種或幾種根據與歸結的紐帶連在一起的表象系列；比較難記的，是那些彼此之間沒有關聯、只依照動機律和我們的意志連結，也就是任意湊在一起的表象系列<a class="n" href="#s45n9">9</a>。因為對於前者，我們先天意識到的形式部分已經替我們省了一半力氣：這一點，就像一般的先天知識一樣，大概也是柏拉圖「一切學習都只是回憶」這個學說的起因<a class="n" href="#s45n10">10</a>。——</p></div>
+    <div class="src"><p>但一般說來不難看出：我們記得最牢的，是那些彼此之間由上述一種或幾種根據與歸結的紐帶連在一起的表象系列；比較難記的，是那些彼此之間沒有關聯、只依照<span class="term">動機律</span>和我們的意志連結，也就是任意湊在一起的表象系列<a class="n" href="#s45n9">9</a>。因為對於前者，我們<span class="term">先天</span>意識到的形式部分已經替我們省了一半力氣：這一點，就像一般的先天知識一樣，大概也是柏拉圖「一切學習都只是回憶」這個學說的起因<a class="n" href="#s45n10">10</a>。——</p></div>
     <div class="notes">
       <div class="nt" id="s45n9"><span class="k">9</span><p>一段有道理串起來的證明（每一步都是上一步的根據），比一串隨便排的電話號碼好記得多。後者只靠「我想要記住它」，也就是只靠動機律連在一起。</p></div>
       <div class="nt" id="s45n10"><span class="k">10</span><div><p>柏拉圖認為，學習其實是靈魂想起它本來就知道的東西。叔本華的解釋是：有些東西（例如數學的規律）我們先天就知道它的形式，學起來像是「想起來」。</p>

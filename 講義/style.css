@@ -1,29 +1,31 @@
 :root{
   --bg:#f6f1e6; --paper:#fffdf7; --ink:#23201b; --muted:#6d6658; --rule:#ddd3bf;
   --accent:#8c3a12; --accent-soft:#f4e4d4; --note:#f2ecdd; --mark:#ffeeb0; --ok:#2c6a4d; --ok-soft:#e3f0e6;
-  --link:#1a56db;
+  --link:#1a56db; --on-accent:#fff;
+  color-scheme:light;
 }
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#17161a; --paper:#201f24; --ink:#e9e4d8; --muted:#a39c8c; --rule:#3a3741;
-    --accent:#e7a070; --accent-soft:#33261f; --note:#27262c; --mark:#5a4a12; --ok:#8fd0ac; --ok-soft:#1d2c25;
-    --link:#8ab4f8;
-  }
+/* 深淺色和字級由 reader.ts 設定（data-theme、--fs）。內文的字級用 rem，會跟著 --fs 變；導覽列和按鈕用 px，不變。 */
+:root[data-theme="dark"]{
+  --bg:#17161a; --paper:#201f24; --ink:#e9e4d8; --muted:#a39c8c; --rule:#3a3741;
+  --accent:#e7a070; --accent-soft:#33261f; --note:#27262c; --mark:#5a4a12; --ok:#8fd0ac; --ok-soft:#1d2c25;
+  --link:#8ab4f8; --on-accent:#1b1a1e;
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth; font-size:calc(100%*var(--fs,1)); -webkit-text-size-adjust:100%; text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
 /* 跳到錨點時，先讓出黏在頂端的導覽列：--nav-h 由 reader.ts 依導覽列實際高度設定。
    只加在跳轉目標上；不要改用 html 的 scroll-padding-top，否則點導覽列裡的按鈕時，瀏覽器會以為按鈕被擋住而捲動頁面。 */
 [id]{scroll-margin-top:calc(var(--nav-h, 50px) + 10px)}
 body{
   margin:0; background:var(--bg); color:var(--ink);
   font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
-  font-size:16px; line-height:1.8;
+  font-size:1rem; line-height:1.8;
 }
 .wrap{max-width:1180px; margin:0 auto; padding:0 20px 80px}
 header.top{padding:44px 0 20px; border-bottom:1px solid var(--rule)}
 .eyebrow{color:var(--accent); font-size:14px; letter-spacing:.12em}
-h1{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:34px; line-height:1.35; margin:6px 0 8px; text-wrap:balance}
+h1{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:2.125rem; line-height:1.35; margin:6px 0 8px; text-wrap:balance}
 .sub{color:var(--muted); margin:0}
 nav.toc{position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--rule);
   padding:10px 0; display:flex; flex-wrap:wrap; gap:6px 14px; font-size:14px}
@@ -31,44 +33,45 @@ a, a:visited{color:var(--link); text-decoration:underline; text-underline-offset
 a:hover{text-decoration-thickness:2px}
 nav.toc a{padding:2px 8px; border-radius:999px}
 nav.toc a:hover{background:var(--accent-soft)}
-h2{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:26px; margin:56px 0 6px}
-h2 .de{font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:16px; color:var(--muted); font-weight:400; margin-left:10px}
-h3{font-size:17px; margin:28px 0 8px}
+h2{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:1.625rem; margin:56px 0 6px}
+h2 .de{font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:1rem; color:var(--muted); font-weight:400; margin-left:10px}
+h3{font-size:1.0625rem; margin:28px 0 8px}
 .box{background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:18px 22px; margin:22px 0}
 .box h3{margin-top:0}
 .box ol,.box ul{margin:6px 0 0; padding-left:1.3em}
 .box li{margin:6px 0}
 .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; margin:14px 0 0}
 .card{background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:12px 16px}
-.card b{display:block; color:var(--accent); font-size:16px}
-.card .o{font-family:Georgia,serif; font-style:italic; color:var(--muted); font-size:13px}
-.card p{margin:4px 0 0; font-size:15px; line-height:1.7}
+.card b{display:block; color:var(--accent); font-size:1rem}
+.card .o{font-family:Georgia,serif; font-style:italic; color:var(--muted); font-size:.8125rem}
+.card p{margin:4px 0 0; font-size:.9375rem; line-height:1.7}
 .map{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin-top:10px; counter-reset:m}
 .map a{display:block; text-decoration:none; color:inherit; background:var(--paper); border:1px solid var(--rule);
-  border-radius:10px; padding:10px 14px; font-size:15px; line-height:1.6}
+  border-radius:10px; padding:10px 14px; font-size:.9375rem; line-height:1.6}
 .map a b{color:var(--accent)}
 .map a:hover{border-color:var(--accent)}
 .gist{background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:0 8px 8px 0;
-  padding:12px 18px; margin:12px 0 20px; font-size:17px}
+  padding:12px 18px; margin:12px 0 20px; font-size:1.0625rem}
 .gist::before{content:"一句話"; display:inline-block; font-size:12px; letter-spacing:.1em; color:var(--accent);
   border:1px solid var(--accent); border-radius:4px; padding:0 6px; margin-right:10px; vertical-align:2px}
 .cols{display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); gap:0 30px; font-size:13px; color:var(--muted);
   letter-spacing:.1em; border-bottom:1px solid var(--rule); padding-bottom:4px}
 .row{display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); gap:0 30px; padding:18px 0; border-bottom:1px dashed var(--rule)}
-.src{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:18.5px; line-height:2.05; text-align:justify}
+.src{font-family:"Noto Serif CJK TC","Noto Serif TC",serif; font-size:1.1562rem; line-height:2.05; text-align:justify}
 .src p{margin:0}
-.src .la{font-family:Georgia,serif; font-style:italic; font-size:16px; color:var(--muted)}
+.src .la{font-family:Georgia,serif; font-style:italic; font-size:1rem; color:var(--muted)}
 .src mark{background:var(--mark); color:inherit; padding:1px 2px; border-radius:3px}
 .src blockquote{margin:0; padding-left:16px; border-left:3px solid var(--rule)}
 a.n{font-family:"Noto Sans CJK TC",sans-serif; font-size:11px; line-height:1; vertical-align:super; text-decoration:none;
-  color:#fff; background:var(--accent); border-radius:999px; padding:2px 6px; margin:0 2px}
-@media (prefers-color-scheme: dark){ a.n{color:#1b1a1e} }
-.notes{font-size:15px; line-height:1.75}
+  color:var(--on-accent); background:var(--accent); border-radius:999px; padding:2px 6px; margin:0 2px; position:relative}
+a.n:visited{color:var(--on-accent)}
+/* 編號很小，看不見的 ::after 把手指點得到的範圍加大 */
+a.n::after{content:""; position:absolute; inset:-14px -9px}
+.notes{font-size:.9375rem; line-height:1.75}
 .nt{display:grid; grid-template-columns:26px 1fr; gap:0 8px; background:var(--note); border-radius:8px; padding:9px 12px; margin:0 0 8px;
   scroll-margin-top:calc(var(--nav-h, 50px) + 20px)}
 .nt:target{outline:2px solid var(--accent)}
-.nt .k{font-size:12px; color:#fff; background:var(--accent); border-radius:999px; width:22px; height:22px; display:grid; place-items:center; margin-top:3px}
-@media (prefers-color-scheme: dark){ .nt .k{color:#1b1a1e} }
+.nt .k{font-size:12px; color:var(--on-accent); background:var(--accent); border-radius:999px; width:22px; height:22px; display:grid; place-items:center; margin-top:3px}
 .nt .k.t{background:var(--muted)}
 .nt p{margin:0}
 .nt ul{margin:4px 0 0; padding-left:1.2em}
@@ -78,52 +81,60 @@ a.n{font-family:"Noto Sans CJK TC",sans-serif; font-size:11px; line-height:1; ve
 .eg::before{content:"生活例子"; display:inline-block; font-size:12px; letter-spacing:.1em; color:var(--ok);
   border:1px solid var(--ok); border-radius:4px; padding:0 6px; margin-right:10px; vertical-align:2px}
 details{margin:14px 0 0; border:1px solid var(--rule); border-radius:8px; background:var(--paper)}
-summary{cursor:pointer; padding:9px 14px; color:var(--muted); font-size:14px}
+summary{cursor:pointer; padding:9px 14px; color:var(--muted); font-size:.875rem}
 details .in{padding:2px 18px 14px}
-details.en .in{font-family:Georgia,"Times New Roman",serif; font-size:16px; line-height:1.75}
-details.en .fn{font-size:13.5px; color:var(--muted)}
+details.en .in{font-family:Georgia,"Times New Roman",serif; font-size:1rem; line-height:1.75}
+details.en .fn{font-size:.8438rem; color:var(--muted)}
 .quiz details{background:var(--paper)}
-.quiz summary{color:var(--ink); font-size:16px}
-footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--rule); color:var(--muted); font-size:14px}
+.quiz summary{color:var(--ink); font-size:1rem}
+footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--rule); color:var(--muted); font-size:.875rem}
 code{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.9em; background:var(--note); padding:1px 5px; border-radius:4px}
 @media (max-width:860px){
   .row,.cols{grid-template-columns:1fr}
   .cols span:last-child{display:none}
   .notes{margin-top:12px}
-  h1{font-size:28px}
+  h1{font-size:1.75rem}
 }
 
 /* ---- added for full-text lessons ---- */
-.fn-orig{font-family:"Noto Sans CJK TC",sans-serif; font-size:14px; line-height:1.75; color:var(--muted);
+.fn-orig{font-family:"Noto Sans CJK TC",sans-serif; font-size:.875rem; line-height:1.75; color:var(--muted);
   background:var(--note); border-radius:6px; padding:7px 12px; margin-top:12px; text-align:left}
 .fn-orig b{color:var(--ink); font-weight:600; margin-right:6px}
-.gr{font-family:"Noto Serif","Noto Serif CJK TC",Georgia,serif; font-style:normal; color:var(--muted); font-size:16.5px}
+.gr{font-family:"Noto Serif","Noto Serif CJK TC",Georgia,serif; font-style:normal; color:var(--muted); font-size:1.0312rem}
 .sig{text-align:right; margin-top:10px !important}
-.lessonnav{display:flex; flex-wrap:wrap; gap:8px 16px; margin-top:10px; font-size:14px}
+.lessonnav{display:grid; grid-template-columns:1fr auto 1fr; gap:10px; margin-top:16px; font-size:15px; line-height:1.5}
+.lessonnav a{display:flex; flex-direction:column; justify-content:center; min-height:44px; padding:7px 14px;
+  background:var(--paper); border:1px solid var(--rule); border-radius:10px; color:var(--ink); text-decoration:none}
+.lessonnav a:hover{border-color:var(--accent)}
+.lessonnav a small{font-size:13px; color:var(--accent)}
+.lessonnav .prev{grid-column:1}
+.lessonnav .up{grid-column:2; color:var(--muted)}
+.lessonnav .next{grid-column:3; text-align:right}
+.lessonnav .up:only-child{grid-column:1/-1; justify-self:start}
 .titlepage{text-align:center; font-family:"Noto Serif CJK TC","Noto Serif TC",serif; line-height:2}
-.titlepage .big{font-size:24px; font-weight:700}
+.titlepage .big{font-size:1.5rem; font-weight:700}
 .addlist li{margin:8px 0}
-.addlist .la{font-size:15px}
+.addlist .la{font-size:.9375rem}
 .tag-add{display:inline-block; font-size:12px; color:var(--accent); border:1px solid var(--accent); border-radius:4px; padding:0 6px; margin-left:6px; vertical-align:2px}
 /* ---- added for lesson 3: root-and-branches diagram ---- */
 .root{position:relative; background:var(--accent-soft); border:1px solid var(--accent); border-radius:10px;
-  padding:12px 18px; text-align:center; font-size:17px; line-height:1.7; max-width:640px; margin:18px auto 0}
-.root small{display:block; color:var(--accent); font-size:13px; letter-spacing:.12em}
+  padding:12px 18px; text-align:center; font-size:1.0625rem; line-height:1.7; max-width:640px; margin:18px auto 0}
+.root small{display:block; color:var(--accent); font-size:.8125rem; letter-spacing:.12em}
 .root::after{content:""; position:absolute; left:50%; bottom:-11px; height:10px; border-left:2px solid var(--accent)}
 .branches{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:22px; position:relative}
-.branches::before{content:""; position:absolute; left:12.5%; right:12.5%; top:-12px; border-top:2px solid var(--accent)}
+.branches::before{content:""; position:absolute; left:calc((100% - 36px)/8); right:calc((100% - 36px)/8); top:-12px; border-top:2px solid var(--accent)}
 .branch{position:relative; background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:10px 14px;
-  font-size:14.5px; line-height:1.7}
+  font-size:.9062rem; line-height:1.7}
 .branch::before{content:""; position:absolute; left:50%; top:-13px; height:12px; border-left:2px solid var(--accent)}
-.branch .ch{font-size:12.5px; color:var(--muted); letter-spacing:.06em}
-.branch b.f{display:block; color:var(--accent); font-size:17px; margin:2px 0 6px}
+.branch .ch{font-size:.7812rem; color:var(--muted); letter-spacing:.06em}
+.branch b.f{display:block; color:var(--accent); font-size:1.0625rem; margin:2px 0 6px}
 .branch p{margin:4px 0 0}
-.branch .lb{display:inline-block; font-size:12px; color:var(--muted); border:1px solid var(--rule); border-radius:4px;
+.branch .lb{display:inline-block; font-size:.75rem; color:var(--muted); border:1px solid var(--rule); border-radius:4px;
   padding:0 5px; margin-right:6px; line-height:1.6}
 .vs{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 0}
 .vs > div{background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:10px 14px}
 .vs b{color:var(--accent)}
-.whys{width:100%; border-collapse:collapse; margin:8px 0 0; font-size:15px; line-height:1.65}
+.whys{width:100%; border-collapse:collapse; margin:8px 0 0; font-size:.9375rem; line-height:1.65}
 .whys td{padding:6px 8px; border-bottom:1px dashed var(--rule); vertical-align:top}
 .whys td:last-child{color:var(--ok); white-space:nowrap}
 @media (max-width:860px){
@@ -150,8 +161,16 @@ nav.toc .prefs{position:relative; margin-left:auto}
 .prefs-btn{font:inherit; color:var(--muted); background:none; border:1px solid var(--rule); border-radius:999px; padding:1px 10px; cursor:pointer}
 .prefs-btn:hover,.prefs-btn[aria-expanded="true"]{color:var(--ink); border-color:var(--accent)}
 .prefs-panel{position:absolute; right:0; top:calc(100% + 8px); z-index:10; min-width:250px; background:var(--paper);
-  border:1px solid var(--rule); border-radius:10px; padding:8px 14px; box-shadow:0 6px 24px rgba(0,0,0,.18)}
+  border:1px solid var(--rule); border-radius:10px; padding:10px 16px; box-shadow:0 6px 24px rgba(0,0,0,.18);
+  overflow:auto; overscroll-behavior:contain; text-align:left}
 .prefs-panel label{display:flex; align-items:center; gap:8px; padding:4px 0; cursor:pointer; white-space:nowrap}
+.seg{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:5px 0; white-space:nowrap}
+.seg div{display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden}
+.seg button{font:inherit; color:var(--ink); background:none; border:0; padding:3px 12px; cursor:pointer}
+.seg button + button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed="true"]{background:var(--accent); color:var(--on-accent)}
+header.top .prefs{position:absolute; right:0; top:44px; font-size:14px}
+header.top{position:relative}
 .prefs-panel label:has(input:disabled){color:var(--muted); cursor:default}
 .prefs-all{display:flex; gap:8px; padding:4px 0 6px}
 .prefs-all button{font:inherit; font-size:14px; color:var(--ink); background:none; border:1px solid var(--rule); border-radius:6px; padding:1px 12px; cursor:pointer}
@@ -169,7 +188,7 @@ html.hide-tags .gist::before, html.hide-tags .eg::before, html.hide-tags .tag-ad
 html.hide-eg .eg{display:none}
 html.hide-en details.en{display:none}
 
-.lessonnav.end{margin-top:48px; padding-top:16px; border-top:1px solid var(--rule); font-size:16px}
+.lessonnav.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--rule)}
 
 /* ---- 本課目錄（reader.ts buildToc）：導覽列的完整標題收進一顆按鈕，點開才列出。
    窄螢幕一律收起；寬螢幕在頁首整排列出，導覽列黏到頂端（.stuck）才收起。界線 860px 和 reader.ts 的 NARROW 相同 ---- */
@@ -192,4 +211,120 @@ nav.toc.stuck .toc-panel:not([hidden]){display:flex}
   .toc-btn{display:inline-block}
   .toc-panel{width:auto; right:0}
   .toc-panel:not([hidden]){display:flex}
+}
+
+/* ---- 插圖：畫布一律 360 寬，手機上不必左右滑；線條和文字的樣式集中在這裡 ---- */
+.fig svg{display:block; width:100%; height:auto; max-width:460px; margin:8px auto 0; font-family:"Noto Sans CJK TC","Noto Sans TC",sans-serif;
+  fill:none; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round}
+.fig svg text{fill:currentColor; stroke:none; text-anchor:middle}
+.fig svg text[text-anchor="start"]{text-anchor:start}
+.fig svg text[text-anchor="end"]{text-anchor:end}
+.fig svg .pt{font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:17px}
+.fig svg .zh{font-size:13.5px}
+.fig svg .ac{stroke:var(--accent)}
+.fig svg .mu{stroke:var(--muted)}
+.fig svg .th{stroke-width:2.6}
+.fig svg .ds{stroke-dasharray:6 4}
+.fig svg .dot, .fig svg .fl{fill:currentColor; stroke:none}
+.fig svg .flac, .fig svg .acf{fill:var(--accent); stroke:none}
+.fig .cap{margin:0}
+.fig .cap small{display:block; font-size:.875rem; color:var(--muted); line-height:1.6}
+.fig .leg{margin:10px 0 0; font-size:.9375rem; line-height:1.75}
+h2 .pg{font-family:"Noto Sans CJK TC","Noto Sans TC",sans-serif; font-size:.875rem; color:var(--muted); font-weight:400; margin-left:10px; white-space:nowrap}
+
+/* ---- 術語與名詞小卡 ---- */
+.term{text-decoration:underline dotted var(--accent) 1.5px; text-underline-offset:.32em; cursor:pointer; border-radius:3px}
+@media (hover:hover){ .term:hover{background:var(--accent-soft)} }
+.term.on{background:var(--accent-soft)}
+.term:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+.term-en{font-family:Georgia,"Times New Roman",serif; font-size:.82em; font-weight:400; color:var(--muted); margin:0 -.3em}
+html.terms-none .term{text-decoration:none; cursor:auto; background:none}
+html:not(.terms-write) .term-en{display:none}
+html.terms-write .src{text-align:start} /* 夾了英文還左右對齊，字距會被拉得很開 */
+.card .o{display:block; line-height:1.6; margin:2px 0 6px}
+.card .o > span{display:block}
+.card .o [lang="en"]{font-style:normal; font-size:.9375rem; color:var(--ink)}
+.card .o small{display:block; font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC",sans-serif; font-style:normal; font-size:.8125rem}
+.card:target{outline:2px solid var(--accent)}
+
+/* ---- 浮出的小視窗（reader.ts buildPeek）：寬螢幕開在點的地方旁邊，窄螢幕固定在畫面底部 ---- */
+.peek{position:absolute; left:var(--x,0); top:var(--y,0); z-index:20; width:360px; max-height:min(60vh,480px); display:flex; flex-direction:column;
+  background:var(--paper); border:1px solid var(--accent); border-radius:12px; box-shadow:0 10px 32px rgba(0,0,0,.22); outline:none}
+.peek[hidden]{display:none}
+.peek-head{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:8px 6px 0 16px}
+.peek-title{color:var(--accent); font-weight:700; font-size:1.0625rem}
+.peek-close{font:inherit; font-size:22px; line-height:1; color:var(--muted); background:none; border:0; width:44px; height:36px; cursor:pointer}
+.peek-body{overflow:auto; overscroll-behavior:contain; padding:0 16px 14px; font-size:.9375rem; line-height:1.75}
+.peek-body p{margin:4px 0 0}
+.peek-body ul{margin:4px 0 0; padding-left:1.2em}
+.peek-body .de{font-family:Georgia,serif; font-style:italic; color:var(--muted)}
+.peek-words{font-family:Georgia,"Times New Roman",serif; font-style:italic; color:var(--muted)}
+.peek-words [lang="en"]{font-style:normal; font-size:1.0625rem; color:var(--ink)}
+.peek-words span + span::before{content:"／"; font-style:normal; padding:0 .3em}
+.peek-note{font-size:.8125rem; color:var(--muted)}
+.peek-body .peek-more{display:flex; gap:18px; margin-top:8px; font-size:.875rem}
+.peek-text + .peek-text{margin-top:10px; padding-top:8px; border-top:1px dashed var(--rule)}
+a.n.on{outline:3px solid var(--accent-soft); box-shadow:0 0 0 2px var(--accent)}
+@keyframes hit{ from{box-shadow:0 0 0 3px var(--accent)} to{box-shadow:0 0 0 3px transparent} }
+.hit{animation:hit 1.6s ease-out}
+/* 註解「點編號才看」：正文一欄，註解只在小視窗裡 */
+.n-more{display:none; font:12px/1.6 "Noto Sans CJK TC","Noto Sans TC",sans-serif; color:var(--accent); background:none; border:1px solid var(--accent);
+  border-radius:999px; padding:0 8px; margin-left:6px; vertical-align:middle; cursor:pointer; position:relative}
+.n-more::after{content:""; position:absolute; inset:-12px -4px}
+html.notes-tap .notes, html.notes-tap .cols{display:none}
+html.notes-tap .row{grid-template-columns:minmax(0,1fr)}
+html.notes-tap .src{max-width:40em}
+html.notes-tap:not(.hide-notes):not(.hide-n) .n-more{display:inline-block}
+html.hide-diff .diff-only, html.hide-diff .nt p:has(> .diff), html.hide-diff .peek p:has(> .diff){display:none}
+
+/* ---- 表格：第 2、14 課的總表和名詞對照表；.stack 在手機上每一列變成一張卡 ---- */
+.sum, .glossary{width:100%; border-collapse:collapse; font-size:.9375rem; line-height:1.6}
+.sum th, .sum td, .glossary th, .glossary td{padding:6px 8px; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule)}
+.sum thead th, .glossary thead th{border-bottom:2px solid var(--rule)}
+.sum tbody tr:last-child td{border-bottom:0}
+.glossary tbody th{color:var(--accent); min-width:6em}
+.glossary td span[lang]{display:block; font-family:Georgia,"Times New Roman",serif}
+.glossary td:nth-child(3) span{font-style:italic; color:var(--muted)}
+.glossary small{display:block; color:var(--muted); font-size:.8125rem}
+.glossary td:last-child{white-space:nowrap}
+.find{width:100%; font:inherit; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:10px; padding:9px 14px; margin:16px 0 8px}
+.find:focus{outline:2px solid var(--accent); outline-offset:-1px}
+
+details.about > ul{margin:0 0 12px; padding:0 20px 0 2.4em}
+details.about li{margin:6px 0}
+
+/* iPhone 的 Safari 只在「可以點」的東西上觸發點擊；有面板開著時讓整頁都算，點旁邊才關得掉 */
+@media (hover:none){ html:has(.peek:not([hidden]), .prefs-panel:not([hidden]), .toc-panel:not([hidden])) body{cursor:pointer} }
+
+@media (max-width:860px){
+  h2 .de, h2 .pg{display:block; margin-left:0}
+  .peek{position:fixed; left:0; right:0; top:auto; bottom:0; width:auto; max-height:62vh; border-width:1px 0 0; border-radius:16px 16px 0 0;
+    box-shadow:0 -8px 32px rgba(0,0,0,.28); padding-bottom:env(safe-area-inset-bottom)}
+  .peek-head{padding:12px 8px 2px 20px}
+  .peek-close{height:44px}
+  .peek-body{padding:0 20px 20px; font-size:1rem}
+  .toc-btn, .prefs-btn{min-height:44px; padding:0 14px}
+  nav.toc{padding:4px 0; flex-wrap:nowrap}
+  nav.toc .toc-panel a{padding:10px 16px}
+  .prefs-panel{width:min(350px, calc(100vw - 40px))}
+  .prefs-panel label{min-height:44px; padding:0; white-space:normal}
+  .prefs-panel input{width:20px; height:20px}
+  .prefs-all button{min-height:40px; flex:1}
+  .seg{min-height:52px}
+  .seg button{min-height:42px; padding:0 11px}
+  summary{padding:11px 14px}
+  header.top .prefs{top:74px}
+}
+@media (max-width:600px){
+  .lessonnav{grid-template-columns:1fr 1fr}
+  .lessonnav .prev{grid-row:1}
+  .lessonnav .next{grid-column:2; grid-row:1}
+  .lessonnav .up{grid-column:1/-1; align-items:center}
+  .stack thead{display:none}
+  .stack, .stack tbody, .stack tr, .stack td, .stack th{display:block}
+  .stack tbody tr{background:var(--bg); border:1px solid var(--rule); border-radius:10px; padding:10px 14px; margin-top:10px}
+  .stack tbody td, .stack tbody th{border:0; padding:2px 0}
+  .stack td[data-th]::before{content:attr(data-th) "："; color:var(--muted); font-size:.875rem}
+  .stack td[data-th]:first-child::before{content:none}
+  .stack tbody tr[hidden]{display:none}
 }
